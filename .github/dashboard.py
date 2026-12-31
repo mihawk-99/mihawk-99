@@ -2,7 +2,6 @@
 import adoption
 import json
 import re
-import subprocess
 from datetime import datetime, timedelta, timezone
 from html import escape
 from pathlib import Path
@@ -23,8 +22,12 @@ START, END = "<!-- dashboard:start -->", "<!-- dashboard:end -->"
 
 
 def api(path, *options):
-    raw = subprocess.check_output(["gh", "api", f"repos/{OWNER}/{path}", *options], timeout=90)
-    return json.loads(raw)
+    return adoption.gh(f"repos/{OWNER}/{path}", *options)
+
+
+def repositories():
+    pages = adoption.gh(f"users/{OWNER}/repos?per_page=100&type=owner", "--paginate", "--slurp")
+    return [r for page in pages for r in page if not r["private"] and r["owner"]["login"] == OWNER]
 
 
 def games_tested(data):
@@ -35,15 +38,22 @@ def games_tested(data):
                 for r in data["reports"]})
 
 
-def project(repo):
-    meta = api(repo)
+def project(meta):
+    repo = meta["name"]
     if meta["private"] or meta["full_name"] != f"{OWNER}/{repo}":
         raise ValueError(f"Unexpected repository: {repo}")
     pages = api(f"{repo}/releases?per_page=100", "--paginate", "--slurp")
     releases = [r for page in pages for r in page if r["published_at"] and not r["draft"]]
     latest = max(releases, key=lambda r: r["published_at"], default=None)
-    downloads = sum(a["download_count"] for r in releases for a in r["assets"])
-    return dict(repo=repo, name=REPOS[repo], stars=meta["stargazers_count"], downloads=downloads,
+    assets = {}
+    for release in releases:
+        files = release["assets"]
+        if len(files) >= 30:
+            batches = api(f"{repo}/releases/{release['id']}/assets?per_page=100", "--paginate", "--slurp")
+            files = [asset for batch in batches for asset in batch]
+        assets.update({a["id"]:a["download_count"] for a in files})
+    downloads = sum(assets.values())
+    return dict(repo=repo, name=REPOS.get(repo,repo), releases=len(releases), stars=meta["stargazers_count"], downloads=downloads,
                 latest=latest, pushed=datetime.fromisoformat(meta["pushed_at"].replace("Z", "+00:00")))
 
 
@@ -64,17 +74,22 @@ def release_link(p, include_name=False):
 
 
 def render(projects, games, today, built):
-    stars = sum(p["stars"] for p in projects)
+    stars = sum(p["stars"] for p in projects if p["repo"] in REPOS)
     downloads = sum(p["downloads"] for p in projects)
-    ordered = sorted(projects, key=lambda p: p["pushed"], reverse=True)
+    display = [p for p in projects if p["repo"] in REPOS or p["latest"]]
+    ordered = sorted(display, key=lambda p: p["pushed"], reverse=True)
     active = [p for p in ordered if today - p["pushed"].date() < timedelta(days=30)]
     released = sorted((p for p in projects if p["latest"]),
                       key=lambda p: p["latest"]["published_at"], reverse=True)
     divider = " &nbsp;·&nbsp; "
     alt = f"{stars:,} project stars, {downloads:,} release asset downloads, 🦋 Built on My Work — {built:,} public repositories"
+    metrics = (("stars", f"{stars:,} project stars"), ("downloads", f"{downloads:,} Total Downloads"),
+               ("built-on", f"🦋 Built on My Work — {built:,} public repositories"))
+    links = "".join(f'<a href="https://{OWNER}.github.io/#{key}"><img src="./{key}.svg" width="33%" alt="{label}"></a>'
+                    for key, label in metrics)
     text = [
         '<p align="center">',
-        f'  <a href="https://github.com/{OWNER}/{OWNER}/blob/main/BUILT-ON.md"><img src="./dashboard.svg" width="100%" alt="{alt}"></a>',
+        "  " + links,
         '</p>', '',
     ]
     if released:
@@ -86,7 +101,7 @@ def render(projects, games, today, built):
                  divider.join(project_link(p) for p in active), '']
     text += [
         '<table>',
-        '<tr><th>Project</th><th>Latest release</th><th>Downloads</th><th>Stars</th><th>Last push</th></tr>',
+        '<tr><th>Project</th><th>Latest release</th><th>Total Downloads</th><th>Stars</th><th>Last push</th></tr>',
     ]
     for p in ordered:
         text.append(f'<tr><td>{project_link(p)}</td><td>{release_link(p)}</td>'
@@ -97,11 +112,18 @@ def render(projects, games, today, built):
         f'[🦋 {built:,} public repositories credit or use my work](https://github.com/{OWNER}/{OWNER}/blob/main/BUILT-ON.md)', '',
         f'[MihawkOS compatibility · {games:,} games reported](https://mihawk-99.github.io/{COMPAT}/) · '
         f'[Report a game](https://mihawk-99.github.io/{COMPAT}/report/)', '',
-        'Stars and release asset downloads cover the six projects above, including prereleases. '
+        f'Total Downloads counts assets from all {sum(p["releases"] for p in projects):,} published releases '
+        f'and prereleases across my {len(projects)} public repositories. Project stars cover my six pinned repositories. '
+        'The table includes pinned projects and every other repository with a published release.', '',
         'Games are grouped by Steam App ID or title from approved MihawkOS reports.', '',
         '</details>',
     ]
-    return "\n".join(text), stats_svg(stars, downloads, built, alt)
+    svg = stats_svg(stars, downloads, built, alt)
+    for idx, (key, label) in enumerate(metrics):
+        tile = svg.replace('width="900" height="132" viewBox="0 0 900 132"',
+                           f'width="300" height="132" viewBox="{idx*300} 0 300 132"')
+        (ROOT / f"{key}.svg").write_text(tile.replace(alt, label))
+    return "\n".join(text), svg
 
 
 def stats_svg(stars, downloads, built, alt):
@@ -126,7 +148,7 @@ def stats_svg(stars, downloads, built, alt):
   </g>
   <rect x="1" y="1" width="898" height="130" rx="15" fill="none" stroke="#273958"/>"""]
     items = [(stars, "Project stars", star, "#ffd381"),
-             (downloads, "Release downloads", arrow, "#79ceff"),
+             (downloads, "Total Downloads", arrow, "#79ceff"),
              (built, "Built on My Work", butterfly, "#b3ebff")]
     for index, (value, label, symbol, color) in enumerate(items):
         parts.append(f"""  <g transform="translate({150+300*index} 0)" font-family="Arial, sans-serif" text-anchor="middle">
@@ -143,10 +165,17 @@ def main():
     if old.count(START) != 1 or old.count(END) != 1 or old.index(END) < old.index(START):
         raise ValueError("Expected one dashboard section in README.md")
     games = games_tested(api(f"{COMPAT}/contents/data/reports.json", "-H", "Accept: application/vnd.github.raw+json"))
-    rows = [project(repo) for repo in REPOS]
+    rows = [project(meta) for meta in repositories()]
+    if not set(REPOS).issubset({p["repo"] for p in rows}):
+        raise ValueError("Incomplete repository listing")
     ranked = adoption.scan()
     built = len(ranked)
-    data = {"projects": [{k:p[k] for k in ("repo","name","stars","downloads")} for p in rows], "community": ranked}
+    data = {
+        "projects": [{k:p[k] for k in ("repo","name","stars","downloads")} for p in rows if p["repo"] in REPOS],
+        "downloads": [{k:p[k] for k in ("repo","name","releases","downloads")} for p in rows if p["latest"]],
+        "repositoryCount": len(rows),
+        "community": ranked,
+    }
     (ROOT / "metrics.json").write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n")
     text, svg = render(rows, games, datetime.now(timezone.utc).date(), built)
     (ROOT / "dashboard.svg").write_text(svg)

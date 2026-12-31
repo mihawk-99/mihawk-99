@@ -2,6 +2,7 @@ import unittest
 from unittest.mock import patch
 
 import adoption as a
+import dashboard
 
 
 class AdoptionTests(unittest.TestCase):
@@ -49,6 +50,19 @@ class AdoptionTests(unittest.TestCase):
         with patch.object(a.subprocess, "run", side_effect=[fail,ok]), patch.object(a.time, "sleep") as sleep:
             self.assertEqual(a.gh("search/code"), {})
             self.assertGreater(sleep.call_args.args[0], 9.15)
+
+    def test_all_downloads(self):
+        repo = dict(name="unlisted", private=False, full_name="mihawk-99/unlisted",
+                    stargazers_count=0, pushed_at="2026-01-01T00:00:00Z")
+        assets = [dict(id=i,download_count=i) for i in range(1,33)]
+        older = dict(id=1,draft=False,published_at="2026-01-01",assets=assets[:30])
+        newer = dict(id=2,draft=False,prerelease=True,published_at="2026-02-01",assets=assets[30:])
+        draft = dict(id=3,draft=True,published_at=None,assets=[dict(id=100,download_count=999)])
+        with patch.object(dashboard, "api",side_effect=[[[older],[newer,draft]], [assets[:15],assets[15:30]]]):
+            project = dashboard.project(repo)
+        self.assertEqual(project["downloads"], sum(range(1,33)))
+        self.assertEqual(project["releases"], 2)
+        self.assertEqual(project["latest"]["id"], 2)
 
     def test_no_empty_publish(self):
         with self.assertRaises(ValueError):

@@ -1,28 +1,10 @@
 {
   "projects": [
     {
-      "repo": "PS5_Vulkan",
-      "name": "PS5 Vulkan",
-      "stars": 127,
-      "downloads": 0
-    },
-    {
       "repo": "PS5_Mariachii",
       "name": "Mariachii",
       "stars": 406,
       "downloads": 37501
-    },
-    {
-      "repo": "PS5_RetroArch",
-      "name": "RetroArch",
-      "stars": 495,
-      "downloads": 139053
-    },
-    {
-      "repo": "PS5_MihawkOS",
-      "name": "MihawkOS",
-      "stars": 440,
-      "downloads": 46734
     },
     {
       "repo": "PS5_MihawkGen",
@@ -31,12 +13,69 @@
       "downloads": 568
     },
     {
+      "repo": "PS5_MihawkOS",
+      "name": "MihawkOS",
+      "stars": 440,
+      "downloads": 46736
+    },
+    {
+      "repo": "PS5_RetroArch",
+      "name": "RetroArch",
+      "stars": 495,
+      "downloads": 139054
+    },
+    {
+      "repo": "PS5_Vulkan",
+      "name": "PS5 Vulkan",
+      "stars": 127,
+      "downloads": 0
+    },
+    {
       "repo": "PS5_VulkanTemplate",
       "name": "Vulkan Template",
       "stars": 92,
       "downloads": 0
     }
   ],
+  "downloads": [
+    {
+      "repo": "MiFTP",
+      "name": "MiFTP",
+      "releases": 20,
+      "downloads": 397
+    },
+    {
+      "repo": "PS5_Mariachii",
+      "name": "Mariachii",
+      "releases": 6,
+      "downloads": 37501
+    },
+    {
+      "repo": "PS5_MihawkGen",
+      "name": "MihawkGen",
+      "releases": 1,
+      "downloads": 568
+    },
+    {
+      "repo": "PS5_MihawkOS",
+      "name": "MihawkOS",
+      "releases": 14,
+      "downloads": 46736
+    },
+    {
+      "repo": "PS5_RetroArch",
+      "name": "RetroArch",
+      "releases": 21,
+      "downloads": 139054
+    },
+    {
+      "repo": "PS5_vkQuake",
+      "name": "PS5_vkQuake",
+      "releases": 1,
+      "downloads": 2132
+    }
+  ],
+  "repositoryCount": 56,
   "community": [
     {
       "repo": "Swordpdf/PS5SX2",
