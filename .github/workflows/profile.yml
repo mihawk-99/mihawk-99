@@ -27,7 +27,7 @@ jobs:
         run: python3 .github/dashboard.py
       - name: Publish changed statistics
         run: |
-          git add -- README.md dashboard.svg BUILT-ON.md metrics.json stars.svg downloads.svg built-on.svg
+          git add -- README.md dashboard.svg BUILT-ON.md metrics.json stars.svg downloads.svg built-on.svg community-stars.svg community-downloads.svg
           git diff --cached --check
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'

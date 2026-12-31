@@ -3,6 +3,7 @@ from unittest.mock import patch
 
 import adoption as a
 import dashboard
+import community
 
 
 class AdoptionTests(unittest.TestCase):
@@ -63,6 +64,34 @@ class AdoptionTests(unittest.TestCase):
         self.assertEqual(project["downloads"], sum(range(1,33)))
         self.assertEqual(project["releases"], 2)
         self.assertEqual(project["latest"]["id"], 2)
+
+    def test_community_downloads(self):
+        asset = {"id": "a", "downloadCount": 123}
+        release = dict(isDraft=False, publishedAt="2026-10-01",
+                       releaseAssets=dict(totalCount=2, nodes=[asset,asset]))
+        draft = dict(isDraft=True, publishedAt=None)
+        self.assertEqual(community.totals("other/repo",dict(totalCount=2,nodes=[draft,release])),(1,123))
+        self.assertEqual(community.totals("other/repo",dict(totalCount=0,nodes=[])),(0,0))
+
+    def test_community_pagination(self):
+        nested = dict(isDraft=False, publishedAt="2026-10-01",
+                      releaseAssets=dict(totalCount=4,nodes=[]))
+        for count in (1,2):
+            with patch.object(community, "all_assets", return_value=(1,24)) as fetch:
+                self.assertEqual(community.totals("other/repo",dict(totalCount=count,nodes=[nested])), (1,24))
+                fetch.assert_called_once_with("other/repo")
+
+    def test_no_duplicate_or_self_count(self):
+        for repos in (["other/repo", "Other/Repo"], ["mihawk-99/PS5_Vulkan"]):
+            with self.assertRaises(ValueError):
+                community.enrich([dict(repo=name) for name in repos])
+
+    def test_community_rest(self):
+        assets = [dict(id=i,download_count=1) for i in range(40)]
+        old = dict(id=3,draft=False,published_at="2025-12-04",assets=assets[:30])
+        new = dict(id=4,draft=False,published_at="2026-12-04",prerelease=True,assets=[dict(id=50,download_count=10)])
+        with patch.object(community.adoption,'gh',side_effect=[[[old],[new]],[assets[:30],assets[30:]]]):
+            self.assertEqual(community.all_assets("other/repo"), (2,50))
 
     def test_long_search_limit(self):
         fail = a.subprocess.CompletedProcess([],1,b"",b"try again in 731.9s (HTTP 429)")

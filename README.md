@@ -17,7 +17,8 @@
 
 <!-- dashboard:start -->
 <p align="center">
-  <a href="https://mihawk-99.github.io/#stars"><img src="./stars.svg" width="33%" alt="1,613 project stars"></a><a href="https://mihawk-99.github.io/#downloads"><img src="./downloads.svg" width="33%" alt="226,432 Total Downloads"></a><a href="https://mihawk-99.github.io/#built-on"><img src="./built-on.svg" width="33%" alt="🦋 Built on My Work — 431 public repositories"></a>
+  <a href="https://mihawk-99.github.io/#stars"><img src="./stars.svg" width="33%" alt="1,613 project stars"></a><a href="https://mihawk-99.github.io/#downloads"><img src="./downloads.svg" width="33%" alt="226,432 Total Downloads"></a><a href="https://mihawk-99.github.io/#built-on"><img src="./built-on.svg" width="33%" alt="🦋 Built on My Work — 431 public repositories"></a><br>
+  <a href="https://mihawk-99.github.io/#community-stars"><img src="./community-stars.svg" width="49.5%" alt="16,148 total stars across projects that credit my work"></a><a href="https://mihawk-99.github.io/#community-downloads"><img src="./community-downloads.svg" width="49.5%" alt="2,813,873 total downloads across projects that credit my work"></a>
 </p>
 
 <p align="center">
@@ -46,6 +47,8 @@
 [MihawkOS compatibility · 240 games reported](https://mihawk-99.github.io/MihawkOS-Compatibility/) · [Report a game](https://mihawk-99.github.io/MihawkOS-Compatibility/report/)
 
 Total Downloads counts assets from all 63 published releases and prereleases across my 56 public repositories. Project stars cover my six pinned repositories. The table includes pinned projects and every other repository with a published release.
+
+Community totals cover the full history of the 431 listed repositories. 333 of them have 2,948 published releases and prereleases. Downloads count files across all platforms, including releases that may predate my contribution.
 
 Games are grouped by Steam App ID or title from approved MihawkOS reports.
 

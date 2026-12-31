@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="124" viewBox="0 132 450 124" role="img">
+  <title>16,148 total stars across projects that credit my work</title>
+  <defs>
+    <linearGradient id="sky" x2=".85" y2="1">
+      <stop stop-color="#101e38"/><stop offset=".55" stop-color="#050d20"/><stop offset="1" stop-color="#0b1d39"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop stop-color="#0c7cf1" stop-opacity=".3"/><stop offset="1" stop-color="#0474f0" stop-opacity="0"/></radialGradient>
+    <clipPath id="bounds"><rect x="1" y="1" width="898" height="254" rx="15"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="900" height="256" fill="url(#sky)"/>
+    <ellipse cx="450" cy="259" rx="390" ry="80" fill="url(#glow)"/>
+    <path transform="translate(0 124)" d="M0 121Q110 95 273 123T602 121T900 100M0 113Q123 98 265 121T632 125T900 107" stroke="#47bfff" stroke-opacity=".14" fill="none"/>
+    <path d="M300 30v72M600 30v72M35 132h830M450 153v82" stroke="#829fcd" opacity=".26"/>
+  </g>
+  <rect x="1" y="1" width="898" height="254" rx="15" fill="none" stroke="#273958"/>
+  <g transform="translate(150 0)" font-family="Arial, sans-serif" text-anchor="middle">
+    <text y="61" font-size="37" fill="#f3f8ff" font-weight="bold">1,613</text>
+    <g transform="translate(-72.5 79) scale(.85)" fill="none" stroke="#ffd381" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3 6.4 7 1-5 5 1.1 7L12 18l-6.1 3.4 1.1-7-5-5 7-1z"/></g>
+    <text x="15" y="96" font-size="18" fill="#c6dcf8">Project stars</text>
+  </g>
+  <g transform="translate(450 0)" font-family="Arial, sans-serif" text-anchor="middle">
+    <text y="61" font-size="37" fill="#f3f8ff" font-weight="bold">226,432</text>
+    <g transform="translate(-81.5 79) scale(.85)" fill="none" stroke="#79ceff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M3 15v4q0 2 2 2h14q2 0 2-2v-4"/></g>
+    <text x="15" y="96" font-size="18" fill="#c6dcf8">Total Downloads</text>
+  </g>
+  <g transform="translate(750 0)" font-family="Arial, sans-serif" text-anchor="middle">
+    <text y="61" font-size="37" fill="#f3f8ff" font-weight="bold">431</text>
+    <g transform="translate(-86.0 79) scale(.85)" fill="none" stroke="#b3ebff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" fill="#64cfff" d="M11.4 11C8 5 1 1 1 5c0 4 1 7 6 8-5 1-3 8 1 7 2-.5 3-3 3.4-6ZM12.6 11C16 5 23 1 23 5c0 4-1 7-6 8 5 1 3 8-1 7-2-.5-3-3-3.4-6Z"/><path stroke-width="1.35" d="M12 16V9m0 1-2-5m2 5 2-5"/></g>
+    <text x="15" y="96" font-size="18" fill="#c6dcf8">Built on My Work</text>
+  </g>
+  <g transform="translate(225 132)" font-family="Arial, sans-serif" text-anchor="middle">
+    <text y="45" font-size="33" fill="#f3f8ff" font-weight="bold">16,148</text>
+    <g transform="translate(-62.400000000000006 59) scale(.78)" fill="none" stroke="#ffd381" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="m12 2 3 6.4 7 1-5 5 1.1 7L12 18l-6.1 3.4 1.1-7-5-5 7-1z"/></g>
+    <text x="13" y="75" font-size="18" fill="#c6dcf8">Total stars</text>
+    <text y="98" font-size="16" fill="#a9c6ed">across projects that credit my work</text>
+  </g>
+  <g transform="translate(675 132)" font-family="Arial, sans-serif" text-anchor="middle">
+    <text y="45" font-size="33" fill="#f3f8ff" font-weight="bold">2,813,873</text>
+    <g transform="translate(-80.0 59) scale(.78)" fill="none" stroke="#79ceff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2v13m-5-5 5 5 5-5M3 15v4q0 2 2 2h14q2 0 2-2v-4"/></g>
+    <text x="13" y="75" font-size="18" fill="#c6dcf8">Total downloads</text>
+    <text y="98" font-size="16" fill="#a9c6ed">across projects that credit my work</text>
+  </g>
+</svg>
