@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="132" viewBox="0 0 900 132" role="img">
+  <title>1,613 project stars, 223,769 release asset downloads, 240 games tested on MihawkOS</title>
+  <defs>
+    <linearGradient id="sky" x2=".85" y2="1">
+      <stop stop-color="#101e38"/><stop offset=".55" stop-color="#050d20"/><stop offset="1" stop-color="#0b1d39"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop stop-color="#0c7cf1" stop-opacity=".3"/><stop offset="1" stop-color="#0474f0" stop-opacity="0"/></radialGradient>
+    <clipPath id="bounds"><rect x="1" y="1" width="898" height="130" rx="15"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="900" height="132" fill="url(#sky)"/>
+    <ellipse cx="450" cy="143" rx="390" ry="80" fill="url(#glow)"/>
+    <path d="M0 121Q110 95 273 123T602 121T900 100M0 113Q123 98 265 121T632 125T900 107" stroke="#47bfff" stroke-opacity=".14" fill="none"/>
+    <path d="M300 30v72M600 30v72" stroke="#829fcd" opacity=".26"/>
+  </g>
+  <rect x="1" y="1" width="898" height="130" rx="15" fill="none" stroke="#273958"/>
+  <g transform="translate(150 0)" font-family="Arial, sans-serif" text-anchor="middle">
+    <text y="61" font-size="37" fill="#f3f8ff" font-weight="bold">1,613</text>
+    <g transform="translate(-72.5 79) scale(.85)" fill="none" stroke="#ffd381" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3 6.4 7 1-5 5 1.1 7L12 18l-6.1 3.4 1.1-7-5-5 7-1z"/></g>
+    <text x="15" y="96" font-size="18" fill="#c6dcf8">Project stars</text>
+  </g>
+  <g transform="translate(450 0)" font-family="Arial, sans-serif" text-anchor="middle">
+    <text y="61" font-size="37" fill="#f3f8ff" font-weight="bold">223,769</text>
+    <g transform="translate(-90.5 79) scale(.85)" fill="none" stroke="#79ceff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M3 15v4q0 2 2 2h14q2 0 2-2v-4"/></g>
+    <text x="15" y="96" font-size="18" fill="#c6dcf8">Release downloads</text>
+  </g>
+  <g transform="translate(750 0)" font-family="Arial, sans-serif" text-anchor="middle">
+    <text y="61" font-size="37" fill="#f3f8ff" font-weight="bold">240</text>
+    <g transform="translate(-68.0 79) scale(.85)" fill="none" stroke="#79ceff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h8q4 0 5 5l1 6c.5 4-3 4-6-1H8c-3 5-6.5 5-6 1l1-6q1-5 5-5Z"/><path d="M5.5 11H10m-2.25-2.25v4.5M15 12h.2m2.3-2h.2"/></g>
+    <text x="15" y="96" font-size="18" fill="#c6dcf8">Games tested</text>
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+name: Refresh project dashboard
+
+on:
+  schedule:
+    - cron: '29 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-dashboard
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'mihawk-99/mihawk-99' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Read public projects and refresh profile
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/dashboard.py
+      - name: Publish changed statistics
+        run: |
+          git add -- README.md dashboard.svg
+          git diff --cached --check
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m "Refresh project releases and compatibility statistics"
+            git push origin HEAD:main
+          fi

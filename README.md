@@ -1,3 +1,47 @@
 <p align="center">
   <img src="./persona-butterfly-swarm-60fps.webp" width="100%" alt="A golden butterfly restores the light of a fading swarm of blue butterflies.">
 </p>
+
+<p align="center">
+  <a href="https://mihawk-99.github.io/"><strong>Website</strong></a> &nbsp;·&nbsp;
+  <a href="https://mihawk-99.github.io/#projects">Projects</a> &nbsp;·&nbsp;
+  <a href="https://mihawk-99.github.io/#releases">Releases</a> &nbsp;·&nbsp;
+  <a href="https://x.com/Mihawk9_9">X</a> &nbsp;·&nbsp;
+  <a href="https://discord.gg/DFt5eA8J9b">Discord</a> &nbsp;·&nbsp;
+  <a href="https://github.com/sponsors/mihawk-99">Sponsor</a>
+</p>
+
+<p align="center">
+  <em>What something was designed to be should never limit what it can become.</em>
+</p>
+
+<!-- dashboard:start -->
+<p align="center">
+  <img src="./dashboard.svg" width="100%" alt="1,613 project stars, 223,769 release asset downloads, 240 games tested on MihawkOS">
+</p>
+
+<p align="center">
+  <strong>Latest releases</strong> &nbsp; <a href="https://github.com/mihawk-99/PS5_Mariachii/releases/tag/nightly-ea9f61a">Mariachii nightly-ea9f61a</a> &nbsp;·&nbsp; <a href="https://github.com/mihawk-99/PS5_MihawkOS/releases/tag/v10.0.0-alpha-10">MihawkOS v10.0.0-alpha-10</a> &nbsp;·&nbsp; <a href="https://github.com/mihawk-99/PS5_RetroArch/releases/tag/v4.7.0-beta-4">RetroArch v4.7.0-beta-4</a>
+</p>
+
+<details>
+<summary>Project activity and game compatibility</summary>
+
+**Updated in the last 30 days** &nbsp; <a href="https://github.com/mihawk-99/PS5_VulkanTemplate">Vulkan Template</a> &nbsp;·&nbsp; <a href="https://github.com/mihawk-99/PS5_Mariachii">Mariachii</a>
+
+<table>
+<tr><th>Project</th><th>Latest release</th><th>Downloads</th><th>Stars</th><th>Last push</th></tr>
+<tr><td><a href="https://github.com/mihawk-99/PS5_VulkanTemplate">Vulkan Template</a></td><td>—</td><td align="right">0</td><td align="right">92</td><td>2026-12-31</td></tr>
+<tr><td><a href="https://github.com/mihawk-99/PS5_Mariachii">Mariachii</a></td><td><a href="https://github.com/mihawk-99/PS5_Mariachii/releases/tag/nightly-ea9f61a">nightly-ea9f61a</a></td><td align="right">37,438</td><td align="right">406</td><td>2026-12-31</td></tr>
+<tr><td><a href="https://github.com/mihawk-99/PS5_MihawkOS">MihawkOS</a></td><td><a href="https://github.com/mihawk-99/PS5_MihawkOS/releases/tag/v10.0.0-alpha-10">v10.0.0-alpha-10</a></td><td align="right">46,726</td><td align="right">440</td><td>2026-11-27</td></tr>
+<tr><td><a href="https://github.com/mihawk-99/PS5_RetroArch">RetroArch</a></td><td><a href="https://github.com/mihawk-99/PS5_RetroArch/releases/tag/v4.7.0-beta-4">v4.7.0-beta-4</a></td><td align="right">139,037</td><td align="right">495</td><td>2026-11-22</td></tr>
+<tr><td><a href="https://github.com/mihawk-99/PS5_Vulkan">PS5 Vulkan</a></td><td>—</td><td align="right">0</td><td align="right">127</td><td>2026-11-10</td></tr>
+<tr><td><a href="https://github.com/mihawk-99/PS5_MihawkGen">MihawkGen</a></td><td><a href="https://github.com/mihawk-99/PS5_MihawkGen/releases/tag/v1.0.0">v1.0.0</a></td><td align="right">568</td><td align="right">53</td><td>2026-10-14</td></tr>
+</table>
+
+[Explore 240 tested games](https://mihawk-99.github.io/MihawkOS-Compatibility/) · [Report a game](https://mihawk-99.github.io/MihawkOS-Compatibility/report/)
+
+Stars and release asset downloads cover the six projects above, including prereleases. Games are grouped by Steam App ID or title from approved MihawkOS reports.
+
+</details>
+<!-- dashboard:end -->
