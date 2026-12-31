@@ -64,6 +64,13 @@ class AdoptionTests(unittest.TestCase):
         self.assertEqual(project["releases"], 2)
         self.assertEqual(project["latest"]["id"], 2)
 
+    def test_long_search_limit(self):
+        fail = a.subprocess.CompletedProcess([],1,b"",b"try again in 731.9s (HTTP 429)")
+        with patch.object(a.subprocess, "run", return_value=fail), patch.object(a.time, "sleep") as sleep:
+            with self.assertRaises(a.CodeSearchLimited):
+                a.gh("search/code")
+            sleep.assert_not_called()
+
     def test_no_empty_publish(self):
         with self.assertRaises(ValueError):
             a.report([])

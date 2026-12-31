@@ -5,7 +5,7 @@ import subprocess
 import time
 from collections import defaultdict
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, unquote
 
 ROOT = Path(__file__).resolve().parents[1]
 OWNER = "mihawk-99"
@@ -17,11 +17,22 @@ CODE_FILTERS = ("filename:.gitmodules", "filename:CREDITS", "filename:NOTICE",
 README = "README.md"
 
 
+class CodeSearchLimited(RuntimeError):
+    pass
+
+
 def gh(*args):
     for attempt in range(6):
         p = subprocess.run(["gh", "api", *args], capture_output=True, timeout=100)
         if p.returncode == 0:
             return json.loads(p.stdout)
+        # Public repositories can be removed or renamed between scans.
+        if args[0] == "graphql" and p.stdout.startswith(b"{"):
+            result = json.loads(p.stdout)
+            if result.get("data") and result.get("errors") and all(
+                error.get("type") == "NOT_FOUND" for error in result["errors"]
+            ):
+                return {"data": result["data"]}
         if attempt == 5 or b"HTTP 401" in p.stderr:
             raise RuntimeError(p.stderr.decode(errors="replace")[:300])
         retry = re.search(rb"try again in ([0-9.]+)s", p.stderr, re.I)
@@ -31,6 +42,8 @@ def gh(*args):
             delay = 65 * (attempt + 1)
         else:
             delay = 5 * (attempt + 1)
+        if args[0] == "search/code" and (delay > 30 or attempt >= 1):
+            raise CodeSearchLimited
         print(f"GitHub requested a retry. Waiting {delay:.1f}s", flush=True)
         time.sleep(delay)
 
@@ -105,8 +118,19 @@ def discover(projects):
             if external(name):
                 paths[name].add(README)
     print(f"Found {len(paths)} README candidates", flush=True)
-    for name, path in code_search():
-        paths[name].add(path)
+    # Keep known paths discoverable even when public code search is throttled.
+    # Each file is fetched again from HEAD and the evidence has to match again.
+    previous = ROOT / "metrics.json"
+    if previous.exists():
+        for row in json.loads(previous.read_text())["community"]:
+            if external(row["repo"]):
+                path = unquote(row["evidence"].split("/", 1)[1].rsplit("#L", 1)[0])
+                paths[row["repo"]].add(path)
+    try:
+        for name, path in code_search():
+            paths[name].add(path)
+    except CodeSearchLimited:
+        print("::warning::Code search throttled. Checking known paths and fresh README matches.", flush=True)
     print(f"Checking {len(paths)} repositories", flush=True)
     return paths
 
@@ -126,7 +150,7 @@ def files(paths, metadata):
         data = graphql("query {" + " ".join(fields) + "}")
         for i,name in enumerate(batch):
             row = data[f"r{i}"]
-            if row["isPrivate"] or row["isFork"] or not external(row["nameWithOwner"]):
+            if not row or row["isPrivate"] or row["isFork"] or not external(row["nameWithOwner"]):
                 continue
             metadata[row["nameWithOwner"]] = (row["stargazerCount"], (row["primaryLanguage"] or {}).get("name", ""))
             for j,path in enumerate(sorted(paths[name])):
