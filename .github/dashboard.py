@@ -108,32 +108,50 @@ def render(projects, games, today, ranked):
     if released:
         latest = divider.join(release_link(p, True) for p in released[:3])
         text += ['<p align="center">', f'  <strong>Latest releases</strong> &nbsp; {latest}', '</p>', '']
-    text += ['<details>', '<summary>Project activity, credits and MihawkOS compatibility</summary>', '']
+    site = f"https://{OWNER}.github.io"
+    docs = f"https://github.com/{OWNER}/{OWNER}/blob/main"
+    stamp = f"{today:%b} {today.day}, {today.year}"
+    text += ['<details>', '<summary><strong>Project activity</strong></summary>', '', '<table>']
     if active:
-        text += ['**Updated in the last 30 days** &nbsp; ' +
-                 divider.join(project_link(p) for p in active), '']
+        recent = divider.join(project_link(p) for p in active[:3])
+        text.append(f'<tr><th align="left">🛠️ &nbsp; Last 30 days</th><td>{recent}</td></tr>')
     text += [
-        '<table>',
-        '<tr><th>Project</th><th>Latest release</th><th>Total Downloads</th><th>Stars</th><th>Last push</th></tr>',
+        f'<tr><th align="left">🦋 &nbsp; Community</th><td><a href="{site}/#built-on">{built:,} projects</a>'
+        f'{divider}<a href="{docs}/BUILT-ON.md">Credits</a></td></tr>',
+        f'<tr><th align="left">🎮 &nbsp; MihawkOS</th><td><a href="{site}/{COMPAT}/">{games:,} games reported</a>'
+        f'{divider}<a href="{site}/{COMPAT}/report/">Report a game</a></td></tr>',
+        '</table>', '',
+        f'<sub><a href="{docs}/STATS.md">Full stats &amp; sources ↗</a>{divider}Updated {stamp}</sub>',
+        '', '</details>',
+    ]
+    details = [
+        '# Project stats', '',
+        f'Updated {stamp} · [Daily refresh](.github/workflows/profile.yml) · [View the rankings]({site}/#built-on)', '',
+        '## My projects', '',
+        'Pinned projects and repositories with published releases, ordered by last push.', '',
+        '| Project | Latest release | Downloads | Stars | Last push |',
+        '| --- | --- | ---: | ---: | --- |',
     ]
     for p in ordered:
-        text.append(f'<tr><td>{project_link(p)}</td><td>{release_link(p)}</td>'
-                    f'<td align="right">{p["downloads"]:,}</td><td align="right">{p["stars"]:,}</td>'
-                    f'<td>{p["pushed"]:%Y-%m-%d}</td></tr>')
-    text += [
-        '</table>', '',
-        f'[🦋 {built:,} public repositories credit or use my work](https://github.com/{OWNER}/{OWNER}/blob/main/BUILT-ON.md)', '',
-        f'[MihawkOS compatibility · {games:,} games reported](https://mihawk-99.github.io/{COMPAT}/) · '
-        f'[Report a game](https://mihawk-99.github.io/{COMPAT}/report/)', '',
-        f'Total Downloads counts assets from all {sum(p["releases"] for p in projects):,} published releases '
-        f'and prereleases across my {len(projects)} public repositories. Project stars cover my six pinned repositories. '
-        'The table includes pinned projects and every other repository with a published release.', '',
-        f'Community totals cover the full history of the {built:,} listed repositories. '
-        f'{publishing:,} of them have {community_releases:,} published releases and prereleases. '
-        'Downloads count files across all platforms, including releases that may predate my contribution.', '',
-        'Games are grouped by Steam App ID or title from approved MihawkOS reports.', '',
-        '</details>',
+        details.append(f'| {project_link(p)} | {release_link(p)} | {p["downloads"]:,} | '
+                       f'{p["stars"]:,} | {p["pushed"]:%Y-%m-%d} |')
+    details += [
+        '', '## How the totals work', '',
+        f'- [Project stars]({site}/#stars) adds up the stars on my six featured profile repositories.',
+        f'- [Total Downloads]({site}/#downloads) counts release asset downloads from all '
+        f'{sum(p["releases"] for p in projects):,} published releases and prereleases across my '
+        f'{len(projects)} public repositories. One person can download several files.',
+        f'- [Built on My Work](BUILT-ON.md) lists {built:,} public repositories that credit me or '
+        'document use of my projects. Each entry links to the evidence.',
+        f'- [Community stars]({site}/#community-stars) counts stars earned by those projects.',
+        f'- [Community downloads]({site}/#community-downloads) covers {community_releases:,} releases '
+        f'and prereleases in {publishing:,} of those repositories. This includes all platforms and '
+        'versions that may predate my contribution.',
+        f'- [MihawkOS compatibility]({site}/{COMPAT}/) groups approved reports by Steam App ID '
+        'or game title. Reports include unsuccessful tests.', '',
+        '[Download the data](metrics.json)',
     ]
+    (ROOT / "STATS.md").write_text("\n".join(details)+"\n")
     svg = stats_svg(stars, downloads, built, community_stars, community_downloads, alt)
     for group, width, top, height in ((metrics, 300, 0, 132), (reach, 450, 132, 124)):
         for idx, (key, label) in enumerate(group):

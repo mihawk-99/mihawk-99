@@ -1,4 +1,7 @@
 import unittest
+from datetime import datetime, timezone
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 import adoption as a
@@ -99,6 +102,22 @@ class AdoptionTests(unittest.TestCase):
             with self.assertRaises(a.CodeSearchLimited):
                 a.gh("search/code")
             sleep.assert_not_called()
+
+    def test_short_activity_and_full_stats_refresh_together(self):
+        pushed = datetime(2026, 12, 31, tzinfo=timezone.utc)
+        projects = [dict(name=name, repo=repo, stars=1, releases=0, downloads=0,
+                         latest=None, pushed=pushed) for repo, name in dashboard.REPOS.items()]
+        with TemporaryDirectory() as folder, patch.object(dashboard, "ROOT", Path(folder)):
+            readme, _ = dashboard.render(projects, 12, pushed.date(), [])
+            self.assertEqual(readme.count("<tr>"), 3)
+            self.assertIn("12 games reported", readme)
+            self.assertIn("STATS.md", readme)
+            self.assertNotIn("Last push", readme)
+            stats = (Path(folder) / "STATS.md").read_text()
+            self.assertIn("Last push", stats)
+            self.assertIn("Updated Dec 31, 2026", stats)
+            for repo in dashboard.REPOS:
+                self.assertIn(repo, stats)
 
     def test_no_empty_publish(self):
         with self.assertRaises(ValueError):
