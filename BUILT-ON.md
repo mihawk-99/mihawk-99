@@ -1,6 +1,6 @@
 # 🦋 Built on My Work
 
-**431 public GitHub repositories** credit [Mihawk](https://github.com/mihawk-99) or document use of one of my projects. Each link in the evidence column opens the file at the matching line.
+**432 public GitHub repositories** credit [Mihawk](https://github.com/mihawk-99) or document use of one of my projects. Each link in the evidence column opens the file at the matching line.
 
 The [daily scan](.github/workflows/profile.yml) looks for my handle and PS5 project names in READMEs, plus my handle in submodules, credits, notices, Makefiles and shell scripts. It checks the surrounding text for attribution or use and counts each GitHub repository ID once. My repositories, GitHub forks, personal profile repositories and known link lists are excluded.
 
@@ -103,6 +103,7 @@ This measures public documentation. It can miss private work, unindexed files an
 | [drix93/ps5-strata-lm](https://github.com/drix93/ps5-strata-lm) | [Project reference](https://github.com/drix93/ps5-strata-lm/blob/0d14f9f55f18f8b09a8c9b489e4f65551b029594/README.md#L146) |
 | [dutz-ro/hercules-recompiled-ps5](https://github.com/dutz-ro/hercules-recompiled-ps5) | [Named dependency](https://github.com/dutz-ro/hercules-recompiled-ps5/blob/08712ad12cc525af0d4b6b86dbffefd73b9828ee/README.md#L89) |
 | [edisnord/outsider-ps5](https://github.com/edisnord/outsider-ps5) | [Project reference](https://github.com/edisnord/outsider-ps5/blob/c78e71e557ddd219a14e9cb17cfa95b1cc313103/README.md#L6) |
+| [edmaren/ps5-vicefx](https://github.com/edmaren/ps5-vicefx) | [Attribution](https://github.com/edmaren/ps5-vicefx/blob/2e7394dc9fe2834bf8cfbae1bb8f3dfef949ed46/README.md#L793) |
 | [elaporta/mhp3rd-ps5](https://github.com/elaporta/mhp3rd-ps5) | [Attribution](https://github.com/elaporta/mhp3rd-ps5/blob/84a7b24cc41f7fb2f84aff982ee3416a56caad79/README.md#L129) |
 | [elripalda/2K28-PS5](https://github.com/elripalda/2K28-PS5) | [Project reference](https://github.com/elripalda/2K28-PS5/blob/67102e842360b0e8ea300c2cec446ad0feb3e043/README.md#L148) |
 | [elripalda/dbz-budokai3-ps5](https://github.com/elripalda/dbz-budokai3-ps5) | [Attribution](https://github.com/elripalda/dbz-budokai3-ps5/blob/fe52be46b0f635d06fbfc8df33463c8e5b9e83bb/README.md#L147) |
