@@ -1,0 +1,53 @@
+import unittest
+from unittest.mock import patch
+
+import adoption as a
+
+
+class AdoptionTests(unittest.TestCase):
+    def count(self, *rows):
+        return a.count_projects({"PS5_Vulkan", "PS5_RetroArch", "MiFTP"}, rows)
+
+    def doc(self, text, path="README.md", name="other/project", key=1):
+        return key, name, "a"*40, path, text
+
+    def test_combined_evidence_counts_once_and_cites_source(self):
+        hits = self.count(self.doc("# Credits\nThanks to mihawk-99"),
+                          self.doc("# build\ngit clone https://github.com/mihawk-99/MiFTP.git","build.sh"),
+                          self.doc("Built with PS5_Vulkan and PS5_RetroArch"))
+        self.assertEqual(len(hits), 1)
+        self.assertIn("build.sh#L2", a.report(hits))
+
+    def test_forks_and_private(self):
+        for excluded in ("isPrivate","isFork"):
+            with patch.object(a,"graphql",return_value={"r0":{"isFork":False, "isPrivate":False, excluded:True}}):
+                self.assertEqual(list(a.files({"other/project": {"README.md"}})), [])
+
+    def test_no_incidental_matches(self):
+        self.assertFalse(self.count(self.doc("Thanks to mihawk-99",name="mihawk-99/example"),
+                                    self.doc("Thanks to mihawk-99",name="abby/abby"),
+                                    self.doc("Thanks to mihawk-990"),
+                                    self.doc("PS5 Vulkan games"),
+                                    self.doc("Built on https://github.com/unrelated/PS5_Vulkan"),
+                                    self.doc("See also https://github.com/mihawk-99/PS5_Vulkan"),
+                                    self.doc("https://github.com/mihawk-99/PS5_Vulkan")))
+
+    def test_credit_and_dependency(self):
+        hits = self.count(self.doc("**MiHawk-99**","docs/CREDITS.md"),
+                          self.doc("Requires PS5_Vulkan",key=2,name="other/second"))
+        self.assertEqual(len(hits), 2)
+        self.assertEqual(len(a.report(hits).split("/blob/"))-1,2)
+
+    def test_no_empty_publish(self):
+        with self.assertRaises(ValueError):
+            a.report([])
+
+    def test_incomplete_search(self):
+        result = dict(repositoryCount=5, pageInfo={"hasNextPage":False}, nodes=[])
+        with patch.object(a,"graphql",return_value={"search":result}):
+            with self.assertRaises(RuntimeError):
+                a.readme_search(["mihawk-99"])
+
+
+if __name__ == "__main__":
+    unittest.main()

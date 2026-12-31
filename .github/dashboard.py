@@ -1,4 +1,5 @@
 """Refresh Mihawk's public portfolio. Requires Python 3 and the GitHub CLI."""
+import adoption
 import json
 import re
 import subprocess
@@ -62,7 +63,7 @@ def release_link(p, include_name=False):
     return f'<a href="{url}">{prefix}{label}</a>'
 
 
-def render(projects, games, today):
+def render(projects, games, today, built):
     stars = sum(p["stars"] for p in projects)
     downloads = sum(p["downloads"] for p in projects)
     ordered = sorted(projects, key=lambda p: p["pushed"], reverse=True)
@@ -70,16 +71,16 @@ def render(projects, games, today):
     released = sorted((p for p in projects if p["latest"]),
                       key=lambda p: p["latest"]["published_at"], reverse=True)
     divider = " &nbsp;·&nbsp; "
-    alt = f"{stars:,} project stars, {downloads:,} release asset downloads, {games:,} games tested on MihawkOS"
+    alt = f"{stars:,} project stars, {downloads:,} release asset downloads, 🦋 Built on My Work — {built:,} public repositories"
     text = [
         '<p align="center">',
-        f'  <img src="./dashboard.svg" width="100%" alt="{alt}">',
+        f'  <a href="https://github.com/{OWNER}/{OWNER}/blob/main/BUILT-ON.md"><img src="./dashboard.svg" width="100%" alt="{alt}"></a>',
         '</p>', '',
     ]
     if released:
         latest = divider.join(release_link(p, True) for p in released[:3])
         text += ['<p align="center">', f'  <strong>Latest releases</strong> &nbsp; {latest}', '</p>', '']
-    text += ['<details>', '<summary>Project activity and game compatibility</summary>', '']
+    text += ['<details>', '<summary>Project activity, credits and MihawkOS compatibility</summary>', '']
     if active:
         text += ['**Updated in the last 30 days** &nbsp; ' +
                  divider.join(project_link(p) for p in active), '']
@@ -93,20 +94,21 @@ def render(projects, games, today):
                     f'<td>{p["pushed"]:%Y-%m-%d}</td></tr>')
     text += [
         '</table>', '',
-        f'[Explore {games:,} tested games](https://mihawk-99.github.io/{COMPAT}/) · '
+        f'[🦋 {built:,} public repositories credit or use my work](https://github.com/{OWNER}/{OWNER}/blob/main/BUILT-ON.md)', '',
+        f'[MihawkOS compatibility · {games:,} games reported](https://mihawk-99.github.io/{COMPAT}/) · '
         f'[Report a game](https://mihawk-99.github.io/{COMPAT}/report/)', '',
         'Stars and release asset downloads cover the six projects above, including prereleases. '
         'Games are grouped by Steam App ID or title from approved MihawkOS reports.', '',
         '</details>',
     ]
-    return "\n".join(text), stats_svg(stars, downloads, games, alt)
+    return "\n".join(text), stats_svg(stars, downloads, built, alt)
 
 
-def stats_svg(stars, downloads, games, alt):
+def stats_svg(stars, downloads, built, alt):
     star = '<path d="m12 2 3 6.4 7 1-5 5 1.1 7L12 18l-6.1 3.4 1.1-7-5-5 7-1z"/>'
     arrow = '<path d="M12 2v13m-5-5 5 5 5-5M3 15v4q0 2 2 2h14q2 0 2-2v-4"/>'
-    pad = ('<path d="M8 6h8q4 0 5 5l1 6c.5 4-3 4-6-1H8c-3 5-6.5 5-6 1l1-6q1-5 5-5Z"/>'
-           '<path d="M5.5 11H10m-2.25-2.25v4.5M15 12h.2m2.3-2h.2"/>')
+    butterfly = ('<path stroke="none" fill="#64cfff" d="M11.4 11C8 5 1 1 1 5c0 4 1 7 6 8-5 1-3 8 1 7 2-.5 3-3 3.4-6ZM12.6 11C16 5 23 1 23 5c0 4-1 7-6 8 5 1 3 8-1 7-2-.5-3-3-3.4-6Z"/>'
+                 '<path stroke-width="1.35" d="M12 16V9m0 1-2-5m2 5 2-5"/>')
     parts = [f"""<svg xmlns="http://www.w3.org/2000/svg" width="900" height="132" viewBox="0 0 900 132" role="img">
   <title>{alt}</title>
   <defs>
@@ -125,7 +127,7 @@ def stats_svg(stars, downloads, games, alt):
   <rect x="1" y="1" width="898" height="130" rx="15" fill="none" stroke="#273958"/>"""]
     items = [(stars, "Project stars", star, "#ffd381"),
              (downloads, "Release downloads", arrow, "#79ceff"),
-             (games, "Games tested", pad, "#79ceff")]
+             (built, "Built on My Work", butterfly, "#b3ebff")]
     for index, (value, label, symbol, color) in enumerate(items):
         parts.append(f"""  <g transform="translate({150+300*index} 0)" font-family="Arial, sans-serif" text-anchor="middle">
     <text y="61" font-size="37" fill="#f3f8ff" font-weight="bold">{value:,}</text>
@@ -142,7 +144,8 @@ def main():
         raise ValueError("Expected one dashboard section in README.md")
     games = games_tested(api(f"{COMPAT}/contents/data/reports.json", "-H", "Accept: application/vnd.github.raw+json"))
     rows = [project(repo) for repo in REPOS]
-    text, svg = render(rows, games, datetime.now(timezone.utc).date())
+    built = adoption.scan()
+    text, svg = render(rows, games, datetime.now(timezone.utc).date(), built)
     (ROOT / "dashboard.svg").write_text(svg)
     readme.write_text(old.split(START)[0] + START + "\n" + text + "\n" + END + old.split(END)[1])
 
