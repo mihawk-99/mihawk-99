@@ -21,7 +21,7 @@ class AdoptionTests(unittest.TestCase):
     def test_forks_and_private(self):
         for excluded in ("isPrivate","isFork"):
             with patch.object(a,"graphql",return_value={"r0":{"isFork":False, "isPrivate":False, excluded:True}}):
-                self.assertEqual(list(a.files({"other/project": {"README.md"}})), [])
+                self.assertEqual(list(a.files({"other/project": {"README.md"}}, {})), [])
 
     def test_no_incidental_matches(self):
         self.assertFalse(self.count(self.doc("Thanks to mihawk-99",name="mihawk-99/example"),
@@ -37,6 +37,18 @@ class AdoptionTests(unittest.TestCase):
                           self.doc("Requires PS5_Vulkan",key=2,name="other/second"))
         self.assertEqual(len(hits), 2)
         self.assertEqual(len(a.report(hits).split("/blob/"))-1,2)
+
+    def test_star_order(self):
+        hits = self.count(self.doc("Thanks to Mihawk-99"),
+                          self.doc("Requires PS5_Vulkan",key=2,name="other/second"))
+        self.assertEqual([r["stars"] for r in a.ranked(hits, {"other/project":(1,""), "other/second":(5,"C")})], [5,1])
+
+    def test_wait_for_rate_limit(self):
+        fail = a.subprocess.CompletedProcess([],1,b"",b"try again in 9.15s (HTTP 429)")
+        ok = a.subprocess.CompletedProcess([],0,b"{}",b"")
+        with patch.object(a.subprocess, "run", side_effect=[fail,ok]), patch.object(a.time, "sleep") as sleep:
+            self.assertEqual(a.gh("search/code"), {})
+            self.assertGreater(sleep.call_args.args[0], 9.15)
 
     def test_no_empty_publish(self):
         with self.assertRaises(ValueError):

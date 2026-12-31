@@ -17,7 +17,7 @@
 
 <!-- dashboard:start -->
 <p align="center">
-  <a href="https://github.com/mihawk-99/mihawk-99/blob/main/BUILT-ON.md"><img src="./dashboard.svg" width="100%" alt="1,613 project stars, 223,848 release asset downloads, 🦋 Built on My Work — 431 public repositories"></a>
+  <a href="https://github.com/mihawk-99/mihawk-99/blob/main/BUILT-ON.md"><img src="./dashboard.svg" width="100%" alt="1,613 project stars, 223,856 release asset downloads, 🦋 Built on My Work — 431 public repositories"></a>
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@
 <table>
 <tr><th>Project</th><th>Latest release</th><th>Downloads</th><th>Stars</th><th>Last push</th></tr>
 <tr><td><a href="https://github.com/mihawk-99/PS5_VulkanTemplate">Vulkan Template</a></td><td>—</td><td align="right">0</td><td align="right">92</td><td>2026-12-31</td></tr>
-<tr><td><a href="https://github.com/mihawk-99/PS5_Mariachii">Mariachii</a></td><td><a href="https://github.com/mihawk-99/PS5_Mariachii/releases/tag/nightly-ea9f61a">nightly-ea9f61a</a></td><td align="right">37,493</td><td align="right">406</td><td>2026-12-31</td></tr>
+<tr><td><a href="https://github.com/mihawk-99/PS5_Mariachii">Mariachii</a></td><td><a href="https://github.com/mihawk-99/PS5_Mariachii/releases/tag/nightly-ea9f61a">nightly-ea9f61a</a></td><td align="right">37,501</td><td align="right">406</td><td>2026-12-31</td></tr>
 <tr><td><a href="https://github.com/mihawk-99/PS5_MihawkOS">MihawkOS</a></td><td><a href="https://github.com/mihawk-99/PS5_MihawkOS/releases/tag/v10.0.0-alpha-10">v10.0.0-alpha-10</a></td><td align="right">46,734</td><td align="right">440</td><td>2026-11-27</td></tr>
 <tr><td><a href="https://github.com/mihawk-99/PS5_RetroArch">RetroArch</a></td><td><a href="https://github.com/mihawk-99/PS5_RetroArch/releases/tag/v4.7.0-beta-4">v4.7.0-beta-4</a></td><td align="right">139,053</td><td align="right">495</td><td>2026-11-22</td></tr>
 <tr><td><a href="https://github.com/mihawk-99/PS5_Vulkan">PS5 Vulkan</a></td><td>—</td><td align="right">0</td><td align="right">127</td><td>2026-11-10</td></tr>

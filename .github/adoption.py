@@ -18,13 +18,21 @@ README = "README.md"
 
 
 def gh(*args):
-    for attempt in range(3):
+    for attempt in range(6):
         p = subprocess.run(["gh", "api", *args], capture_output=True, timeout=100)
         if p.returncode == 0:
             return json.loads(p.stdout)
-        if attempt == 2 or b"HTTP 401" in p.stderr:
+        if attempt == 5 or b"HTTP 401" in p.stderr:
             raise RuntimeError(p.stderr.decode(errors="replace")[:300])
-        time.sleep(65 if b"rate limit" in p.stderr.lower() else 5)
+        retry = re.search(rb"try again in ([0-9.]+)s", p.stderr, re.I)
+        if retry:
+            delay = float(retry[1]) + 3
+        elif b"rate limit" in p.stderr.lower() or b"HTTP 429" in p.stderr:
+            delay = 65 * (attempt + 1)
+        else:
+            delay = 5 * (attempt + 1)
+        print(f"GitHub requested a retry. Waiting {delay:.1f}s", flush=True)
+        time.sleep(delay)
 
 
 def graphql(query, **args):
@@ -74,10 +82,10 @@ def code_search():
     for selector in CODE_FILTERS:
         page = 1
         while True:
-            time.sleep(max(0, last+6.2-time.monotonic()))
-            last = time.monotonic()
+            time.sleep(max(0, last+12-time.monotonic()))
             data = gh("search/code", "-X", "GET", "-f", f"q={OWNER} in:file {selector} -user:{OWNER}",
                       "-F", "per_page=100", "-F", f"page={page}")
+            last = time.monotonic()
             if data["incomplete_results"] or data["total_count"] > 1000:
                 raise RuntimeError(f"Incomplete code search for {selector}")
             for item in data["items"]:
@@ -103,7 +111,7 @@ def discover(projects):
     return paths
 
 
-def files(paths):
+def files(paths, metadata):
     """Read text and pin each citation to its corresponding revision."""
     names = sorted(paths)
     for start in range(0, len(names), 18):
@@ -114,12 +122,13 @@ def files(paths):
             blobs = " ".join('f%d:object(expression:%s){... on Blob{text isTruncated}}' %
                              (j,json.dumps("HEAD:"+path)) for j,path in enumerate(sorted(paths[name])))
             fields.append('r%d:repository(owner:%s,name:%s){databaseId nameWithOwner isFork isPrivate '
-                          'defaultBranchRef{target{oid}} %s}' % (i,json.dumps(owner),json.dumps(repo),blobs))
+                          'stargazerCount primaryLanguage{name} defaultBranchRef{target{oid}} %s}' % (i,json.dumps(owner),json.dumps(repo),blobs))
         data = graphql("query {" + " ".join(fields) + "}")
         for i,name in enumerate(batch):
             row = data[f"r{i}"]
             if row["isPrivate"] or row["isFork"] or not external(row["nameWithOwner"]):
                 continue
+            metadata[row["nameWithOwner"]] = (row["stargazerCount"], (row["primaryLanguage"] or {}).get("name", ""))
             for j,path in enumerate(sorted(paths[name])):
                 blob = row[f"f{j}"]
                 if blob and blob.get("text") and not blob["isTruncated"]:
@@ -201,6 +210,14 @@ def count_projects(projects, documents):
     return sorted(hits.values(),key=lambda h:h[1].lower())
 
 
+def ranked(hits, metadata):
+    records = []
+    for _, repo, sha, path, line, reason in hits:
+        stars, language = metadata[repo]
+        records.append(dict(repo=repo, stars=stars, language=language, evidence=f"{sha}/{quote(path)}#L{line}", kind=reason))
+    return sorted(records, key=lambda r: (-r["stars"], r["repo"].lower()))
+
+
 def report(hits):
     if not hits:
         raise ValueError("No public evidence returned. Keeping the last successful dashboard.")
@@ -228,7 +245,8 @@ def report(hits):
 def scan():
     projects = public_projects()
     paths = discover(projects)
-    hits = count_projects(projects, files(paths))
+    metadata = {}
+    hits = count_projects(projects, files(paths, metadata))
     output = report(hits)
     destination = ROOT / "BUILT-ON.md"
     if destination.exists():
@@ -236,4 +254,4 @@ def scan():
         if len(hits) < previous * 0.9:
             raise RuntimeError("Public count dropped over 10%. Check search coverage before publishing.")
     destination.write_text(output)
-    return len(hits)
+    return ranked(hits, metadata)

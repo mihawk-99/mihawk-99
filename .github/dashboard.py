@@ -144,7 +144,10 @@ def main():
         raise ValueError("Expected one dashboard section in README.md")
     games = games_tested(api(f"{COMPAT}/contents/data/reports.json", "-H", "Accept: application/vnd.github.raw+json"))
     rows = [project(repo) for repo in REPOS]
-    built = adoption.scan()
+    ranked = adoption.scan()
+    built = len(ranked)
+    data = {"projects": [{k:p[k] for k in ("repo","name","stars","downloads")} for p in rows], "community": ranked}
+    (ROOT / "metrics.json").write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n")
     text, svg = render(rows, games, datetime.now(timezone.utc).date(), built)
     (ROOT / "dashboard.svg").write_text(svg)
     readme.write_text(old.split(START)[0] + START + "\n" + text + "\n" + END + old.split(END)[1])
