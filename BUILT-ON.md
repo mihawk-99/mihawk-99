@@ -307,7 +307,7 @@ This measures public documentation. It can miss private work, unindexed files an
 | [Portablelle/OpenNOW-PS5](https://github.com/Portablelle/OpenNOW-PS5) | [Project reference](https://github.com/Portablelle/OpenNOW-PS5/blob/f1a906b5242d110e3ee10accfa1517ca50bf11fd/README.md#L83) |
 | [premohq/PlayTendoh](https://github.com/premohq/PlayTendoh) | [Project reference](https://github.com/premohq/PlayTendoh/blob/ab7537101937782cf100654b19ecdec0640b7759/README.md#L322) |
 | [premohq/PS5-ARTCRAFT](https://github.com/premohq/PS5-ARTCRAFT) | [Project reference](https://github.com/premohq/PS5-ARTCRAFT/blob/67c21dc7bc9f0523df245057396147f870b7dc00/README.md#L209) |
-| [Press5elect/Cemu-PS5](https://github.com/Press5elect/Cemu-PS5) | [Project reference](https://github.com/Press5elect/Cemu-PS5/blob/4ec9ff3b761db7bca2ad03d4945e435da94a0ee7/README.md#L225) |
+| [Press5elect/Cemu-PS5](https://github.com/Press5elect/Cemu-PS5) | [Project reference](https://github.com/Press5elect/Cemu-PS5/blob/712c5afc4cf49556f6a2ae1e7e807e436df2505e/README.md#L225) |
 | [Press5elect/LCS](https://github.com/Press5elect/LCS) | [Named dependency](https://github.com/Press5elect/LCS/blob/f2743ad1b2f5cc73cb849faaafb093b55e987016/README.md#L256) |
 | [Press5elect/OGBox](https://github.com/Press5elect/OGBox) | [Build reference](https://github.com/Press5elect/OGBox/blob/f7683c4cb79576b21fe3b9240fe01525959f0347/ps5/tools/bootstrap.sh#L76) |
 | [Press5elect/PSGopher](https://github.com/Press5elect/PSGopher) | [Attribution](https://github.com/Press5elect/PSGopher/blob/17a47076d13bb049bf8a29fa2980c86f93cb2c5a/README.md#L85) |
@@ -405,7 +405,7 @@ This measures public documentation. It can miss private work, unindexed files an
 | [tibelchior/UT3-PS5](https://github.com/tibelchior/UT3-PS5) | [Project reference](https://github.com/tibelchior/UT3-PS5/blob/b8c64b38e08cb9d58a0d9da0eb48f86c6dcd0ff9/README.md#L5) |
 | [tibelchior/UT99-PS5](https://github.com/tibelchior/UT99-PS5) | [Project reference](https://github.com/tibelchior/UT99-PS5/blob/0d3fd7a2e26acd6f74e53a505a0fcb79ab439398/README.md#L6) |
 | [tmghd272/ProsperoCraft](https://github.com/tmghd272/ProsperoCraft) | [Project reference](https://github.com/tmghd272/ProsperoCraft/blob/bc7ce9cdb8f3a0a520eae76603cc0ee8897a23fc/README.md#L129) |
-| [toroidx/ORBIT-PS5](https://github.com/toroidx/ORBIT-PS5) | [Project reference](https://github.com/toroidx/ORBIT-PS5/blob/ebb8230e0d3795c14f0cf4d07805ed73a87e8030/README.md#L158) |
+| [toroidx/ORBIT-PS5](https://github.com/toroidx/ORBIT-PS5) | [Project reference](https://github.com/toroidx/ORBIT-PS5/blob/2655d9e0ca50b2cf0ec773c3e054e1f57ae91dd2/README.md#L158) |
 | [tryjumping1993/recomp-launcher](https://github.com/tryjumping1993/recomp-launcher) | [Attribution](https://github.com/tryjumping1993/recomp-launcher/blob/a87827d84cf23f3cf6de93cb70af6b1f19308f4d/README.md#L58) |
 | [tsuramatsu1/psp5](https://github.com/tsuramatsu1/psp5) | [Project reference](https://github.com/tsuramatsu1/psp5/blob/d7e15a035563ba32f2f0691e4111b56c86724f44/README.md#L215) |
 | [utmostmick0/ProsperoEden-Encore](https://github.com/utmostmick0/ProsperoEden-Encore) | [Project reference](https://github.com/utmostmick0/ProsperoEden-Encore/blob/b4761d3bf90f704ae55a25ea16d5b2032a035e51/README.md#L489) |

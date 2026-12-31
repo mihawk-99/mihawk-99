@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="132" viewBox="0 0 900 132" role="img">
-  <title>1,613 project stars, 226,388 release asset downloads, 🦋 Built on My Work — 431 public repositories</title>
+  <title>1,613 project stars, 226,432 release asset downloads, 🦋 Built on My Work — 431 public repositories</title>
   <defs>
     <linearGradient id="sky" x2=".85" y2="1">
       <stop stop-color="#101e38"/><stop offset=".55" stop-color="#050d20"/><stop offset="1" stop-color="#0b1d39"/>
@@ -20,7 +20,7 @@
     <text x="15" y="96" font-size="18" fill="#c6dcf8">Project stars</text>
   </g>
   <g transform="translate(450 0)" font-family="Arial, sans-serif" text-anchor="middle">
-    <text y="61" font-size="37" fill="#f3f8ff" font-weight="bold">226,388</text>
+    <text y="61" font-size="37" fill="#f3f8ff" font-weight="bold">226,432</text>
     <g transform="translate(-81.5 79) scale(.85)" fill="none" stroke="#79ceff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M3 15v4q0 2 2 2h14q2 0 2-2v-4"/></g>
     <text x="15" y="96" font-size="18" fill="#c6dcf8">Total Downloads</text>
   </g>
