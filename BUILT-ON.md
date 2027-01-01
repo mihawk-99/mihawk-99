@@ -1,6 +1,6 @@
 # 🦋 Built on My Work
 
-**432 public GitHub repositories** credit [Mihawk](https://github.com/mihawk-99) or document use of one of my projects. Each link in the evidence column opens the file at the matching line.
+**437 public GitHub repositories** credit [Mihawk](https://github.com/mihawk-99) or document use of one of my projects. Each link in the evidence column opens the file at the matching line.
 
 The [daily scan](.github/workflows/profile.yml) looks for my handle and PS5 project names in READMEs, plus my handle in submodules, credits, notices, Makefiles and shell scripts. It checks the surrounding text for attribution or use and counts each GitHub repository ID once. My repositories, GitHub forks, personal profile repositories and known link lists are excluded.
 
@@ -10,21 +10,23 @@ This measures public documentation. It can miss private work, unindexed files an
 | --- | --- |
 | [10020301-Omega/Unofficial_UZDoom-PS5](https://github.com/10020301-Omega/Unofficial_UZDoom-PS5) | [Project reference](https://github.com/10020301-Omega/Unofficial_UZDoom-PS5/blob/a1c00ef049e41c621e8b1dcd1772bf0445b5202b/README.md#L6) |
 | [7tg/futbol13](https://github.com/7tg/futbol13) | [Project reference](https://github.com/7tg/futbol13/blob/ba3b7e98f92fcbaf6dcac16e786cabdd207d7474/.gitmodules#L9) |
-| [7tg/sahin](https://github.com/7tg/sahin) | [Project reference](https://github.com/7tg/sahin/blob/bbdfb0cd87082625ead51123793e48275b0a059e/.gitmodules#L9) |
+| [7tg/sahin](https://github.com/7tg/sahin) | [Project reference](https://github.com/7tg/sahin/blob/e7158eeb5a1a84c2c3a2863610b254b28220b725/.gitmodules#L9) |
 | [8BiTw0LF/VeyAmux](https://github.com/8BiTw0LF/VeyAmux) | [Project reference](https://github.com/8BiTw0LF/VeyAmux/blob/3a3bf22c4a2d9055e6d91239284a436b813b72cb/README.md#L999) |
-| [8BiTw0LF/VeyAmux-PS5](https://github.com/8BiTw0LF/VeyAmux-PS5) | [Project reference](https://github.com/8BiTw0LF/VeyAmux-PS5/blob/a1a7bf40621bea4d11dda0df9491cac9da6541b2/README.md#L64) |
-| [aarvsn/PS5Droid](https://github.com/aarvsn/PS5Droid) | [Project reference](https://github.com/aarvsn/PS5Droid/blob/9f8ba74445e07c1852f783a74d706cc27dff2f1b/README.md#L28) |
+| [8BiTw0LF/VeyAmux-PS5](https://github.com/8BiTw0LF/VeyAmux-PS5) | [Project reference](https://github.com/8BiTw0LF/VeyAmux-PS5/blob/16a728fac9a389a70ddc73aaf1a390b37f3fff11/README.md#L64) |
+| [aarvsn/PS5Droid](https://github.com/aarvsn/PS5Droid) | [Project reference](https://github.com/aarvsn/PS5Droid/blob/a41e962ba77f88d0d3c4bf05ee6ae9f6b707202f/README.md#L28) |
 | [abhi245y/PS5LM-Plus](https://github.com/abhi245y/PS5LM-Plus) | [Project reference](https://github.com/abhi245y/PS5LM-Plus/blob/6729b4acbaf65e23b2e8bc8708b2acba524a7aa8/README.md#L146) |
 | [actuallyssstaris/ProjectCadence](https://github.com/actuallyssstaris/ProjectCadence) | [Project reference](https://github.com/actuallyssstaris/ProjectCadence/blob/56af107c2ff37ac0805c99a7e69fb79e868117f9/README.md#L153) |
 | [actuallyssstaris/scda-ps5](https://github.com/actuallyssstaris/scda-ps5) | [Project reference](https://github.com/actuallyssstaris/scda-ps5/blob/940536c8bce7b7bbf715f3990c5966739826bfea/README.md#L28) |
 | [akiba-tokyo-jp/PS5-AI-MOSS-Image](https://github.com/akiba-tokyo-jp/PS5-AI-MOSS-Image) | [Attribution](https://github.com/akiba-tokyo-jp/PS5-AI-MOSS-Image/blob/0750f20acab6a125e3a062292a7fd22fef81a0c2/THIRD_PARTY_NOTICES.md#L15) |
 | [akiba-tokyo-jp/PS5-AI-WAI](https://github.com/akiba-tokyo-jp/PS5-AI-WAI) | [Project reference](https://github.com/akiba-tokyo-jp/PS5-AI-WAI/blob/361c1a45b894cb016be097b6a7bb21d62c81f113/README.md#L196) |
 | [akiba-tokyo-jp/PS5-Vulkan-Inference](https://github.com/akiba-tokyo-jp/PS5-Vulkan-Inference) | [Project reference](https://github.com/akiba-tokyo-jp/PS5-Vulkan-Inference/blob/9c4bcc0e56b4473007485488831e12e3cc5ac7d3/NOTICE.md#L4) |
-| [anarqz/MKWRecompMP](https://github.com/anarqz/MKWRecompMP) | [Build reference](https://github.com/anarqz/MKWRecompMP/blob/9e1e27ffd0f92613d2542333e0d9514913943f14/ps5/toolchain/setup.sh#L33) |
+| [anarqz/MKWRecompMP](https://github.com/anarqz/MKWRecompMP) | [Build reference](https://github.com/anarqz/MKWRecompMP/blob/da18aecbfcac32235916f258078baa5873c151a0/ps5/toolchain/setup.sh#L33) |
 | [aryansx/bo2-ps5-patch](https://github.com/aryansx/bo2-ps5-patch) | [Project reference](https://github.com/aryansx/bo2-ps5-patch/blob/99ad69fe05a606d565c43b2644b94cf34431429e/README.md#L69) |
 | [awaisa123/coverflow](https://github.com/awaisa123/coverflow) | [Project reference](https://github.com/awaisa123/coverflow/blob/70a0373d640eca31e82629a8b1376cf752b7e2a0/README.md#L123) |
 | [ayanemran/dread-ps5](https://github.com/ayanemran/dread-ps5) | [Project reference](https://github.com/ayanemran/dread-ps5/blob/513fac6f081e294fa6b0bb52393d36291d05ef2f/CREDITS.md#L12) |
 | [ayanemran/faceship-ps5](https://github.com/ayanemran/faceship-ps5) | [Project reference](https://github.com/ayanemran/faceship-ps5/blob/6e56579c3b924d67b2228d162bd11bf1027ba741/CREDITS.md#L8) |
+| [Aykoth/Exiled-Kingdoms-Recompiled](https://github.com/Aykoth/Exiled-Kingdoms-Recompiled) | [Attribution](https://github.com/Aykoth/Exiled-Kingdoms-Recompiled/blob/05d25dd8730c299f20c688b73ca21e07b453de11/README.md#L97) |
+| [Aykoth/majoras-mask-3d-recompiled-ps5](https://github.com/Aykoth/majoras-mask-3d-recompiled-ps5) | [Named dependency](https://github.com/Aykoth/majoras-mask-3d-recompiled-ps5/blob/0fd20ee397c0e99b5f336790038513d5da4128c1/README.md#L68) |
 | [Aznracer/Longshot-Trinity](https://github.com/Aznracer/Longshot-Trinity) | [Project reference](https://github.com/Aznracer/Longshot-Trinity/blob/7e64a29241602a65fd82c92adcc0c8ad97c5ee1a/README.md#L414) |
 | [BeegSchmooze/Fable2PS5](https://github.com/BeegSchmooze/Fable2PS5) | [Project reference](https://github.com/BeegSchmooze/Fable2PS5/blob/d643e8ce57a09f6b31b0a93ce092264cdcee7431/README.md#L283) |
 | [BeLikeBrett/WoWPS5](https://github.com/BeLikeBrett/WoWPS5) | [Project reference](https://github.com/BeLikeBrett/WoWPS5/blob/941cc44cb0b3f55781edfb0f40d1d9f5c764489e/README.md#L160) |
@@ -36,19 +38,20 @@ This measures public documentation. It can miss private work, unindexed files an
 | [bizkut/ps5-pokemmo](https://github.com/bizkut/ps5-pokemmo) | [Attribution](https://github.com/bizkut/ps5-pokemmo/blob/0350c0fae134e6aeae5e995466bc2782a8e219ef/README.md#L114) |
 | [bizkut/ps5-runescape](https://github.com/bizkut/ps5-runescape) | [Attribution](https://github.com/bizkut/ps5-runescape/blob/c1ae4cd0e952cd6fcc75316cf68e048ad1843156/README.md#L215) |
 | [BlackBearRevived/ProsperoEden](https://github.com/BlackBearRevived/ProsperoEden) | [Project reference](https://github.com/BlackBearRevived/ProsperoEden/blob/a26ba788222465ec7fb94dc813958fc749734e07/README.md#L34) |
-| [BlackBearRevived/ProsperoLight](https://github.com/BlackBearRevived/ProsperoLight) | [Project reference](https://github.com/BlackBearRevived/ProsperoLight/blob/972f78175fb5586c0e8dddf2479e9dbb7121db18/THIRD_PARTY_NOTICES.md#L54) |
+| [BlackBearRevived/ProsperoLight](https://github.com/BlackBearRevived/ProsperoLight) | [Project reference](https://github.com/BlackBearRevived/ProsperoLight/blob/0a7d298155210fc80ae1266a6d820263c0c3387d/THIRD_PARTY_NOTICES.md#L54) |
 | [blacklabndt/mega-mash-sisters](https://github.com/blacklabndt/mega-mash-sisters) | [Project reference](https://github.com/blacklabndt/mega-mash-sisters/blob/d06cd7af41ac02863d25cba49cb3bdc161c75f6d/README.md#L85) |
 | [Blue-Xan/asuras-wrath-ps5](https://github.com/Blue-Xan/asuras-wrath-ps5) | [Project reference](https://github.com/Blue-Xan/asuras-wrath-ps5/blob/bedd47d3d1c9def908e93b0f42b90a48e2dd2e7d/README.md#L96) |
 | [Blue-Xan/gears-of-war-3-ps5](https://github.com/Blue-Xan/gears-of-war-3-ps5) | [Attribution](https://github.com/Blue-Xan/gears-of-war-3-ps5/blob/6c336f2184806d71424e4efd196f6d071e189a9c/README.md#L121) |
 | [bornaradusin/BasePS5-FrameGen](https://github.com/bornaradusin/BasePS5-FrameGen) | [Attribution](https://github.com/bornaradusin/BasePS5-FrameGen/blob/6472bd4042e22623b10876148068a587f8da0104/README.md#L141) |
 | [bornaradusin/Blur5](https://github.com/bornaradusin/Blur5) | [Named dependency](https://github.com/bornaradusin/Blur5/blob/e195162e5231187f6b8e6b7cf9fb97cfa8160f3f/README.md#L123) |
-| [bornaradusin/PC5](https://github.com/bornaradusin/PC5) | [Project reference](https://github.com/bornaradusin/PC5/blob/f04ddc3e2ee1e50cf6e3c246551ed4a58de8171b/NOTICE.md#L28) |
+| [bornaradusin/PC5](https://github.com/bornaradusin/PC5) | [Project reference](https://github.com/bornaradusin/PC5/blob/40bf94c50a40ea012c0166eb2037f1263f280f67/NOTICE.md#L28) |
 | [breno-bgod/Nimbox](https://github.com/breno-bgod/Nimbox) | [Project reference](https://github.com/breno-bgod/Nimbox/blob/e9f2575399abb800b6be5195777bc568005fa319/README.md#L117) |
 | [BrinooTk/PS5X360](https://github.com/BrinooTk/PS5X360) | [Project reference](https://github.com/BrinooTk/PS5X360/blob/0a178708ea2138413eea60eb7625496457455137/README.md#L159) |
 | [bystritskiy/reUndr-ps5](https://github.com/bystritskiy/reUndr-ps5) | [Project reference](https://github.com/bystritskiy/reUndr-ps5/blob/254ba9491ab909e39c365eae93f2b13d1dcd555a/README.md#L207) |
 | [bystritskiy/reUndr2-ps5](https://github.com/bystritskiy/reUndr2-ps5) | [Project reference](https://github.com/bystritskiy/reUndr2-ps5/blob/2123ffcf960b9ca02049d12ccd15653658f211be/README.md#L213) |
-| [CallMeBrado/Mario-Kart-Double-Dash-PS5-Recomp](https://github.com/CallMeBrado/Mario-Kart-Double-Dash-PS5-Recomp) | [Project reference](https://github.com/CallMeBrado/Mario-Kart-Double-Dash-PS5-Recomp/blob/c50c1b86a5b0e5c788d5d02ce342fb37f81787b2/README.md#L401) |
-| [CallMeBrado/Pokopia-PS5-Recomp](https://github.com/CallMeBrado/Pokopia-PS5-Recomp) | [Project reference](https://github.com/CallMeBrado/Pokopia-PS5-Recomp/blob/1a6a317a36d30efcb278243b320eaf1ade50bace/README.md#L334) |
+| [CallMeBrado/Mario-Kart-Double-Dash-PS5-Recomp](https://github.com/CallMeBrado/Mario-Kart-Double-Dash-PS5-Recomp) | [Project reference](https://github.com/CallMeBrado/Mario-Kart-Double-Dash-PS5-Recomp/blob/e1fdd70e9da90f608634d18cda5b925556e8fe19/README.md#L405) |
+| [CallMeBrado/PokemonZA-PS5-Recomp](https://github.com/CallMeBrado/PokemonZA-PS5-Recomp) | [Project reference](https://github.com/CallMeBrado/PokemonZA-PS5-Recomp/blob/0c1d5a4afe704cd99fa6e88c13e20464d4411ee7/README.md#L235) |
+| [CallMeBrado/Pokopia-PS5-Recomp](https://github.com/CallMeBrado/Pokopia-PS5-Recomp) | [Project reference](https://github.com/CallMeBrado/Pokopia-PS5-Recomp/blob/6435cd2a3fa006da40628db8abe72f734518fec9/README.md#L334) |
 | [CallMeBrado/Super-Smash-Bros-Melee-PS5-Recomp](https://github.com/CallMeBrado/Super-Smash-Bros-Melee-PS5-Recomp) | [Project reference](https://github.com/CallMeBrado/Super-Smash-Bros-Melee-PS5-Recomp/blob/d5e66973a2dc161e4d5d971b30e741210a7cf3e3/README.md#L324) |
 | [canersin/prospero-horizon](https://github.com/canersin/prospero-horizon) | [Project reference](https://github.com/canersin/prospero-horizon/blob/864e5e9377458c10844354a6ec5fdb4dd8d0f416/README.md#L116) |
 | [ChaosTheory1075/infamous-ps5](https://github.com/ChaosTheory1075/infamous-ps5) | [Project reference](https://github.com/ChaosTheory1075/infamous-ps5/blob/c79e106756adbdbe8dd50ff42fd76b6a3fd4127d/README.md#L8) |
@@ -69,7 +72,7 @@ This measures public documentation. It can miss private work, unindexed files an
 | [cobanov/PS5LM](https://github.com/cobanov/PS5LM) | [Project reference](https://github.com/cobanov/PS5LM/blob/828786fc645cec64e3fdb2673b673b740384520a/README.md#L192) |
 | [codemasterv/The_Legend_of_Dragoon_PS5_Recomp](https://github.com/codemasterv/The_Legend_of_Dragoon_PS5_Recomp) | [Attribution](https://github.com/codemasterv/The_Legend_of_Dragoon_PS5_Recomp/blob/c86a6d2b428c957d27d082e023416426a0a05472/README.md#L16) |
 | [comatron/GridClash-PS5](https://github.com/comatron/GridClash-PS5) | [Project reference](https://github.com/comatron/GridClash-PS5/blob/b75ea2e199e5e91666d5932b7ab896216e6cc55b/README.md#L41) |
-| [coru182/reEye](https://github.com/coru182/reEye) | [Project reference](https://github.com/coru182/reEye/blob/ecd5792bf6af0cc851233b9467a68f2b5a430ad2/README.md#L348) |
+| [coru182/reEye](https://github.com/coru182/reEye) | [Project reference](https://github.com/coru182/reEye/blob/e9dcda1bef686948503348cfe50ee1c71c50c1fb/README.md#L362) |
 | [coru182/reKing](https://github.com/coru182/reKing) | [Project reference](https://github.com/coru182/reKing/blob/e1a38135b539f1ff66db5cd7f86d44cdacf8ad6b/README.md#L249) |
 | [coru182/reSplit2](https://github.com/coru182/reSplit2) | [Project reference](https://github.com/coru182/reSplit2/blob/64ca7919b3140daa046e3a646f034e307d1215cd/README.md#L267) |
 | [coru182/reSplitFP](https://github.com/coru182/reSplitFP) | [Attribution](https://github.com/coru182/reSplitFP/blob/ca803421211862cfd1b40e70c41c19e291a23a68/README.md#L177) |
@@ -92,18 +95,17 @@ This measures public documentation. It can miss private work, unindexed files an
 | [darkxex/SwanStationPS5](https://github.com/darkxex/SwanStationPS5) | [Project reference](https://github.com/darkxex/SwanStationPS5/blob/ea32e1fed1e287781becfcd26520eb12287a2c6b/README.md#L486) |
 | [daruukgames/ps5ray](https://github.com/daruukgames/ps5ray) | [Project reference](https://github.com/daruukgames/ps5ray/blob/54af1f8640d6450b265ccabafc73d48d6965e6d1/README.md#L29) |
 | [Deeaye5700/defjam-ps5](https://github.com/Deeaye5700/defjam-ps5) | [Project reference](https://github.com/Deeaye5700/defjam-ps5/blob/5f0726f662dd24309a2c3bbd066f19ab3416128d/README.md#L92) |
-| [DevOldSchool/conkers-bfd-recomp-ps](https://github.com/DevOldSchool/conkers-bfd-recomp-ps) | [Project reference](https://github.com/DevOldSchool/conkers-bfd-recomp-ps/blob/571606e327e5e93340f3050be0b8ef37a31caf85/README.md#L84) |
+| [DevOldSchool/conkers-bfd-recomp-ps](https://github.com/DevOldSchool/conkers-bfd-recomp-ps) | [Project reference](https://github.com/DevOldSchool/conkers-bfd-recomp-ps/blob/f269068e91767ac1e35cb4e14cb0680c47aee517/README.md#L84) |
 | [DevVeda/gb5](https://github.com/DevVeda/gb5) | [Project reference](https://github.com/DevVeda/gb5/blob/b2ae72838bfbf422cdda128b7b99260b018d5984/README.md#L60) |
 | [DevVeda/pokesurvivor-classic-native](https://github.com/DevVeda/pokesurvivor-classic-native) | [Project reference](https://github.com/DevVeda/pokesurvivor-classic-native/blob/e46a1aba6fb70736d85b4465887fbebf6aa54296/README.md#L94) |
-| [Dimi-Sama/Project-Chaldea](https://github.com/Dimi-Sama/Project-Chaldea) | [Project reference](https://github.com/Dimi-Sama/Project-Chaldea/blob/6df43b1655c4c56e0654acd9e0ef0d8f204f6296/scripts/package-ps5.sh#L28) |
+| [Dimi-Sama/Project-Chaldea](https://github.com/Dimi-Sama/Project-Chaldea) | [Project reference](https://github.com/Dimi-Sama/Project-Chaldea/blob/50da36138c9354e5d1798fd87568fc900c5d531a/scripts/package-ps5.sh#L28) |
 | [dmzebro/PS5_RPCS3](https://github.com/dmzebro/PS5_RPCS3) | [Named dependency](https://github.com/dmzebro/PS5_RPCS3/blob/d0ad4bb095e55ce231a52ba8130947400e307089/README.md#L12) |
 | [donoigabriel6-a11y/ProsperoBlox](https://github.com/donoigabriel6-a11y/ProsperoBlox) | [Project reference](https://github.com/donoigabriel6-a11y/ProsperoBlox/blob/24bc2706fb92aa58fcb43bf29286cfe41d6851d2/README.md#L304) |
-| [douglasdock/CrimsonFX](https://github.com/douglasdock/CrimsonFX) | [Attribution](https://github.com/douglasdock/CrimsonFX/blob/b24f8d3527025ca5098164497fe484eab696170c/README.md#L160) |
+| [douglasdock/CrimsonFX](https://github.com/douglasdock/CrimsonFX) | [Attribution](https://github.com/douglasdock/CrimsonFX/blob/295e8105a82e3cef31606c0044430a6c950e59c7/README.md#L172) |
 | [dragonscales123/DragonFightPS5](https://github.com/dragonscales123/DragonFightPS5) | [Project reference](https://github.com/dragonscales123/DragonFightPS5/blob/b5b787fd8181d8e782aac590975ff82affe53602/README.md#L75) |
-| [drix93/ps5-strata-lm](https://github.com/drix93/ps5-strata-lm) | [Project reference](https://github.com/drix93/ps5-strata-lm/blob/0d14f9f55f18f8b09a8c9b489e4f65551b029594/README.md#L146) |
+| [drix93/ps5-strata-lm](https://github.com/drix93/ps5-strata-lm) | [Project reference](https://github.com/drix93/ps5-strata-lm/blob/b2eb4b239be01f19b33d3aff8d397d09f057709a/README.md#L10) |
 | [dutz-ro/hercules-recompiled-ps5](https://github.com/dutz-ro/hercules-recompiled-ps5) | [Named dependency](https://github.com/dutz-ro/hercules-recompiled-ps5/blob/08712ad12cc525af0d4b6b86dbffefd73b9828ee/README.md#L89) |
 | [edisnord/outsider-ps5](https://github.com/edisnord/outsider-ps5) | [Project reference](https://github.com/edisnord/outsider-ps5/blob/c78e71e557ddd219a14e9cb17cfa95b1cc313103/README.md#L6) |
-| [edmaren/ps5-vicefx](https://github.com/edmaren/ps5-vicefx) | [Attribution](https://github.com/edmaren/ps5-vicefx/blob/2e7394dc9fe2834bf8cfbae1bb8f3dfef949ed46/README.md#L793) |
 | [elaporta/mhp3rd-ps5](https://github.com/elaporta/mhp3rd-ps5) | [Attribution](https://github.com/elaporta/mhp3rd-ps5/blob/84a7b24cc41f7fb2f84aff982ee3416a56caad79/README.md#L129) |
 | [elripalda/2K28-PS5](https://github.com/elripalda/2K28-PS5) | [Project reference](https://github.com/elripalda/2K28-PS5/blob/67102e842360b0e8ea300c2cec446ad0feb3e043/README.md#L148) |
 | [elripalda/dbz-budokai3-ps5](https://github.com/elripalda/dbz-budokai3-ps5) | [Attribution](https://github.com/elripalda/dbz-budokai3-ps5/blob/fe52be46b0f635d06fbfc8df33463c8e5b9e83bb/README.md#L147) |
@@ -119,6 +121,7 @@ This measures public documentation. It can miss private work, unindexed files an
 | [elripalda/wweallstars-ps5](https://github.com/elripalda/wweallstars-ps5) | [Attribution](https://github.com/elripalda/wweallstars-ps5/blob/6b22b6ef8faddd02d7fd56cf4f480835adeb6fba/README.md#L139) |
 | [felipebasurto/caliza](https://github.com/felipebasurto/caliza) | [Attribution](https://github.com/felipebasurto/caliza/blob/0d3b425add9825bc638d49607217ccd9b9f89714/ps5/tools/build-mesa-util.sh#L3) |
 | [feliperugai/lighthouse-ps5](https://github.com/feliperugai/lighthouse-ps5) | [Attribution](https://github.com/feliperugai/lighthouse-ps5/blob/00d62e38baee9c4503864f70f51aeeb744e3e007/README.md#L82) |
+| [Feowlo/Tengu](https://github.com/Feowlo/Tengu) | [Project reference](https://github.com/Feowlo/Tengu/blob/63951614780fd8ac51aad11b02fd88fcbdf22cd4/README.md#L137) |
 | [FermataRest/PS5_RetroArch](https://github.com/FermataRest/PS5_RetroArch) | [Project reference](https://github.com/FermataRest/PS5_RetroArch/blob/1e6aaaabafd4c5a044d81b348910317aa3f4c2b7/README.md#L4) |
 | [FerreiraPablo/Godot-PS5-Vulkan](https://github.com/FerreiraPablo/Godot-PS5-Vulkan) | [Project reference](https://github.com/FerreiraPablo/Godot-PS5-Vulkan/blob/e0712550000d570d18fd3028248a374c0680a33b/README.md#L26) |
 | [Finaldarkleaf/PS5SX2-NASBridge](https://github.com/Finaldarkleaf/PS5SX2-NASBridge) | [Project reference](https://github.com/Finaldarkleaf/PS5SX2-NASBridge/blob/a377d32710a5351326e734fde91df9d67c149e52/README.md#L73) |
@@ -133,7 +136,7 @@ This measures public documentation. It can miss private work, unindexed files an
 | [gangouskhan/GHWoR-PS5](https://github.com/gangouskhan/GHWoR-PS5) | [Project reference](https://github.com/gangouskhan/GHWoR-PS5/blob/8a6be39032a44befd6674369674a1a0167423b15/NOTICES.md#L11) |
 | [gatnooro/Ship-of-harkinian-Vulkan-ps4](https://github.com/gatnooro/Ship-of-harkinian-Vulkan-ps4) | [Attribution](https://github.com/gatnooro/Ship-of-harkinian-Vulkan-ps4/blob/8c88b7b38c00665c07b76eccfd1c346ca6079d34/CREDITS.md#L11) |
 | [geeohgeesus/BRPS64](https://github.com/geeohgeesus/BRPS64) | [Project reference](https://github.com/geeohgeesus/BRPS64/blob/d600198f2299e8cd5d4b5e194f7ee487ae23a84a/README.md#L187) |
-| [geeohgeesus/SmashStation-Ultimate](https://github.com/geeohgeesus/SmashStation-Ultimate) | [Project reference](https://github.com/geeohgeesus/SmashStation-Ultimate/blob/cdfedb8640ed5a5315b66ed78178860a398f2beb/NOTICE.md#L39) |
+| [geeohgeesus/SmashStation-Ultimate](https://github.com/geeohgeesus/SmashStation-Ultimate) | [Project reference](https://github.com/geeohgeesus/SmashStation-Ultimate/blob/c5a27b6b6594e94285183d151f5b76783ead3832/NOTICE.md#L43) |
 | [Gh4zi/or2-mod](https://github.com/Gh4zi/or2-mod) | [Build reference](https://github.com/Gh4zi/or2-mod/blob/127f3cd748fd84b1823c29474e743be85403af5f/tools/setup_ps5_vulkan.sh#L17) |
 | [gmorb/source-port-ps5](https://github.com/gmorb/source-port-ps5) | [Project reference](https://github.com/gmorb/source-port-ps5/blob/230095c9e2ccfc53cdae31f9aa9c40e42783703a/README.md#L230) |
 | [GordonProsperoMan/xash3d-ps5](https://github.com/GordonProsperoMan/xash3d-ps5) | [Project reference](https://github.com/GordonProsperoMan/xash3d-ps5/blob/013ba88576f75cc0528e916ce2b8cb31677b011f/README.md#L6) |
@@ -167,7 +170,7 @@ This measures public documentation. It can miss private work, unindexed files an
 | [holdmysocks/mcla-recomp](https://github.com/holdmysocks/mcla-recomp) | [Project reference](https://github.com/holdmysocks/mcla-recomp/blob/bd60b59da2455e7f74e30a3bd339293834ea0340/README.md#L123) |
 | [hrishikant/PS5LM-Ultra](https://github.com/hrishikant/PS5LM-Ultra) | [Project reference](https://github.com/hrishikant/PS5LM-Ultra/blob/f23a66fa54e97259ee0ca1c3d511b5d0b029660d/README.md#L146) |
 | [HSgod/Prism5](https://github.com/HSgod/Prism5) | [Attribution](https://github.com/HSgod/Prism5/blob/a55a618a7260076546511e765895ce49286c7197/README.md#L41) |
-| [iHaiDeeZ/GoW-Ascension-PS5](https://github.com/iHaiDeeZ/GoW-Ascension-PS5) | [Project reference](https://github.com/iHaiDeeZ/GoW-Ascension-PS5/blob/8af3b746128dae62569f64523815be4352a3da5c/README.md#L33) |
+| [iHaiDeeZ/GoW-Ascension-PS5](https://github.com/iHaiDeeZ/GoW-Ascension-PS5) | [Project reference](https://github.com/iHaiDeeZ/GoW-Ascension-PS5/blob/0c1235d96d5cec1c4db07bf66030cebd705d435c/README.md#L33) |
 | [iHaiDeeZ/PS4SX2](https://github.com/iHaiDeeZ/PS4SX2) | [Project reference](https://github.com/iHaiDeeZ/PS4SX2/blob/7afa5c43e7827193ac165eecd5b36d34d07761be/ps5/coreorbis/link-radv.sh#L5) |
 | [iMaxzy/LPZ-VIPatch-Combined](https://github.com/iMaxzy/LPZ-VIPatch-Combined) | [Project reference](https://github.com/iMaxzy/LPZ-VIPatch-Combined/blob/29e152257bc9f655f8bbd83f701988f8d09ccd78/README.md#L62) |
 | [itzzace/gta4-web](https://github.com/itzzace/gta4-web) | [Attribution](https://github.com/itzzace/gta4-web/blob/f5d5ffd9b6504e66743fedffc072923cfc205c15/ps5/tools/ps5_package.sh#L8) |
@@ -180,10 +183,10 @@ This measures public documentation. It can miss private work, unindexed files an
 | [joaoalvess/horizon-ns2](https://github.com/joaoalvess/horizon-ns2) | [Project reference](https://github.com/joaoalvess/horizon-ns2/blob/98f54f353f0411692db4ee5c103b1a3a4f01af78/README.md#L41) |
 | [joaoalvess/horizon-ps5](https://github.com/joaoalvess/horizon-ps5) | [Project reference](https://github.com/joaoalvess/horizon-ps5/blob/2ab1b28954a8be170b48eef0ea3108e3dab16349/README.md#L44) |
 | [joelsmithlowe/ArtemisLM-PS5](https://github.com/joelsmithlowe/ArtemisLM-PS5) | [Project reference](https://github.com/joelsmithlowe/ArtemisLM-PS5/blob/42a87546f34f7983c957c704cb09a749d86e4f17/README.md#L231) |
-| [JohninNL1/Project-Hyrule-Time-Edition](https://github.com/JohninNL1/Project-Hyrule-Time-Edition) | [Project reference](https://github.com/JohninNL1/Project-Hyrule-Time-Edition/blob/42ff0221bfde8da40c71469fbea2767b2deb6ffe/docs/credits.md#L13) |
-| [JohnsGoated/motorstorm-apocalypse-ps5-recomp](https://github.com/JohnsGoated/motorstorm-apocalypse-ps5-recomp) | [Project reference](https://github.com/JohnsGoated/motorstorm-apocalypse-ps5-recomp/blob/139ef3aaf58d577eabaf971be453fd9c2b2dc50c/README.md#L83) |
-| [JohnsGoated/motorstorm-pacific-rift-ps5-recomp](https://github.com/JohnsGoated/motorstorm-pacific-rift-ps5-recomp) | [Project reference](https://github.com/JohnsGoated/motorstorm-pacific-rift-ps5-recomp/blob/bacaeb790c4649e619d5fd439e18ce80c8c4376d/README.md#L82) |
-| [JohnsGoated/motorstorm-ps5-recomp](https://github.com/JohnsGoated/motorstorm-ps5-recomp) | [Project reference](https://github.com/JohnsGoated/motorstorm-ps5-recomp/blob/550a5250fc1b1c435bed4627156b05e425b9b08f/README.md#L69) |
+| [JohninNL1/Project-Hyrule-Time-Edition](https://github.com/JohninNL1/Project-Hyrule-Time-Edition) | [Project reference](https://github.com/JohninNL1/Project-Hyrule-Time-Edition/blob/a680bd1fdc650364e426bfa473d5a583c66636bd/docs/credits.md#L13) |
+| [JohnsGoated/motorstorm-apocalypse-ps5-recomp](https://github.com/JohnsGoated/motorstorm-apocalypse-ps5-recomp) | [Project reference](https://github.com/JohnsGoated/motorstorm-apocalypse-ps5-recomp/blob/0b13262f142fabadec35340fb8326f1ffe6f1c02/README.md#L83) |
+| [JohnsGoated/motorstorm-pacific-rift-ps5-recomp](https://github.com/JohnsGoated/motorstorm-pacific-rift-ps5-recomp) | [Project reference](https://github.com/JohnsGoated/motorstorm-pacific-rift-ps5-recomp/blob/1fe94456e2c308e396c517a0633519040fc9aa44/README.md#L82) |
+| [JohnsGoated/motorstorm-ps5-recomp](https://github.com/JohnsGoated/motorstorm-ps5-recomp) | [Project reference](https://github.com/JohnsGoated/motorstorm-ps5-recomp/blob/c0efbc0d26c061c16e701ecd17bb877fede3f805/README.md#L69) |
 | [JohnsGoated/slay-the-spire-2-ps5-port](https://github.com/JohnsGoated/slay-the-spire-2-ps5-port) | [Project reference](https://github.com/JohnsGoated/slay-the-spire-2-ps5-port/blob/48311248dfc1523a21897764487875946b200975/README.md#L50) |
 | [kamb205/KB-RPCS3](https://github.com/kamb205/KB-RPCS3) | [Project reference](https://github.com/kamb205/KB-RPCS3/blob/9bf15978f0a40694536b7a4594bba72054f8e92d/THIRD_PARTY_NOTICES.md#L11) |
 | [kamb205/TNA-iMPACT-Reloaded-PS5](https://github.com/kamb205/TNA-iMPACT-Reloaded-PS5) | [Attribution](https://github.com/kamb205/TNA-iMPACT-Reloaded-PS5/blob/b9768705eaef4459b6e213adc928e5be2b5b669c/README.md#L143) |
@@ -222,8 +225,8 @@ This measures public documentation. It can miss private work, unindexed files an
 | [ljcatherine/NexusAI](https://github.com/ljcatherine/NexusAI) | [Named dependency](https://github.com/ljcatherine/NexusAI/blob/c676b6687d882e82480416c491cdbbd5214562af/README.md#L58) |
 | [LoZazaMastro/TheSimpsonsGame-PS5-Builder](https://github.com/LoZazaMastro/TheSimpsonsGame-PS5-Builder) | [Project reference](https://github.com/LoZazaMastro/TheSimpsonsGame-PS5-Builder/blob/59e7086b8f920f70630d9461d357d0f6428fe4cc/README.md#L215) |
 | [lswqwsl/PS5LM-zh-cn](https://github.com/lswqwsl/PS5LM-zh-cn) | [Project reference](https://github.com/lswqwsl/PS5LM-zh-cn/blob/02e37b8e57e37d5b2882441565f69d1d6d7b9e1d/README.md#L185) |
-| [m7md301/PRISM](https://github.com/m7md301/PRISM) | [Project reference](https://github.com/m7md301/PRISM/blob/f2440ac1ab4d40b60d83befb280d206074a8e0b8/README.md#L7) |
-| [m7md301/PS5LM](https://github.com/m7md301/PS5LM) | [Project reference](https://github.com/m7md301/PS5LM/blob/8d1f8921c825176d04169fdd587262fd89cfa6f7/README.md#L186) |
+| [m7md301/PRISM](https://github.com/m7md301/PRISM) | [Project reference](https://github.com/m7md301/PRISM/blob/108d93021df93dfc48b0297cb39c04a3206df794/README.md#L7) |
+| [m7md301/PS5LM](https://github.com/m7md301/PS5LM) | [Project reference](https://github.com/m7md301/PS5LM/blob/4eae78e945c40b0243b2908b88a47870bda17e9e/README.md#L186) |
 | [mani-shankar-musani/ProsperoEden](https://github.com/mani-shankar-musani/ProsperoEden) | [Project reference](https://github.com/mani-shankar-musani/ProsperoEden/blob/a26ba788222465ec7fb94dc813958fc749734e07/README.md#L34) |
 | [manoboi888/claw2-ps5](https://github.com/manoboi888/claw2-ps5) | [Project reference](https://github.com/manoboi888/claw2-ps5/blob/f9411ede60172aa470885bbef7881ca0b85eab23/CREDITS.md#L20) |
 | [manoboi888/fallout2-ce-ps5](https://github.com/manoboi888/fallout2-ce-ps5) | [Project reference](https://github.com/manoboi888/fallout2-ce-ps5/blob/a1547ab094d167d7de1c519f309bae112b60d20c/NOTICE.md#L125) |
@@ -233,15 +236,15 @@ This measures public documentation. It can miss private work, unindexed files an
 | [Marice/rush2-ps5](https://github.com/Marice/rush2-ps5) | [Project reference](https://github.com/Marice/rush2-ps5/blob/7cc1c4a9aa07c406dd2c714d339391f6e1a430fd/README.md#L9) |
 | [Marice/wave-race-64-ps5](https://github.com/Marice/wave-race-64-ps5) | [Project reference](https://github.com/Marice/wave-race-64-ps5/blob/016ce39d8026a114700771dae406e895b970799b/README.md#L9) |
 | [MasterPlayspots/O.A.-EcoSystem](https://github.com/MasterPlayspots/O.A.-EcoSystem) | [Project reference](https://github.com/MasterPlayspots/O.A.-EcoSystem/blob/da24c0ce29b77b89cb9c083ecfe0d224620792c7/CREDITS.md#L60) |
-| [mateo-cogeanu/ProsperoCraft](https://github.com/mateo-cogeanu/ProsperoCraft) | [Project reference](https://github.com/mateo-cogeanu/ProsperoCraft/blob/dbe1ae869754aca766302819fe78e774e24c5837/NOTICE#L58) |
+| [mateo-cogeanu/ProsperoCraft](https://github.com/mateo-cogeanu/ProsperoCraft) | [Project reference](https://github.com/mateo-cogeanu/ProsperoCraft/blob/d58e6ed3a4493c728152d05d85f03cf54246ace4/NOTICE#L58) |
 | [mateusgiordani/helixsr-ps5-showcase](https://github.com/mateusgiordani/helixsr-ps5-showcase) | [Project reference](https://github.com/mateusgiordani/helixsr-ps5-showcase/blob/c2aa8af22bb8b3620cf5e175762196e716ea81fa/README.md#L276) |
 | [mateusgiordani/ps5-helixfx](https://github.com/mateusgiordani/ps5-helixfx) | [Project reference](https://github.com/mateusgiordani/ps5-helixfx/blob/1f6ed82bf7d1643df9259d1f5dcadfdd42de2176/README.md#L242) |
-| [MatyMeatBoy/ReKHCoM](https://github.com/MatyMeatBoy/ReKHCoM) | [Attribution](https://github.com/MatyMeatBoy/ReKHCoM/blob/82910747e6b0e05af87a0de96ab731b7079833b4/port/ps5/tooling/radv/radv-link.sh#L3) |
+| [MatyMeatBoy/ReKHCoM](https://github.com/MatyMeatBoy/ReKHCoM) | [Attribution](https://github.com/MatyMeatBoy/ReKHCoM/blob/e7616fa9916c74acb1575756460bffd474ff6c40/port/ps5/tooling/radv/radv-link.sh#L3) |
 | [mdomangue26/The-Bigs-2-Recompiled](https://github.com/mdomangue26/The-Bigs-2-Recompiled) | [Attribution](https://github.com/mdomangue26/The-Bigs-2-Recompiled/blob/dc2abf2563bb17a67225e43fc3980e612600a791/README.md#L331) |
 | [meandmydawgcoco-collab/dream-team-ps5](https://github.com/meandmydawgcoco-collab/dream-team-ps5) | [Project reference](https://github.com/meandmydawgcoco-collab/dream-team-ps5/blob/0f726c4b4ce47514d6224922ea8b9d7d72fb02d7/README.md#L14) |
 | [meandmydawgcoco-collab/littlebigplanet-ps5](https://github.com/meandmydawgcoco-collab/littlebigplanet-ps5) | [Project reference](https://github.com/meandmydawgcoco-collab/littlebigplanet-ps5/blob/b7957054a5bdfe3e29321fa615dd6e21b57fb9c5/README.md#L92) |
 | [meandmydawgcoco-collab/sticker-star-ps5](https://github.com/meandmydawgcoco-collab/sticker-star-ps5) | [Project reference](https://github.com/meandmydawgcoco-collab/sticker-star-ps5/blob/4d4eaec797e517202c2b8cb8b7dac1fcc87df468/README.md#L10) |
-| [meandmydawgcoco-collab/super-mario-3d-land-ps5](https://github.com/meandmydawgcoco-collab/super-mario-3d-land-ps5) | [Project reference](https://github.com/meandmydawgcoco-collab/super-mario-3d-land-ps5/blob/df258702799bedca70c6a5b9bee42d616683afe4/README.md#L10) |
+| [meandmydawgcoco-collab/super-mario-3d-land-ps5](https://github.com/meandmydawgcoco-collab/super-mario-3d-land-ps5) | [Project reference](https://github.com/meandmydawgcoco-collab/super-mario-3d-land-ps5/blob/896d0cbe913a81ef8a6dcc6d1d5c34b67936f5de/README.md#L10) |
 | [MegaCadeDev/NaughtyBearRecomp](https://github.com/MegaCadeDev/NaughtyBearRecomp) | [Project reference](https://github.com/MegaCadeDev/NaughtyBearRecomp/blob/e4e22333e5aedbb6303e18e5283b3d6cf895e5bd/NOTICE.md#L69) |
 | [MelkyLima/PS5Scale](https://github.com/MelkyLima/PS5Scale) | [Project reference](https://github.com/MelkyLima/PS5Scale/blob/f698c812306099d4907dcabd8ee961daac057dd0/README.md#L39) |
 | [mgoodings/ProsperoWake](https://github.com/mgoodings/ProsperoWake) | [Project reference](https://github.com/mgoodings/ProsperoWake/blob/ed93321b6f564a1c13bbc0654de98a63f2feb97f/README.md#L200) |
@@ -278,10 +281,10 @@ This measures public documentation. It can miss private work, unindexed files an
 | [nexium-emu/nexium](https://github.com/nexium-emu/nexium) | [Build reference](https://github.com/nexium-emu/nexium/blob/b3cb82e706c9197e1935bae082f35e1aa9d210bf/nexium-ps5/tools/setup-stack.sh#L35) |
 | [niakw/NiakPS5](https://github.com/niakw/NiakPS5) | [Project reference](https://github.com/niakw/NiakPS5/blob/064c2ea6880735dc60900d90c45776603ae17818/native/title/build.sh#L6) |
 | [niakw/Prospero.Eden-Encore-vendor](https://github.com/niakw/Prospero.Eden-Encore-vendor) | [Build reference](https://github.com/niakw/Prospero.Eden-Encore-vendor/blob/d5188fcb4f42033c1df40aad0153ff973ac78eba/sources/ps5-mihawkgen/ps5/tools/bootstrap.sh#L71) |
-| [niakw/ProsperoEden-Encore](https://github.com/niakw/ProsperoEden-Encore) | [Project reference](https://github.com/niakw/ProsperoEden-Encore/blob/9ff00add304ff9252cc0926a520b39bee76fae61/README.md#L513) |
+| [niakw/ProsperoEden-Encore](https://github.com/niakw/ProsperoEden-Encore) | [Project reference](https://github.com/niakw/ProsperoEden-Encore/blob/8166486051fa2789733ce9323691282d0bbdbad7/README.md#L513) |
 | [nikay99/PS5MG](https://github.com/nikay99/PS5MG) | [Project reference](https://github.com/nikay99/PS5MG/blob/eb377e7aa049589d9a7b49df200ebbb48f2074cf/README.md#L287) |
 | [Nikoru14/MikuPan-OTS-Prospero](https://github.com/Nikoru14/MikuPan-OTS-Prospero) | [Project reference](https://github.com/Nikoru14/MikuPan-OTS-Prospero/blob/17758fab07ef584840eefe7e13acd01ccfb47d0e/README.md#L220) |
-| [noan511ee-dot/PBOX-PS4](https://github.com/noan511ee-dot/PBOX-PS4) | [Project reference](https://github.com/noan511ee-dot/PBOX-PS4/blob/0b2035c90ec12801d198e6e7cfc2e07fc2d64550/THIRD_PARTY_NOTICES.md#L30) |
+| [noan511ee-dot/PBOX-PS4](https://github.com/noan511ee-dot/PBOX-PS4) | [Project reference](https://github.com/noan511ee-dot/PBOX-PS4/blob/8dc967c7980ef79c2cd110c9e071c05bca4c0e77/THIRD_PARTY_NOTICES.md#L30) |
 | [noan511errt-cmd/Xbox-could-ps4](https://github.com/noan511errt-cmd/Xbox-could-ps4) | [Project reference](https://github.com/noan511errt-cmd/Xbox-could-ps4/blob/5363135e645cc1302747716c0e090dca54790f66/README.md#L114) |
 | [Noentiendosw2/Galaxydog-ps5](https://github.com/Noentiendosw2/Galaxydog-ps5) | [Project reference](https://github.com/Noentiendosw2/Galaxydog-ps5/blob/11947c53cb8adff58516b0c262dabf1d9a5bfc8a/README.md#L33) |
 | [NRXM/LPZ-Framegen-PPSA01547](https://github.com/NRXM/LPZ-Framegen-PPSA01547) | [Project reference](https://github.com/NRXM/LPZ-Framegen-PPSA01547/blob/a127e5f334aa68a01040dc7c2c63b9bbe3396e5b/README.md#L451) |
@@ -300,6 +303,7 @@ This measures public documentation. It can miss private work, unindexed files an
 | [perchiban/fat-princess-recomp-ps5](https://github.com/perchiban/fat-princess-recomp-ps5) | [Project reference](https://github.com/perchiban/fat-princess-recomp-ps5/blob/dd90af1df67e10dd1e9067dc42f861f37b89c3ff/README.md#L101) |
 | [Phi1ow/360-rcomp](https://github.com/Phi1ow/360-rcomp) | [Project reference](https://github.com/Phi1ow/360-rcomp/blob/c3640f46f036753b1b43aecbaf18aaced43e4f08/tools/ps5_test_kit.sh#L143) |
 | [Phononenom/PS5-ApricotGS](https://github.com/Phononenom/PS5-ApricotGS) | [Attribution](https://github.com/Phononenom/PS5-ApricotGS/blob/1574efc64648190aa7029e276be0722998831724/README.md#L170) |
+| [pibblesdev/BlockHeater](https://github.com/pibblesdev/BlockHeater) | [Project reference](https://github.com/pibblesdev/BlockHeater/blob/fa5e6e3a17d7d13eac63c3afe408d8d10a064118/README.md#L223) |
 | [plutobox/late-sh-ps5-client](https://github.com/plutobox/late-sh-ps5-client) | [Named dependency](https://github.com/plutobox/late-sh-ps5-client/blob/ead3ab6d342ddf10a34f17d8366ba21b42293aea/README.md#L73) |
 | [polarco/X360PS5](https://github.com/polarco/X360PS5) | [Project reference](https://github.com/polarco/X360PS5/blob/21a1a707e09bf78445efda46858837d2659d7d3c/README.md#L178) |
 | [popkiller-ai/ps5lm-zh](https://github.com/popkiller-ai/ps5lm-zh) | [Project reference](https://github.com/popkiller-ai/ps5lm-zh/blob/5c8fc48e20cfb71dfa9e57ce385316320b72f24d/README.md#L183) |
@@ -308,16 +312,16 @@ This measures public documentation. It can miss private work, unindexed files an
 | [Portablelle/OpenNOW-PS5](https://github.com/Portablelle/OpenNOW-PS5) | [Project reference](https://github.com/Portablelle/OpenNOW-PS5/blob/f1a906b5242d110e3ee10accfa1517ca50bf11fd/README.md#L83) |
 | [premohq/PlayTendoh](https://github.com/premohq/PlayTendoh) | [Project reference](https://github.com/premohq/PlayTendoh/blob/ab7537101937782cf100654b19ecdec0640b7759/README.md#L322) |
 | [premohq/PS5-ARTCRAFT](https://github.com/premohq/PS5-ARTCRAFT) | [Project reference](https://github.com/premohq/PS5-ARTCRAFT/blob/67c21dc7bc9f0523df245057396147f870b7dc00/README.md#L209) |
-| [Press5elect/Cemu-PS5](https://github.com/Press5elect/Cemu-PS5) | [Project reference](https://github.com/Press5elect/Cemu-PS5/blob/712c5afc4cf49556f6a2ae1e7e807e436df2505e/README.md#L225) |
+| [Press5elect/Cemu-PS5](https://github.com/Press5elect/Cemu-PS5) | [Project reference](https://github.com/Press5elect/Cemu-PS5/blob/8c2dcbbe605f96fe61ab20ffbd806a643c0b215d/README.md#L266) |
 | [Press5elect/LCS](https://github.com/Press5elect/LCS) | [Named dependency](https://github.com/Press5elect/LCS/blob/f2743ad1b2f5cc73cb849faaafb093b55e987016/README.md#L256) |
-| [Press5elect/OGBox](https://github.com/Press5elect/OGBox) | [Build reference](https://github.com/Press5elect/OGBox/blob/f7683c4cb79576b21fe3b9240fe01525959f0347/ps5/tools/bootstrap.sh#L76) |
+| [Press5elect/OGBox](https://github.com/Press5elect/OGBox) | [Build reference](https://github.com/Press5elect/OGBox/blob/2e357e9db6fb9bbd0c529545ab4980beb1d0052b/ps5/tools/bootstrap.sh#L76) |
 | [Press5elect/PSGopher](https://github.com/Press5elect/PSGopher) | [Attribution](https://github.com/Press5elect/PSGopher/blob/17a47076d13bb049bf8a29fa2980c86f93cb2c5a/README.md#L85) |
 | [ProsperoNull/PS5Mesh](https://github.com/ProsperoNull/PS5Mesh) | [Project reference](https://github.com/ProsperoNull/PS5Mesh/blob/97040ded83c41ed1403ffb2ae43d13dfa1748299/README.md#L154) |
 | [psksuffsmp/PS3-TO-PS5-LLVM-RPCS3-RECOMPILER](https://github.com/psksuffsmp/PS3-TO-PS5-LLVM-RPCS3-RECOMPILER) | [Project reference](https://github.com/psksuffsmp/PS3-TO-PS5-LLVM-RPCS3-RECOMPILER/blob/28edc43a892caca0a1ff137a06b936816f7a7afd/README.md#L73) |
-| [punktfunk/client-ps5](https://github.com/punktfunk/client-ps5) | [Named dependency](https://github.com/punktfunk/client-ps5/blob/bf019ddaace7a1b4bcdbe0213bb2d2383cc48dab/README.md#L146) |
+| [punktfunk/client-ps5](https://github.com/punktfunk/client-ps5) | [Named dependency](https://github.com/punktfunk/client-ps5/blob/96686429fd202aba46956b6d6b10b64b3bc41f68/README.md#L146) |
 | [QuiTsKrills/RKFG](https://github.com/QuiTsKrills/RKFG) | [Project reference](https://github.com/QuiTsKrills/RKFG/blob/42bda0113f05ad1a9e482b94fe2729708170fc80/README.md#L119) |
 | [r4dius/outrun2-decomp](https://github.com/r4dius/outrun2-decomp) | [Build reference](https://github.com/r4dius/outrun2-decomp/blob/260995bffc739e6f228be08ba15d3d0e3c86e8b3/tools/setup_ps5_vulkan.sh#L17) |
-| [RafaelNGP/psbox-cloud-gaming](https://github.com/RafaelNGP/psbox-cloud-gaming) | [Project reference](https://github.com/RafaelNGP/psbox-cloud-gaming/blob/df2604d7a5ca0370a3bdafdf4280830c6a81b8cc/README.md#L162) |
+| [RafaelNGP/psbox-cloud-gaming](https://github.com/RafaelNGP/psbox-cloud-gaming) | [Project reference](https://github.com/RafaelNGP/psbox-cloud-gaming/blob/71b7f1e16d7a80f04803c7671470514a5c0d9387/README.md#L162) |
 | [ramalhoboss/BrowserPS5](https://github.com/ramalhoboss/BrowserPS5) | [Project reference](https://github.com/ramalhoboss/BrowserPS5/blob/67e3ff598b33f209710d6d673d30cef806a9d39e/README.md#L271) |
 | [ramalhoboss/XPS5](https://github.com/ramalhoboss/XPS5) | [Project reference](https://github.com/ramalhoboss/XPS5/blob/02f05160ae8ac4a5c2d347c1dbbcb4fde62841b8/title/build-title.sh#L3) |
 | [RastaFairy/Prospero_Radio_Vulkan](https://github.com/RastaFairy/Prospero_Radio_Vulkan) | [Project reference](https://github.com/RastaFairy/Prospero_Radio_Vulkan/blob/7656dcaf089617d03bd0b8f683e0d3fa93dd4dd8/README.md#L101) |
@@ -341,8 +345,9 @@ This measures public documentation. It can miss private work, unindexed files an
 | [s0liton/RipperPS](https://github.com/s0liton/RipperPS) | [Project reference](https://github.com/s0liton/RipperPS/blob/a1cd4b2a62889d785f3f4f293e4c0dbdb3f3a16e/README.md#L160) |
 | [s0liton/RommDeck](https://github.com/s0liton/RommDeck) | [Build reference](https://github.com/s0liton/RommDeck/blob/d4977d3dc6b42c7a95fd950b3a20185eae803bdb/platform/ps5/app/rommps/ps5/tools/bootstrap.sh#L71) |
 | [s0liton/RommPS](https://github.com/s0liton/RommPS) | [Build reference](https://github.com/s0liton/RommPS/blob/22b43c33ff016f4f71ca5925e5d383fe7453f8f7/platform/ps5/app/rommps/ps5/tools/bootstrap.sh#L71) |
-| [sainsaji/EVO-PLAYER-PS5](https://github.com/sainsaji/EVO-PLAYER-PS5) | [Project reference](https://github.com/sainsaji/EVO-PLAYER-PS5/blob/3d7804bf9cd7b08857f9b75057950193ef70df48/README.md#L135) |
+| [sainsaji/EVO-PLAYER-PS5](https://github.com/sainsaji/EVO-PLAYER-PS5) | [Project reference](https://github.com/sainsaji/EVO-PLAYER-PS5/blob/edb7ef73bff09384f22919f229fc3dd45fc328f1/README.md#L135) |
 | [saltentrepreneur8534/PS5_CoolBoarders2](https://github.com/saltentrepreneur8534/PS5_CoolBoarders2) | [Project reference](https://github.com/saltentrepreneur8534/PS5_CoolBoarders2/blob/4f3b61f0b8a8b6239ad4387f4d7831e10509d22e/README.md#L3) |
+| [saltentrepreneur8534/PS5_EggOfTime](https://github.com/saltentrepreneur8534/PS5_EggOfTime) | [Project reference](https://github.com/saltentrepreneur8534/PS5_EggOfTime/blob/382623b5aa9585f89f951f05e6b7250f6957d91b/README.md#L31) |
 | [Samclay8/CBFD-Recompiled-PS5](https://github.com/Samclay8/CBFD-Recompiled-PS5) | [Project reference](https://github.com/Samclay8/CBFD-Recompiled-PS5/blob/c016179f7b2f59f9b3e3e78a5184022fc819d218/README.md#L7) |
 | [Samclay8/DK64-Rekongpiled-PS5](https://github.com/Samclay8/DK64-Rekongpiled-PS5) | [Project reference](https://github.com/Samclay8/DK64-Rekongpiled-PS5/blob/10fda9b9d24d2fe47e4f37a8fbe34b5d7b3b0061/README.md#L8) |
 | [sathvik989/NFSHP2-Supercomp](https://github.com/sathvik989/NFSHP2-Supercomp) | [Project reference](https://github.com/sathvik989/NFSHP2-Supercomp/blob/5f685bb091498536d96ed30a02fbee108b278fbf/README.md#L127) |
@@ -351,21 +356,21 @@ This measures public documentation. It can miss private work, unindexed files an
 | [sennnen/mkw-ps5-port](https://github.com/sennnen/mkw-ps5-port) | [Named dependency](https://github.com/sennnen/mkw-ps5-port/blob/13aac8a039200dc8647d702fb7d241744c9fe431/README.md#L54) |
 | [seregonwar/MirrorPSX](https://github.com/seregonwar/MirrorPSX) | [Project reference](https://github.com/seregonwar/MirrorPSX/blob/212f3469f7f709efe7f9a0989accff3e975e7f1e/THIRD_PARTY_NOTICES.md#L64) |
 | [sergiolara92/PS5_Lichii](https://github.com/sergiolara92/PS5_Lichii) | [Project reference](https://github.com/sergiolara92/PS5_Lichii/blob/2cc7711af6c0d5be628343a1da2c19bffdcad879/README.md#L129) |
-| [sg-carlyon/PS5_Jailbreak](https://github.com/sg-carlyon/PS5_Jailbreak) | [Named dependency](https://github.com/sg-carlyon/PS5_Jailbreak/blob/3dc07511ecd6a94edc3c87428bf3d91e52003bfc/README.md#L833) |
-| [Shadow1363/MCVR](https://github.com/Shadow1363/MCVR) | [Project reference](https://github.com/Shadow1363/MCVR/blob/924164227d1eca5d91ea0aacaa1a4d37a63b83e8/CREDITS.md#L33) |
-| [shamo316/XRecomp360](https://github.com/shamo316/XRecomp360) | [Project reference](https://github.com/shamo316/XRecomp360/blob/0fbaf64dbb927e3a8c2a53ef8ea7bc8f4ccb58a7/README.md#L230) |
+| [sg-carlyon/PS5_Jailbreak](https://github.com/sg-carlyon/PS5_Jailbreak) | [Named dependency](https://github.com/sg-carlyon/PS5_Jailbreak/blob/e2382f214549b56da3fdf68ea44d8a1d976060dd/README.md#L833) |
+| [Shadow1363/MCVR](https://github.com/Shadow1363/MCVR) | [Project reference](https://github.com/Shadow1363/MCVR/blob/29948e75d6843a6e199617810a2f07c0268bdf3a/CREDITS.md#L36) |
+| [shamo316/XRecomp360](https://github.com/shamo316/XRecomp360) | [Project reference](https://github.com/shamo316/XRecomp360/blob/ac30a00bec01819d9e57839e721f2849ea23a418/README.md#L274) |
 | [SirAbdllah/JavaCraft](https://github.com/SirAbdllah/JavaCraft) | [Attribution](https://github.com/SirAbdllah/JavaCraft/blob/39885d2167bd846a8e6293662d71861ef8c1a004/README.md#L43) |
 | [skbenni/lichii-modern-ps5](https://github.com/skbenni/lichii-modern-ps5) | [Named dependency](https://github.com/skbenni/lichii-modern-ps5/blob/f43774f5a617ee166c2a6885a0af2ae65d6d17ae/README.md#L37) |
 | [SlopRviju/ProsperoArcade](https://github.com/SlopRviju/ProsperoArcade) | [Project reference](https://github.com/SlopRviju/ProsperoArcade/blob/2271f8f796309d4fe8ab1c029f9ba8f992b0e6c1/README.md#L295) |
 | [SlopRviju/ProsperoFront](https://github.com/SlopRviju/ProsperoFront) | [Project reference](https://github.com/SlopRviju/ProsperoFront/blob/cd8ebc0b584b2cbf7b18f192d6a7ffe8076dbf6b/README.md#L455) |
 | [somebody133/world-at-war-ps5](https://github.com/somebody133/world-at-war-ps5) | [Named dependency](https://github.com/somebody133/world-at-war-ps5/blob/d491910cdc785c1ed37c25416dc5109baa275f6f/README.md#L38) |
 | [sonico2010s/Skylanders-Giants-ps5](https://github.com/sonico2010s/Skylanders-Giants-ps5) | [Project reference](https://github.com/sonico2010s/Skylanders-Giants-ps5/blob/afca157c795d0064c6a5696d705ebb0ae30d6f6a/README.md#L4) |
-| [soyjxck/dod3-recomp](https://github.com/soyjxck/dod3-recomp) | [Project reference](https://github.com/soyjxck/dod3-recomp/blob/54e13015293760e95e0d9752f70b8897dbfefda2/README.md#L448) |
-| [Squiggy0007/openrac-ps5](https://github.com/Squiggy0007/openrac-ps5) | [Project reference](https://github.com/Squiggy0007/openrac-ps5/blob/e2db7da42b2deee15914ab68d679765ccd311a20/README.md#L45) |
+| [soyjxck/dod3-recomp](https://github.com/soyjxck/dod3-recomp) | [Project reference](https://github.com/soyjxck/dod3-recomp/blob/a62ef60aa823fba982cc4288bffcd72c18f2d8fd/README.md#L480) |
+| [Squiggy0007/openrac-ps5](https://github.com/Squiggy0007/openrac-ps5) | [Project reference](https://github.com/Squiggy0007/openrac-ps5/blob/b95d7b9c5d23172f5131349c03d1826515cbf204/README.md#L45) |
 | [Squiggy0007/rac-rs-ps5](https://github.com/Squiggy0007/rac-rs-ps5) | [Attribution](https://github.com/Squiggy0007/rac-rs-ps5/blob/384048cb8a7164436e0eefecdc548a2b4408f6f5/README.md#L37) |
 | [Starocean101/Afterlife-PS3-emulator-for-PS5-](https://github.com/Starocean101/Afterlife-PS3-emulator-for-PS5-) | [Project reference](https://github.com/Starocean101/Afterlife-PS3-emulator-for-PS5-/blob/877a5b5d33d672ac1001206eb947f97e8b7a6ff8/README.md#L248) |
 | [Stormy-Dev/openmcm2-ps5](https://github.com/Stormy-Dev/openmcm2-ps5) | [Project reference](https://github.com/Stormy-Dev/openmcm2-ps5/blob/f206ea5cf338406d79602005eebc864cad26899e/README.md#L64) |
-| [SuitedTom/pc5-oc](https://github.com/SuitedTom/pc5-oc) | [Attribution](https://github.com/SuitedTom/pc5-oc/blob/ddc5b51bbd4377a5a29e59fb4af249d7c14fa402/README.md#L66) |
+| [SuitedTom/pc5-oc](https://github.com/SuitedTom/pc5-oc) | [Attribution](https://github.com/SuitedTom/pc5-oc/blob/971382e7c5937b73e3fbec70a0aaa51d3d58e120/README.md#L66) |
 | [SuppaHackaD/Port_Station](https://github.com/SuppaHackaD/Port_Station) | [Named dependency](https://github.com/SuppaHackaD/Port_Station/blob/0b602783279e16a07f024c581aac9301a0acb818/README.md#L125) |
 | [sweenyxsky-oss/Nexodion](https://github.com/sweenyxsky-oss/Nexodion) | [Project reference](https://github.com/sweenyxsky-oss/Nexodion/blob/6c54bff267858aa6e8c8ad12b8fc1c10edb8f55e/README.md#L204) |
 | [Swordpdf/ProsperoEden](https://github.com/Swordpdf/ProsperoEden) | [Project reference](https://github.com/Swordpdf/ProsperoEden/blob/a26ba788222465ec7fb94dc813958fc749734e07/README.md#L34) |
@@ -375,16 +380,16 @@ This measures public documentation. It can miss private work, unindexed files an
 | [SynoPiia/PSXS5](https://github.com/SynoPiia/PSXS5) | [Project reference](https://github.com/SynoPiia/PSXS5/blob/5c17ea31aec5791c12451e915386fa98d670adb4/.gitmodules#L9) |
 | [sysophelper-droid/ps5pcgl](https://github.com/sysophelper-droid/ps5pcgl) | [Project reference](https://github.com/sysophelper-droid/ps5pcgl/blob/aa257e7cc78707ffe9ca132ee47ee28b4b416327/docker/radv/build-radv.sh#L57) |
 | [SzymBlox/playden-ps5-luatools](https://github.com/SzymBlox/playden-ps5-luatools) | [Project reference](https://github.com/SzymBlox/playden-ps5-luatools/blob/b8365583d242690f72943494077185b47f2027d2/README.md#L605) |
-| [teclilla18/sonic-riders-recomp](https://github.com/teclilla18/sonic-riders-recomp) | [Project reference](https://github.com/teclilla18/sonic-riders-recomp/blob/baa651e2882eb900bbc88ba0bfe066833568a356/README.md#L286) |
+| [teclilla18/sonic-riders-recomp](https://github.com/teclilla18/sonic-riders-recomp) | [Project reference](https://github.com/teclilla18/sonic-riders-recomp/blob/0fc399e7033e85e472b1223fa6162f7f66634bad/README.md#L286) |
 | [ThatRetiredDude/aamd-at-home](https://github.com/ThatRetiredDude/aamd-at-home) | [Project reference](https://github.com/ThatRetiredDude/aamd-at-home/blob/79a7f26ce326023e119915f5ea9e5aa68066a54f/NOTICE.md#L7) |
 | [ThatRetiredDude/TokenStation5](https://github.com/ThatRetiredDude/TokenStation5) | [Project reference](https://github.com/ThatRetiredDude/TokenStation5/blob/6c0638139c158ca7a22b5e9ae3c2666f1be4a2c8/NOTICE.md#L515) |
-| [theghostonline1/Ghost-VR](https://github.com/theghostonline1/Ghost-VR) | [Project reference](https://github.com/theghostonline1/Ghost-VR/blob/6d769e56652010108e2e292f4febe76db192e891/THIRD_PARTY_NOTICES.md#L124) |
+| [theghostonline1/Ghost-VR](https://github.com/theghostonline1/Ghost-VR) | [Project reference](https://github.com/theghostonline1/Ghost-VR/blob/83c62e59b39dd0bf7605193bb0d0738090ef54f9/THIRD_PARTY_NOTICES.md#L129) |
 | [theghostonline1/prospero-win](https://github.com/theghostonline1/prospero-win) | [Attribution](https://github.com/theghostonline1/prospero-win/blob/5bd69cc04a36c82d3deab05fbc8eaf6e1b4f3d30/README.md#L137) |
 | [thenayr/vivr](https://github.com/thenayr/vivr) | [Attribution](https://github.com/thenayr/vivr/blob/7c79aeb63b07b927959b45fd8659d2d2c6e6db4e/driver/Makefile#L2) |
 | [TheRealRetro/cnc-generals-ps5](https://github.com/TheRealRetro/cnc-generals-ps5) | [Project reference](https://github.com/TheRealRetro/cnc-generals-ps5/blob/8597914b2f1357e4a0b694ae04744e020906cb83/README.md#L28) |
 | [TheRealRetro/mupen64plus-ps5](https://github.com/TheRealRetro/mupen64plus-ps5) | [Project reference](https://github.com/TheRealRetro/mupen64plus-ps5/blob/a915117cad9f93d9cda2ec78915366bb29b90883/README.md#L69) |
 | [thesmokesession-bit/perfect-eye](https://github.com/thesmokesession-bit/perfect-eye) | [Project reference](https://github.com/thesmokesession-bit/perfect-eye/blob/e9adb021883ae69ff0c5e91673b202e8098249ca/README.md#L10) |
-| [thesmokesession-bit/smw-ps5](https://github.com/thesmokesession-bit/smw-ps5) | [Project reference](https://github.com/thesmokesession-bit/smw-ps5/blob/e1952ce8e3355a52efcbeaf879fb528cbb943fad/THIRD_PARTY_NOTICES.md#L42) |
+| [thesmokesession-bit/smw-ps5](https://github.com/thesmokesession-bit/smw-ps5) | [Project reference](https://github.com/thesmokesession-bit/smw-ps5/blob/7203e22f6db409071f6cc919177c53f493700ff7/THIRD_PARTY_NOTICES.md#L42) |
 | [thesmokesession-bit/tmnt4-ps5](https://github.com/thesmokesession-bit/tmnt4-ps5) | [Named dependency](https://github.com/thesmokesession-bit/tmnt4-ps5/blob/96944effa8892db80d810897e8c2eea36faa8719/README.md#L377) |
 | [TheUnwelcomed/RUFFLE5](https://github.com/TheUnwelcomed/RUFFLE5) | [Build reference](https://github.com/TheUnwelcomed/RUFFLE5/blob/23eb5c0e5472a565d5897f91507282cf187a1889/ruffle-ps5-title/build-radv-server.sh#L156) |
 | [tibelchior/Claw-PS5](https://github.com/tibelchior/Claw-PS5) | [Attribution](https://github.com/tibelchior/Claw-PS5/blob/904093bc60f351f04568ffe21ec7e171bd76bcf0/README.md#L40) |
@@ -406,7 +411,7 @@ This measures public documentation. It can miss private work, unindexed files an
 | [tibelchior/UT3-PS5](https://github.com/tibelchior/UT3-PS5) | [Project reference](https://github.com/tibelchior/UT3-PS5/blob/b8c64b38e08cb9d58a0d9da0eb48f86c6dcd0ff9/README.md#L5) |
 | [tibelchior/UT99-PS5](https://github.com/tibelchior/UT99-PS5) | [Project reference](https://github.com/tibelchior/UT99-PS5/blob/0d3fd7a2e26acd6f74e53a505a0fcb79ab439398/README.md#L6) |
 | [tmghd272/ProsperoCraft](https://github.com/tmghd272/ProsperoCraft) | [Project reference](https://github.com/tmghd272/ProsperoCraft/blob/bc7ce9cdb8f3a0a520eae76603cc0ee8897a23fc/README.md#L129) |
-| [toroidx/ORBIT-PS5](https://github.com/toroidx/ORBIT-PS5) | [Project reference](https://github.com/toroidx/ORBIT-PS5/blob/2655d9e0ca50b2cf0ec773c3e054e1f57ae91dd2/README.md#L158) |
+| [toroidx/ORBIT-PS5](https://github.com/toroidx/ORBIT-PS5) | [Project reference](https://github.com/toroidx/ORBIT-PS5/blob/205b930c31e2dbad810ed0ae61e9c212d1cd4d51/README.md#L158) |
 | [tryjumping1993/recomp-launcher](https://github.com/tryjumping1993/recomp-launcher) | [Attribution](https://github.com/tryjumping1993/recomp-launcher/blob/a87827d84cf23f3cf6de93cb70af6b1f19308f4d/README.md#L58) |
 | [tsuramatsu1/psp5](https://github.com/tsuramatsu1/psp5) | [Project reference](https://github.com/tsuramatsu1/psp5/blob/d7e15a035563ba32f2f0691e4111b56c86724f44/README.md#L215) |
 | [utmostmick0/ProsperoEden-Encore](https://github.com/utmostmick0/ProsperoEden-Encore) | [Project reference](https://github.com/utmostmick0/ProsperoEden-Encore/blob/b4761d3bf90f704ae55a25ea16d5b2032a035e51/README.md#L489) |
