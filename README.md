@@ -17,8 +17,8 @@
 
 <!-- dashboard:start -->
 <p align="center">
-  <a href="https://mihawk-99.github.io/#stars"><img src="./stars.svg" width="33%" alt="1,620 project stars"></a><a href="https://mihawk-99.github.io/#downloads"><img src="./downloads.svg" width="33%" alt="230,721 Total Downloads"></a><a href="https://mihawk-99.github.io/#built-on"><img src="./built-on.svg" width="33%" alt="🦋 Built on My Work — 437 public repositories"></a><br>
-  <a href="https://mihawk-99.github.io/#community-stars"><img src="./community-stars.svg" width="49.5%" alt="16,318 total stars across projects that credit my work"></a><a href="https://mihawk-99.github.io/#community-downloads"><img src="./community-downloads.svg" width="49.5%" alt="2,876,329 total downloads across projects that credit my work"></a>
+  <a href="https://mihawk-99.github.io/#stars"><img src="./stars.svg" width="33%" alt="1,632 project stars"></a><a href="https://mihawk-99.github.io/#downloads"><img src="./downloads.svg" width="33%" alt="234,948 Total Downloads"></a><a href="https://mihawk-99.github.io/#built-on"><img src="./built-on.svg" width="33%" alt="🦋 Built on My Work — 447 public repositories"></a><br>
+  <a href="https://mihawk-99.github.io/#community-stars"><img src="./community-stars.svg" width="49.5%" alt="16,520 total stars across projects that credit my work"></a><a href="https://mihawk-99.github.io/#community-downloads"><img src="./community-downloads.svg" width="49.5%" alt="2,944,942 total downloads across projects that credit my work"></a>
 </p>
 
 <p align="center">
@@ -30,11 +30,11 @@
 
 <table>
 <tr><th align="left">🛠️ &nbsp; Last 30 days</th><td><a href="https://github.com/mihawk-99/PS5_Mariachii">Mariachii</a> &nbsp;·&nbsp; <a href="https://github.com/mihawk-99/PS5_VulkanTemplate">Vulkan Template</a> &nbsp;·&nbsp; <a href="https://github.com/mihawk-99/MiFTP">MiFTP</a></td></tr>
-<tr><th align="left">🦋 &nbsp; Community</th><td><a href="https://mihawk-99.github.io/#built-on">437 projects</a> &nbsp;·&nbsp; <a href="https://github.com/mihawk-99/mihawk-99/blob/main/BUILT-ON.md">Credits</a></td></tr>
+<tr><th align="left">🦋 &nbsp; Community</th><td><a href="https://mihawk-99.github.io/#built-on">447 projects</a> &nbsp;·&nbsp; <a href="https://github.com/mihawk-99/mihawk-99/blob/main/BUILT-ON.md">Credits</a></td></tr>
 <tr><th align="left">🎮 &nbsp; MihawkOS</th><td><a href="https://mihawk-99.github.io/MihawkOS-Compatibility/">240 games reported</a> &nbsp;·&nbsp; <a href="https://mihawk-99.github.io/MihawkOS-Compatibility/report/">Report a game</a></td></tr>
 </table>
 
-<sub><a href="https://github.com/mihawk-99/mihawk-99/blob/main/STATS.md">Full stats &amp; sources ↗</a> &nbsp;·&nbsp; Updated Jan 1, 2027</sub>
+<sub><a href="https://github.com/mihawk-99/mihawk-99/blob/main/STATS.md">Full stats &amp; sources ↗</a> &nbsp;·&nbsp; Updated Jan 2, 2027</sub>
 
 </details>
 <!-- dashboard:end -->

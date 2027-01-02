@@ -3,26 +3,26 @@
     {
       "repo": "PS5_Mariachii",
       "name": "Mariachii",
-      "stars": 411,
-      "downloads": 40039
+      "stars": 421,
+      "downloads": 42455
     },
     {
       "repo": "PS5_MihawkGen",
       "name": "MihawkGen",
-      "stars": 53,
-      "downloads": 580
+      "stars": 54,
+      "downloads": 591
     },
     {
       "repo": "PS5_MihawkOS",
       "name": "MihawkOS",
       "stars": 439,
-      "downloads": 46996
+      "downloads": 47253
     },
     {
       "repo": "PS5_RetroArch",
       "name": "RetroArch",
-      "stars": 498,
-      "downloads": 140425
+      "stars": 499,
+      "downloads": 141948
     },
     {
       "repo": "PS5_Vulkan",
@@ -48,70 +48,70 @@
       "repo": "PS5_Mariachii",
       "name": "Mariachii",
       "releases": 7,
-      "downloads": 40039
+      "downloads": 42455
     },
     {
       "repo": "PS5_MihawkGen",
       "name": "MihawkGen",
       "releases": 1,
-      "downloads": 580
+      "downloads": 591
     },
     {
       "repo": "PS5_MihawkOS",
       "name": "MihawkOS",
       "releases": 14,
-      "downloads": 46996
+      "downloads": 47253
     },
     {
       "repo": "PS5_RetroArch",
       "name": "RetroArch",
       "releases": 21,
-      "downloads": 140425
+      "downloads": 141948
     },
     {
       "repo": "PS5_vkQuake",
       "name": "PS5_vkQuake",
       "releases": 1,
-      "downloads": 2157
+      "downloads": 2177
     }
   ],
   "repositoryCount": 57,
   "community": [
     {
       "repo": "Swordpdf/PS5SX2",
-      "stars": 1816,
+      "stars": 1819,
       "language": "C++",
       "evidence": "6c3a620f1b09f579990c219f815067faf5b7cd41/README.md#L21",
       "kind": "Project reference",
       "releases": 21,
-      "downloads": 348599
+      "downloads": 352671
     },
     {
       "repo": "leolobato/playden-ps5",
-      "stars": 1273,
+      "stars": 1280,
       "language": "C++",
-      "evidence": "36ef88179bab5dbbb1bcc4119c7a85baba291e32/README.md#L617",
+      "evidence": "2ed640c9f85936b76538361126e70a28d804bbfc/README.md#L617",
       "kind": "Project reference",
-      "releases": 50,
-      "downloads": 274269
+      "releases": 51,
+      "downloads": 279950
     },
     {
       "repo": "cobanov/PS5LM",
-      "stars": 968,
+      "stars": 969,
       "language": "C++",
       "evidence": "828786fc645cec64e3fdb2673b673b740384520a/README.md#L192",
       "kind": "Project reference",
       "releases": 9,
-      "downloads": 10026
+      "downloads": 10278
     },
     {
       "repo": "Lilpez/LPZ-Framegen",
-      "stars": 715,
+      "stars": 720,
       "language": "C",
       "evidence": "158e2eee63310fc92028910b4b85ea67be16a8d4/README.md#L384",
       "kind": "Project reference",
       "releases": 14,
-      "downloads": 62418
+      "downloads": 63070
     },
     {
       "repo": "premohq/PlayTendoh",
@@ -120,16 +120,16 @@
       "evidence": "ab7537101937782cf100654b19ecdec0640b7759/README.md#L322",
       "kind": "Project reference",
       "releases": 12,
-      "downloads": 43779
+      "downloads": 44741
     },
     {
       "repo": "elripalda/RecompStore",
-      "stars": 570,
+      "stars": 578,
       "language": "C++",
       "evidence": "994de58a11604d650a0b642a9cf90373dd2632b5/app/tools/core-fork.sh#L56",
       "kind": "Build reference",
       "releases": 32,
-      "downloads": 218487
+      "downloads": 225200
     },
     {
       "repo": "abhi245y/PS5LM-Plus",
@@ -138,7 +138,7 @@
       "evidence": "6729b4acbaf65e23b2e8bc8708b2acba524a7aa8/README.md#L146",
       "kind": "Project reference",
       "releases": 11,
-      "downloads": 5243
+      "downloads": 5303
     },
     {
       "repo": "heydemoura/EglantinePS5",
@@ -147,70 +147,70 @@
       "evidence": "75a552ff945521eb31adf34f34ccb73a003809dc/README.md#L41",
       "kind": "Project reference",
       "releases": 4,
-      "downloads": 37153
+      "downloads": 38764
     },
     {
       "repo": "soyjxck/dod3-recomp",
-      "stars": 451,
+      "stars": 468,
       "language": "C++",
       "evidence": "a62ef60aa823fba982cc4288bffcd72c18f2d8fd/README.md#L480",
       "kind": "Project reference",
       "releases": 34,
-      "downloads": 39672
+      "downloads": 40137
     },
     {
       "repo": "BrinooTk/PS5X360",
-      "stars": 443,
+      "stars": 444,
       "language": "C++",
       "evidence": "0a178708ea2138413eea60eb7625496457455137/README.md#L159",
       "kind": "Project reference",
       "releases": 13,
-      "downloads": 113838
+      "downloads": 115297
     },
     {
       "repo": "rimidalv333/longshot-oberon",
-      "stars": 383,
+      "stars": 403,
       "language": "C++",
-      "evidence": "3d88bcfe05332ee362321def2257ac316c93ea04/README.md#L883",
+      "evidence": "a7c308da084d5f6ad7b4eeb3c8ff3a1badcb42ae/README.md#L568",
       "kind": "Project reference",
-      "releases": 18,
-      "downloads": 21547
+      "releases": 19,
+      "downloads": 22376
     },
     {
       "repo": "Swordpdf/PS5SX3",
-      "stars": 308,
+      "stars": 324,
       "language": "C++",
-      "evidence": "ba9811fa1d2a2f162f9e5a78f009baf1a4d0a147/README.md#L211",
+      "evidence": "8c5771f00d17ed35668dfdbb934bdad2a0fe423b/README.md#L211",
       "kind": "Project reference",
-      "releases": 2,
-      "downloads": 36481
+      "releases": 3,
+      "downloads": 40091
     },
     {
       "repo": "heydemoura/PS5_Longshot",
-      "stars": 291,
+      "stars": 290,
       "language": "C++",
       "evidence": "ff8272071c04dc8789a574981c9a8be599a7d4e3/.gitmodules#L3",
       "kind": "Project reference",
       "releases": 8,
-      "downloads": 17652
+      "downloads": 17705
     },
     {
       "repo": "elripalda/Porpoise",
-      "stars": 284,
+      "stars": 286,
       "language": "C++",
       "evidence": "e22d77fa6932df1f0bd7063983585029d5e6608c/CREDITS.md#L83",
       "kind": "Project reference",
       "releases": 16,
-      "downloads": 79327
+      "downloads": 80533
     },
     {
       "repo": "RafaelNGP/psbox-cloud-gaming",
-      "stars": 281,
+      "stars": 280,
       "language": "C++",
-      "evidence": "71b7f1e16d7a80f04803c7671470514a5c0d9387/README.md#L162",
+      "evidence": "6d397626dea2c58670ad1a19875e5a930be41a5e/README.md#L162",
       "kind": "Project reference",
       "releases": 58,
-      "downloads": 128661
+      "downloads": 130455
     },
     {
       "repo": "mpereiraesaa/prospero-win",
@@ -219,16 +219,16 @@
       "evidence": "18115ce13e07cc3d70ca1a8a5a10ea6c8ef63dbe/tools/package_release.sh#L210",
       "kind": "Project reference",
       "releases": 4,
-      "downloads": 14769
+      "downloads": 14911
     },
     {
       "repo": "bornaradusin/PC5",
       "stars": 270,
       "language": "C",
-      "evidence": "40bf94c50a40ea012c0166eb2037f1263f280f67/NOTICE.md#L28",
+      "evidence": "7f865eac770e8bc28d43217374c3a2da01c77185/NOTICE.md#L28",
       "kind": "Project reference",
-      "releases": 147,
-      "downloads": 85382
+      "releases": 148,
+      "downloads": 87691
     },
     {
       "repo": "holdmysocks/mcla-recomp",
@@ -237,7 +237,16 @@
       "evidence": "bd60b59da2455e7f74e30a3bd339293834ea0340/README.md#L123",
       "kind": "Project reference",
       "releases": 15,
-      "downloads": 16413
+      "downloads": 16486
+    },
+    {
+      "repo": "windystrife/ps5-vicefx",
+      "stars": 232,
+      "language": "C",
+      "evidence": "2e7394dc9fe2834bf8cfbae1bb8f3dfef949ed46/README.md#L793",
+      "kind": "Attribution",
+      "releases": 13,
+      "downloads": 12945
     },
     {
       "repo": "ZiZc3/XPSemu",
@@ -246,16 +255,7 @@
       "evidence": "eb2704be22792747adee08779bb6fb3a65f69a0c/README.md#L24",
       "kind": "Project reference",
       "releases": 10,
-      "downloads": 37898
-    },
-    {
-      "repo": "windystrife/ps5-vicefx",
-      "stars": 224,
-      "language": "C",
-      "evidence": "2e7394dc9fe2834bf8cfbae1bb8f3dfef949ed46/README.md#L793",
-      "kind": "Attribution",
-      "releases": 13,
-      "downloads": 12415
+      "downloads": 38140
     },
     {
       "repo": "BlackBearRevived/ProsperoLight",
@@ -264,16 +264,16 @@
       "evidence": "0a7d298155210fc80ae1266a6d820263c0c3387d/THIRD_PARTY_NOTICES.md#L54",
       "kind": "Project reference",
       "releases": 23,
-      "downloads": 22698
+      "downloads": 23132
     },
     {
       "repo": "niakw/ProsperoEden-Encore",
-      "stars": 187,
+      "stars": 188,
       "language": "Python",
-      "evidence": "8166486051fa2789733ce9323691282d0bbdbad7/README.md#L513",
+      "evidence": "03b3711c9f4a8a9d7c09c8a2202170dfc2c2253c/README.md#L513",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 9386
+      "downloads": 9557
     },
     {
       "repo": "kandowontu2/starfox-enhanced",
@@ -282,7 +282,7 @@
       "evidence": "05f76d782ce37485504f6a3fd09ddcb84b721d44/THIRD_PARTY_NOTICES.md#L153",
       "kind": "Project reference",
       "releases": 8,
-      "downloads": 29990
+      "downloads": 30441
     },
     {
       "repo": "viejunerd/Eglantine-PS5-",
@@ -291,25 +291,25 @@
       "evidence": "6243701d6a9584abf9e49c2c00df98539c99f77d/THIRD_PARTY_NOTICES.md#L52",
       "kind": "Project reference",
       "releases": 17,
-      "downloads": 21416
+      "downloads": 21516
     },
     {
       "repo": "HSgod/Prism5",
-      "stars": 170,
+      "stars": 175,
       "language": "C",
-      "evidence": "a55a618a7260076546511e765895ce49286c7197/README.md#L41",
+      "evidence": "b753b23c87b1fca5ecce8b5c3cc251f0449e1196/README.md#L67",
       "kind": "Attribution",
       "releases": 3,
-      "downloads": 1566
+      "downloads": 1655
     },
     {
       "repo": "Darkatek7/ProsperoSunshine",
-      "stars": 169,
+      "stars": 173,
       "language": "C++",
-      "evidence": "4d00641e1a1a2f5c33cd12ecccff631518d6be6a/app/tools/make-backgrounds.sh#L6",
+      "evidence": "7105a1bbbb389df165a16d4b73609fc125f00b50/app/tools/make-backgrounds.sh#L6",
       "kind": "Attribution",
       "releases": 58,
-      "downloads": 22520
+      "downloads": 23164
     },
     {
       "repo": "s0liton/RommPS",
@@ -318,7 +318,7 @@
       "evidence": "22b43c33ff016f4f71ca5925e5d383fe7453f8f7/platform/ps5/app/rommps/ps5/tools/bootstrap.sh#L71",
       "kind": "Build reference",
       "releases": 17,
-      "downloads": 30638
+      "downloads": 30960
     },
     {
       "repo": "MotoSquid/PS5-Kraken-Jailbreak",
@@ -327,7 +327,7 @@
       "evidence": "72ef2855be78ba1184955a9500e99266995edc6f/CREDITS.md#L88",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 3311
+      "downloads": 3554
     },
     {
       "repo": "darkxex/SwanStationPS5",
@@ -336,7 +336,7 @@
       "evidence": "ea32e1fed1e287781becfcd26520eb12287a2c6b/README.md#L486",
       "kind": "Project reference",
       "releases": 63,
-      "downloads": 64782
+      "downloads": 65504
     },
     {
       "repo": "elripalda/gta4-ps5",
@@ -345,7 +345,7 @@
       "evidence": "85fb601a7c10133c43f87ca248d8cdbea8fa4cfe/README.md#L107",
       "kind": "Project reference",
       "releases": 5,
-      "downloads": 47265
+      "downloads": 48158
     },
     {
       "repo": "teclilla18/sonic-riders-recomp",
@@ -354,20 +354,20 @@
       "evidence": "0fc399e7033e85e472b1223fa6162f7f66634bad/README.md#L286",
       "kind": "Project reference",
       "releases": 33,
-      "downloads": 27388
+      "downloads": 28514
     },
     {
       "repo": "kamb205/KB-RPCS3",
-      "stars": 125,
+      "stars": 124,
       "language": "C++",
       "evidence": "9bf15978f0a40694536b7a4594bba72054f8e92d/THIRD_PARTY_NOTICES.md#L11",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 5167
+      "downloads": 5178
     },
     {
       "repo": "iHaiDeeZ/PS4SX2",
-      "stars": 115,
+      "stars": 116,
       "language": "C++",
       "evidence": "7afa5c43e7827193ac165eecd5b36d34d07761be/ps5/coreorbis/link-radv.sh#L5",
       "kind": "Project reference",
@@ -376,12 +376,12 @@
     },
     {
       "repo": "SynoPiia/PSXS5",
-      "stars": 114,
+      "stars": 115,
       "language": "C",
       "evidence": "5c17ea31aec5791c12451e915386fa98d670adb4/.gitmodules#L9",
       "kind": "Project reference",
       "releases": 7,
-      "downloads": 23103
+      "downloads": 23733
     },
     {
       "repo": "itzzace/gta4-web",
@@ -390,7 +390,7 @@
       "evidence": "f5d5ffd9b6504e66743fedffc072923cfc205c15/ps5/tools/ps5_package.sh#L8",
       "kind": "Attribution",
       "releases": 12,
-      "downloads": 11215
+      "downloads": 11274
     },
     {
       "repo": "MatyMeatBoy/ReKHCoM",
@@ -399,7 +399,7 @@
       "evidence": "e7616fa9916c74acb1575756460bffd474ff6c40/port/ps5/tooling/radv/radv-link.sh#L3",
       "kind": "Attribution",
       "releases": 51,
-      "downloads": 13866
+      "downloads": 13939
     },
     {
       "repo": "aarvsn/PS5Droid",
@@ -408,7 +408,7 @@
       "evidence": "a41e962ba77f88d0d3c4bf05ee6ae9f6b707202f/README.md#L28",
       "kind": "Project reference",
       "releases": 11,
-      "downloads": 2671
+      "downloads": 2743
     },
     {
       "repo": "lavavex/rpcs3-PS5",
@@ -420,22 +420,31 @@
       "downloads": 0
     },
     {
-      "repo": "dmzebro/PS5_RPCS3",
+      "repo": "r4dius/outrun2-decomp",
       "stars": 93,
       "language": "C++",
-      "evidence": "d0ad4bb095e55ce231a52ba8130947400e307089/README.md#L12",
-      "kind": "Named dependency",
-      "releases": 1,
-      "downloads": 12583
+      "evidence": "260995bffc739e6f228be08ba15d3d0e3c86e8b3/tools/setup_ps5_vulkan.sh#L17",
+      "kind": "Build reference",
+      "releases": 2,
+      "downloads": 968
     },
     {
       "repo": "thenayr/vivr",
-      "stars": 92,
+      "stars": 93,
       "language": "C",
       "evidence": "7c79aeb63b07b927959b45fd8659d2d2c6e6db4e/driver/Makefile#L2",
       "kind": "Attribution",
       "releases": 7,
-      "downloads": 3099
+      "downloads": 3214
+    },
+    {
+      "repo": "dmzebro/PS5_RPCS3",
+      "stars": 92,
+      "language": "C++",
+      "evidence": "d0ad4bb095e55ce231a52ba8130947400e307089/README.md#L12",
+      "kind": "Named dependency",
+      "releases": 1,
+      "downloads": 12628
     },
     {
       "repo": "YaibaKamikaze/IzunaRecomp",
@@ -444,16 +453,7 @@
       "evidence": "2c7d021b49f3d427336e895d37aebea9d52aff7b/README.md#L187",
       "kind": "Project reference",
       "releases": 4,
-      "downloads": 4902
-    },
-    {
-      "repo": "r4dius/outrun2-decomp",
-      "stars": 91,
-      "language": "C++",
-      "evidence": "260995bffc739e6f228be08ba15d3d0e3c86e8b3/tools/setup_ps5_vulkan.sh#L17",
-      "kind": "Build reference",
-      "releases": 2,
-      "downloads": 953
+      "downloads": 4939
     },
     {
       "repo": "ZiZc3/VLC",
@@ -462,25 +462,25 @@
       "evidence": "7f104abb5a88dd675b60261769dc86d5dfb0a0d4/README.md#L206",
       "kind": "Project reference",
       "releases": 10,
-      "downloads": 24090
+      "downloads": 24588
     },
     {
       "repo": "sainsaji/EVO-PLAYER-PS5",
-      "stars": 81,
+      "stars": 83,
       "language": "C++",
-      "evidence": "edb7ef73bff09384f22919f229fc3dd45fc328f1/README.md#L135",
+      "evidence": "6b062199781040d9a4617fe3729750a43516de89/README.md#L135",
       "kind": "Project reference",
       "releases": 18,
-      "downloads": 24629
+      "downloads": 25015
     },
     {
       "repo": "mateo-cogeanu/ProsperoCraft",
-      "stars": 77,
+      "stars": 81,
       "language": "C++",
-      "evidence": "d58e6ed3a4493c728152d05d85f03cf54246ace4/NOTICE#L58",
+      "evidence": "a21f9f54037b2716c62b136d0245390e2127a445/NOTICE#L58",
       "kind": "Project reference",
-      "releases": 64,
-      "downloads": 19212
+      "releases": 65,
+      "downloads": 20014
     },
     {
       "repo": "MisterTemaki/snes9xPS5",
@@ -489,7 +489,7 @@
       "evidence": "6192087771fc17a1a833b7c584a066adf4b04696/README.md#L1108",
       "kind": "Attribution",
       "releases": 12,
-      "downloads": 25145
+      "downloads": 25856
     },
     {
       "repo": "s0liton/RommDeck",
@@ -498,7 +498,7 @@
       "evidence": "d4977d3dc6b42c7a95fd950b3a20185eae803bdb/platform/ps5/app/rommps/ps5/tools/bootstrap.sh#L71",
       "kind": "Build reference",
       "releases": 5,
-      "downloads": 2523
+      "downloads": 2589
     },
     {
       "repo": "ramalhoboss/BrowserPS5",
@@ -507,7 +507,7 @@
       "evidence": "67e3ff598b33f209710d6d673d30cef806a9d39e/README.md#L271",
       "kind": "Project reference",
       "releases": 6,
-      "downloads": 7863
+      "downloads": 8062
     },
     {
       "repo": "owenksmith24-tech/RPCS3-PS5-Port-Build-",
@@ -516,7 +516,7 @@
       "evidence": "8b03c941df43bcd47de2a2c59c18867cc9df4aed/README.md#L41",
       "kind": "Attribution",
       "releases": 3,
-      "downloads": 11211
+      "downloads": 11256
     },
     {
       "repo": "griches/PS5_ArtSwap",
@@ -525,7 +525,16 @@
       "evidence": "326e1d82d4af49116c0bc6b4ff1f0acbefd835b3/README.md#L515",
       "kind": "Project reference",
       "releases": 6,
-      "downloads": 10101
+      "downloads": 10336
+    },
+    {
+      "repo": "Swordpdf/PS5SXP",
+      "stars": 59,
+      "language": "C",
+      "evidence": "e200bd99db44e865edd054afbfb14b0ca2081e48/README.md#L149",
+      "kind": "Attribution",
+      "releases": 1,
+      "downloads": 8630
     },
     {
       "repo": "tsuramatsu1/psp5",
@@ -534,16 +543,7 @@
       "evidence": "d7e15a035563ba32f2f0691e4111b56c86724f44/README.md#L215",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 16879
-    },
-    {
-      "repo": "Swordpdf/PS5SXP",
-      "stars": 56,
-      "language": "C",
-      "evidence": "e200bd99db44e865edd054afbfb14b0ca2081e48/README.md#L149",
-      "kind": "Attribution",
-      "releases": 1,
-      "downloads": 7863
+      "downloads": 17209
     },
     {
       "repo": "xatyy/Eden4",
@@ -552,7 +552,7 @@
       "evidence": "fab246cbac93c7995aaf451dca83ae93ba0bd234/CREDITS.md#L47",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 16729
+      "downloads": 16920
     },
     {
       "repo": "Portablelle/EdGlantine-PS5",
@@ -561,16 +561,25 @@
       "evidence": "4c46f714440e14ec2e1820059d4e18d381ae3162/README.md#L580",
       "kind": "Project reference",
       "releases": 9,
-      "downloads": 4560
+      "downloads": 4576
+    },
+    {
+      "repo": "Dimi-Sama/Project-Chaldea",
+      "stars": 44,
+      "language": "C",
+      "evidence": "50da36138c9354e5d1798fd87568fc900c5d531a/scripts/package-ps5.sh#L28",
+      "kind": "Project reference",
+      "releases": 7,
+      "downloads": 1452
     },
     {
       "repo": "Cloudiny/dkb-ps5-recomp",
-      "stars": 42,
+      "stars": 43,
       "language": "Python",
       "evidence": "2b30e2e3b6777ee2d90d8cb963c65c18995fc30c/CREDITS.md#L24",
       "kind": "Project reference",
       "releases": 15,
-      "downloads": 8363
+      "downloads": 8761
     },
     {
       "repo": "Portablelle/Botty-Plus",
@@ -579,7 +588,7 @@
       "evidence": "fe840374ceda460f72212d184e076dba02e61e6f/README.md#L53",
       "kind": "Project reference",
       "releases": 34,
-      "downloads": 1828
+      "downloads": 1835
     },
     {
       "repo": "TheRealRetro/mupen64plus-ps5",
@@ -588,16 +597,25 @@
       "evidence": "a915117cad9f93d9cda2ec78915366bb29b90883/README.md#L69",
       "kind": "Project reference",
       "releases": 10,
-      "downloads": 13573
+      "downloads": 13887
     },
     {
-      "repo": "Dimi-Sama/Project-Chaldea",
+      "repo": "iHaiDeeZ/GoW-Ascension-PS5",
       "stars": 38,
       "language": "C",
-      "evidence": "50da36138c9354e5d1798fd87568fc900c5d531a/scripts/package-ps5.sh#L28",
+      "evidence": "0cf511e01c785eec58aa1d57f41ff660357fb847/README.md#L33",
       "kind": "Project reference",
-      "releases": 7,
-      "downloads": 1181
+      "releases": 0,
+      "downloads": 0
+    },
+    {
+      "repo": "Cloudiny/totk-ps5-recomp",
+      "stars": 37,
+      "language": "Python",
+      "evidence": "0a7c426e64c8aa343dfbdc95b368d735ef935dc2/README.md#L203",
+      "kind": "Named dependency",
+      "releases": 14,
+      "downloads": 3905
     },
     {
       "repo": "felipebasurto/caliza",
@@ -606,16 +624,16 @@
       "evidence": "0d3b425add9825bc638d49607217ccd9b9f89714/ps5/tools/build-mesa-util.sh#L3",
       "kind": "Attribution",
       "releases": 10,
-      "downloads": 2894
+      "downloads": 3054
     },
     {
-      "repo": "iHaiDeeZ/GoW-Ascension-PS5",
+      "repo": "theghostonline1/Ghost-VR",
       "stars": 35,
       "language": "C",
-      "evidence": "0c1235d96d5cec1c4db07bf66030cebd705d435c/README.md#L33",
+      "evidence": "db35e9ce7c6f8e5a8c6ae76fa665aa3aaf2e13d9/THIRD_PARTY_NOTICES.md#L131",
       "kind": "Project reference",
-      "releases": 0,
-      "downloads": 0
+      "releases": 83,
+      "downloads": 10134
     },
     {
       "repo": "8BiTw0LF/VeyAmux",
@@ -624,25 +642,25 @@
       "evidence": "3a3bf22c4a2d9055e6d91239284a436b813b72cb/README.md#L999",
       "kind": "Project reference",
       "releases": 30,
-      "downloads": 2460
-    },
-    {
-      "repo": "Cloudiny/totk-ps5-recomp",
-      "stars": 34,
-      "language": "Python",
-      "evidence": "0a7c426e64c8aa343dfbdc95b368d735ef935dc2/README.md#L203",
-      "kind": "Named dependency",
-      "releases": 14,
-      "downloads": 3720
+      "downloads": 2478
     },
     {
       "repo": "griches/JamesPond2RobocodRecomp",
-      "stars": 33,
+      "stars": 34,
       "language": "C++",
       "evidence": "1d1a4020c979b435596236199807040b14946d44/README.md#L313",
       "kind": "Named dependency",
       "releases": 5,
-      "downloads": 3330
+      "downloads": 3371
+    },
+    {
+      "repo": "Aznracer/Longshot-Trinity",
+      "stars": 33,
+      "language": "C++",
+      "evidence": "d02249c43e89a2e504e75c22799f3e9c5919c23d/README.md#L429",
+      "kind": "Project reference",
+      "releases": 15,
+      "downloads": 1456
     },
     {
       "repo": "OpenCloudGaming/OpenNOW-PS5",
@@ -651,16 +669,16 @@
       "evidence": "8c5e178567f96db28d6f3855d5bcf254c8e156c7/README.md#L83",
       "kind": "Project reference",
       "releases": 22,
-      "downloads": 11831
+      "downloads": 11867
     },
     {
-      "repo": "Aznracer/Longshot-Trinity",
-      "stars": 31,
-      "language": "C++",
-      "evidence": "7e64a29241602a65fd82c92adcc0c8ad97c5ee1a/README.md#L414",
+      "repo": "MounirHero/Chromium-PS5",
+      "stars": 32,
+      "language": "",
+      "evidence": "33755e83dd6f4f37b218bfa73dab7ee9c435fa88/README.md#L32",
       "kind": "Project reference",
-      "releases": 14,
-      "downloads": 1326
+      "releases": 3,
+      "downloads": 10850
     },
     {
       "repo": "griches/PS5_MarioGalaxy",
@@ -669,25 +687,16 @@
       "evidence": "0444596e7baa7f2a5604962dfd01c323aeb2ec33/README.md#L252",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 949
-    },
-    {
-      "repo": "theghostonline1/Ghost-VR",
-      "stars": 30,
-      "language": "C",
-      "evidence": "83c62e59b39dd0bf7605193bb0d0738090ef54f9/THIRD_PARTY_NOTICES.md#L129",
-      "kind": "Project reference",
-      "releases": 82,
-      "downloads": 8539
+      "downloads": 955
     },
     {
       "repo": "Cloudiny/orb-ps5-recomp",
-      "stars": 29,
+      "stars": 30,
       "language": "Python",
       "evidence": "15c21bc53aa5061c1c081616c9362a902d91afd5/README.md#L150",
       "kind": "Project reference",
       "releases": 12,
-      "downloads": 2080
+      "downloads": 2139
     },
     {
       "repo": "Phi1ow/360-rcomp",
@@ -700,12 +709,12 @@
     },
     {
       "repo": "anarqz/MKWRecompMP",
-      "stars": 27,
+      "stars": 28,
       "language": "C",
-      "evidence": "da18aecbfcac32235916f258078baa5873c151a0/ps5/toolchain/setup.sh#L33",
+      "evidence": "8e623b2a87799a87df365818f3ce9fcca4e38183/ps5/toolchain/setup.sh#L33",
       "kind": "Build reference",
-      "releases": 88,
-      "downloads": 23447
+      "releases": 90,
+      "downloads": 25203
     },
     {
       "repo": "bizkut/ps5-forever",
@@ -714,7 +723,7 @@
       "evidence": "0b6abf0bb924954a58ae937ab23f4397a0c44c5f/NOTICE.md#L23",
       "kind": "Project reference",
       "releases": 19,
-      "downloads": 4297
+      "downloads": 4351
     },
     {
       "repo": "Darkatek7/PS5SD",
@@ -723,7 +732,7 @@
       "evidence": "e504a2c6903e586f820c74578c5ab92f429e9811/README.md#L119",
       "kind": "Project reference",
       "releases": 56,
-      "downloads": 6089
+      "downloads": 6149
     },
     {
       "repo": "griches/PS5_WindWakerHD",
@@ -732,16 +741,7 @@
       "evidence": "923c482c48716e579876e52d2bc329bc90d8dbc3/README.md#L11",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 1039
-    },
-    {
-      "repo": "MounirHero/Chromium-PS5",
-      "stars": 26,
-      "language": "",
-      "evidence": "aef8324a3f3f7d32f1de73c375646c4db749edd8/README.md#L11",
-      "kind": "Project reference",
-      "releases": 2,
-      "downloads": 9488
+      "downloads": 1057
     },
     {
       "repo": "LoZazaMastro/TheSimpsonsGame-PS5-Builder",
@@ -750,16 +750,25 @@
       "evidence": "59e7086b8f920f70630d9461d357d0f6428fe4cc/README.md#L215",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 11575
+      "downloads": 11798
     },
     {
       "repo": "Press5elect/OGBox",
       "stars": 25,
       "language": "C++",
-      "evidence": "2e357e9db6fb9bbd0c529545ab4980beb1d0052b/ps5/tools/bootstrap.sh#L76",
+      "evidence": "70a535a3bd94fd588cf0e792ece12e0ef902a00b/ps5/tools/bootstrap.sh#L76",
       "kind": "Build reference",
       "releases": 28,
-      "downloads": 22948
+      "downloads": 23902
+    },
+    {
+      "repo": "shamo316/XRecomp360",
+      "stars": 25,
+      "language": "C",
+      "evidence": "ac30a00bec01819d9e57839e721f2849ea23a418/README.md#L274",
+      "kind": "Project reference",
+      "releases": 11,
+      "downloads": 792
     },
     {
       "repo": "Noentiendosw2/Galaxydog-ps5",
@@ -768,7 +777,25 @@
       "evidence": "11947c53cb8adff58516b0c262dabf1d9a5bfc8a/README.md#L33",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 548
+      "downloads": 551
+    },
+    {
+      "repo": "thesmokesession-bit/smw-ps5",
+      "stars": 23,
+      "language": "C",
+      "evidence": "7203e22f6db409071f6cc919177c53f493700ff7/THIRD_PARTY_NOTICES.md#L42",
+      "kind": "Project reference",
+      "releases": 11,
+      "downloads": 3134
+    },
+    {
+      "repo": "ZiZc3/XPS360",
+      "stars": 23,
+      "language": "Assembly",
+      "evidence": "61944d3b06c7bcd416054cc3b322a34d42124df8/README.md#L66",
+      "kind": "Project reference",
+      "releases": 6,
+      "downloads": 7888
     },
     {
       "repo": "Cloudiny/fefw-ps5-recomp",
@@ -777,7 +804,7 @@
       "evidence": "ea8221d65616e77f60c793accb99ba5c685ac687/README.md#L55",
       "kind": "Project reference",
       "releases": 15,
-      "downloads": 1864
+      "downloads": 1938
     },
     {
       "repo": "griches/PS5_DevLoop",
@@ -795,34 +822,16 @@
       "evidence": "adb7d5831f2a67c0b078e34a6a8a7b90463c9d68/README.md#L1288",
       "kind": "Attribution",
       "releases": 13,
-      "downloads": 12462
+      "downloads": 12724
     },
     {
-      "repo": "thesmokesession-bit/smw-ps5",
-      "stars": 22,
-      "language": "C",
-      "evidence": "7203e22f6db409071f6cc919177c53f493700ff7/THIRD_PARTY_NOTICES.md#L42",
-      "kind": "Project reference",
-      "releases": 11,
-      "downloads": 2825
-    },
-    {
-      "repo": "ZiZc3/XPS360",
-      "stars": 22,
-      "language": "Assembly",
-      "evidence": "61944d3b06c7bcd416054cc3b322a34d42124df8/README.md#L66",
-      "kind": "Project reference",
-      "releases": 6,
-      "downloads": 7595
-    },
-    {
-      "repo": "shamo316/XRecomp360",
+      "repo": "CallMeBrado/Pokopia-PS5-Recomp",
       "stars": 21,
       "language": "C",
-      "evidence": "ac30a00bec01819d9e57839e721f2849ea23a418/README.md#L274",
+      "evidence": "6e176da9d0705f592e50c7eb3d06ec29fca8a243/README.md#L334",
       "kind": "Project reference",
-      "releases": 11,
-      "downloads": 669
+      "releases": 43,
+      "downloads": 14606
     },
     {
       "repo": "ZiZc3/Ruffle-Flash-PS5",
@@ -831,16 +840,16 @@
       "evidence": "d5797f04ac52b7b5b63c740ddc764ee09ea6737d/README.md#L121",
       "kind": "Project reference",
       "releases": 3,
-      "downloads": 2579
+      "downloads": 2607
     },
     {
-      "repo": "CallMeBrado/Pokopia-PS5-Recomp",
+      "repo": "bystritskiy/reUndr2-ps5",
       "stars": 20,
       "language": "C",
-      "evidence": "6435cd2a3fa006da40628db8abe72f734518fec9/README.md#L334",
+      "evidence": "2123ffcf960b9ca02049d12ccd15653658f211be/README.md#L213",
       "kind": "Project reference",
-      "releases": 42,
-      "downloads": 13839
+      "releases": 3,
+      "downloads": 8300
     },
     {
       "repo": "LenonART/Todo-en-UNO",
@@ -849,16 +858,7 @@
       "evidence": "99e25350557646bae6f91bde813e76ccd8e18d29/README.md#L384",
       "kind": "Attribution",
       "releases": 7,
-      "downloads": 2422
-    },
-    {
-      "repo": "bystritskiy/reUndr2-ps5",
-      "stars": 19,
-      "language": "C",
-      "evidence": "2123ffcf960b9ca02049d12ccd15653658f211be/README.md#L213",
-      "kind": "Project reference",
-      "releases": 3,
-      "downloads": 8091
+      "downloads": 2533
     },
     {
       "repo": "cualquiercosa327/ProsperoEden",
@@ -876,7 +876,7 @@
       "evidence": "3c0f213f2d4c17606ac8637eda2c5da6cbcc73b0/README.md#L12",
       "kind": "Project reference",
       "releases": 4,
-      "downloads": 7939
+      "downloads": 8042
     },
     {
       "repo": "mdomangue26/The-Bigs-2-Recompiled",
@@ -885,7 +885,7 @@
       "evidence": "dc2abf2563bb17a67225e43fc3980e612600a791/README.md#L331",
       "kind": "Attribution",
       "releases": 9,
-      "downloads": 2684
+      "downloads": 2730
     },
     {
       "repo": "rikleigh/parallax-browser",
@@ -894,7 +894,7 @@
       "evidence": "b073441f1d3c658d6dfc0abc24bcd876a6a9b826/THIRD-PARTY-NOTICES.md#L15",
       "kind": "Project reference",
       "releases": 15,
-      "downloads": 12226
+      "downloads": 12592
     },
     {
       "repo": "griches/PS5_Dusklight",
@@ -903,7 +903,7 @@
       "evidence": "93b544b3663869ba369ba089d23cf3e618ec47d9/README.md#L12",
       "kind": "Project reference",
       "releases": 5,
-      "downloads": 8400
+      "downloads": 8548
     },
     {
       "repo": "mshivam019/la-ps5",
@@ -912,7 +912,7 @@
       "evidence": "d017e705bec78a95cd55391cc65e5294db757cb6/README.md#L11",
       "kind": "Attribution",
       "releases": 3,
-      "downloads": 4733
+      "downloads": 4850
     },
     {
       "repo": "mshivam019/ww-ps5",
@@ -921,7 +921,7 @@
       "evidence": "91063de11de8186ee0212b30a91f35c41f8a2699/README.md#L89",
       "kind": "Project reference",
       "releases": 5,
-      "downloads": 5602
+      "downloads": 5780
     },
     {
       "repo": "griches/PS5_Sunshine",
@@ -930,7 +930,7 @@
       "evidence": "e01f5db1702ac21f2683666abc10917ff9dd206b/README.md#L222",
       "kind": "Project reference",
       "releases": 3,
-      "downloads": 7894
+      "downloads": 8050
     },
     {
       "repo": "polarco/X360PS5",
@@ -948,7 +948,7 @@
       "evidence": "bc891641fe11bb897524af9c6c65f22551bd6fdf/README.md#L138",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 3798
+      "downloads": 3844
     },
     {
       "repo": "Oliv3rmoon/Solanum",
@@ -957,7 +957,7 @@
       "evidence": "02887eaf9d8af81b3b73656127cb6012a8b0660b/README.md#L152",
       "kind": "Project reference",
       "releases": 5,
-      "downloads": 1386
+      "downloads": 1404
     },
     {
       "repo": "sathvik989/NFSHP2-Supercomp",
@@ -966,7 +966,7 @@
       "evidence": "5f685bb091498536d96ed30a02fbee108b278fbf/README.md#L127",
       "kind": "Project reference",
       "releases": 7,
-      "downloads": 431
+      "downloads": 449
     },
     {
       "repo": "7tg/sahin",
@@ -975,7 +975,7 @@
       "evidence": "e7158eeb5a1a84c2c3a2863610b254b28220b725/.gitmodules#L9",
       "kind": "Project reference",
       "releases": 12,
-      "downloads": 2988
+      "downloads": 3080
     },
     {
       "repo": "MisterTemaki/genplusgxPS5",
@@ -984,7 +984,16 @@
       "evidence": "dcb28282236263b8720c63c30b2130dd489dad30/README.md#L54",
       "kind": "Project reference",
       "releases": 13,
-      "downloads": 13329
+      "downloads": 13647
+    },
+    {
+      "repo": "griches/PS5_Burnout3",
+      "stars": 14,
+      "language": "C",
+      "evidence": "36a3d7cfda74c27343310668890cc8fe7d23a93d/README.md#L115",
+      "kind": "Named dependency",
+      "releases": 3,
+      "downloads": 4220
     },
     {
       "repo": "MisterTemaki/MediaPlayerClassicPS5",
@@ -993,16 +1002,16 @@
       "evidence": "ce7344a8fdecec440cd651b2ae992188f46ba667/README.md#L1032",
       "kind": "Attribution",
       "releases": 17,
-      "downloads": 9844
+      "downloads": 10011
     },
     {
       "repo": "noan511ee-dot/PBOX-PS4",
       "stars": 14,
       "language": "C++",
-      "evidence": "8dc967c7980ef79c2cd110c9e071c05bca4c0e77/THIRD_PARTY_NOTICES.md#L30",
+      "evidence": "0d11508584b20603a789cbf4b10c805b0f39275c/THIRD_PARTY_NOTICES.md#L30",
       "kind": "Project reference",
       "releases": 7,
-      "downloads": 17774
+      "downloads": 18236
     },
     {
       "repo": "Darkatek7/ps5-fsr-framegen",
@@ -1011,16 +1020,16 @@
       "evidence": "a82576b3632d2269cfc4de98281243e21b7440e5/README.md#L851",
       "kind": "Project reference",
       "releases": 12,
-      "downloads": 694
+      "downloads": 705
     },
     {
-      "repo": "griches/PS5_Burnout3",
+      "repo": "Swordpdf/ProsperoEden",
       "stars": 13,
-      "language": "C",
-      "evidence": "36a3d7cfda74c27343310668890cc8fe7d23a93d/README.md#L115",
-      "kind": "Named dependency",
-      "releases": 3,
-      "downloads": 4145
+      "language": "C++",
+      "evidence": "a26ba788222465ec7fb94dc813958fc749734e07/README.md#L34",
+      "kind": "Project reference",
+      "releases": 17,
+      "downloads": 174479
     },
     {
       "repo": "ThatRetiredDude/TokenStation5",
@@ -1029,7 +1038,7 @@
       "evidence": "6c0638139c158ca7a22b5e9ae3c2666f1be4a2c8/NOTICE.md#L515",
       "kind": "Project reference",
       "releases": 16,
-      "downloads": 1990
+      "downloads": 2024
     },
     {
       "repo": "elripalda/defjam-ps5",
@@ -1038,7 +1047,7 @@
       "evidence": "572bcab1710e5e5273d0fe09e3192c9001fa9be4/README.md#L92",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 8483
+      "downloads": 8754
     },
     {
       "repo": "griches/PS5_Ghostship",
@@ -1047,7 +1056,7 @@
       "evidence": "4cb586e7e5c722ba90fd86f66459569de564fc93/README.md#L11",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 19580
+      "downloads": 20024
     },
     {
       "repo": "klortekhq/NATIVE-EMUS-PS5",
@@ -1059,13 +1068,22 @@
       "downloads": 0
     },
     {
+      "repo": "mansanitizer/psllama",
+      "stars": 12,
+      "language": "C++",
+      "evidence": "d079717184d8153793789f13ed157c1c70390ba0/README.md#L5",
+      "kind": "Project reference",
+      "releases": 0,
+      "downloads": 0
+    },
+    {
       "repo": "rpf16rj/flycast-ps5-libretro-core",
       "stars": 12,
       "language": "Python",
       "evidence": "f6837d9716b20af74cc04adcc8c40370714fc8d6/README.md#L6",
       "kind": "Project reference",
       "releases": 7,
-      "downloads": 1087
+      "downloads": 1100
     },
     {
       "repo": "Zhuwenxue2002/ProsperoEden",
@@ -1074,16 +1092,25 @@
       "evidence": "8b9861afc5351a377899d7b680071a600b0f0165/README.md#L34",
       "kind": "Project reference",
       "releases": 10,
-      "downloads": 482
+      "downloads": 493
     },
     {
-      "repo": "mansanitizer/psllama",
+      "repo": "bystritskiy/reUndr-ps5",
       "stars": 11,
-      "language": "C++",
-      "evidence": "d079717184d8153793789f13ed157c1c70390ba0/README.md#L5",
+      "language": "C",
+      "evidence": "254ba9491ab909e39c365eae93f2b13d1dcd555a/README.md#L207",
       "kind": "Project reference",
-      "releases": 0,
-      "downloads": 0
+      "releases": 5,
+      "downloads": 5558
+    },
+    {
+      "repo": "mshivam019/fh-ps5",
+      "stars": 11,
+      "language": "Python",
+      "evidence": "c25f9b0f9492770f20809a07143faff401ea79af/README.md#L88",
+      "kind": "Attribution",
+      "releases": 2,
+      "downloads": 3876
     },
     {
       "repo": "thesmokesession-bit/perfect-eye",
@@ -1092,16 +1119,7 @@
       "evidence": "e9adb021883ae69ff0c5e91673b202e8098249ca/README.md#L10",
       "kind": "Project reference",
       "releases": 13,
-      "downloads": 9004
-    },
-    {
-      "repo": "bystritskiy/reUndr-ps5",
-      "stars": 10,
-      "language": "C",
-      "evidence": "254ba9491ab909e39c365eae93f2b13d1dcd555a/README.md#L207",
-      "kind": "Project reference",
-      "releases": 5,
-      "downloads": 5456
+      "downloads": 9250
     },
     {
       "repo": "leafyjerk/PS5_LuigisMansion",
@@ -1110,16 +1128,7 @@
       "evidence": "c9cc13e293f2c483438a946b4bb02e41f7bc7fa1/README.md#L218",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 163
-    },
-    {
-      "repo": "mshivam019/fh-ps5",
-      "stars": 10,
-      "language": "Python",
-      "evidence": "c25f9b0f9492770f20809a07143faff401ea79af/README.md#L88",
-      "kind": "Attribution",
-      "releases": 2,
-      "downloads": 3725
+      "downloads": 165
     },
     {
       "repo": "Portablelle/OpenNOW-PS5",
@@ -1128,7 +1137,7 @@
       "evidence": "f1a906b5242d110e3ee10accfa1517ca50bf11fd/README.md#L83",
       "kind": "Project reference",
       "releases": 12,
-      "downloads": 1946
+      "downloads": 1954
     },
     {
       "repo": "ayanemran/faceship-ps5",
@@ -1137,7 +1146,25 @@
       "evidence": "6e56579c3b924d67b2228d162bd11bf1027ba741/CREDITS.md#L8",
       "kind": "Project reference",
       "releases": 11,
-      "downloads": 1008
+      "downloads": 1090
+    },
+    {
+      "repo": "Blue-Xan/gears-of-war-3-ps5",
+      "stars": 9,
+      "language": "C++",
+      "evidence": "6c336f2184806d71424e4efd196f6d071e189a9c/README.md#L121",
+      "kind": "Attribution",
+      "releases": 1,
+      "downloads": 645
+    },
+    {
+      "repo": "gmorb/source-port-ps5",
+      "stars": 9,
+      "language": "C",
+      "evidence": "230095c9e2ccfc53cdae31f9aa9c40e42783703a/README.md#L230",
+      "kind": "Project reference",
+      "releases": 5,
+      "downloads": 1611
     },
     {
       "repo": "griches/PS5_EternalDarkness",
@@ -1146,7 +1173,7 @@
       "evidence": "e97ccfd326a2adff08cc3668cc3b883b1875e49b/README.md#L180",
       "kind": "Project reference",
       "releases": 6,
-      "downloads": 3950
+      "downloads": 3983
     },
     {
       "repo": "MegaCadeDev/NaughtyBearRecomp",
@@ -1155,7 +1182,7 @@
       "evidence": "e4e22333e5aedbb6303e18e5283b3d6cf895e5bd/NOTICE.md#L69",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 887
+      "downloads": 902
     },
     {
       "repo": "MyNameIsAwoo/CHEncore-PS5",
@@ -1164,16 +1191,25 @@
       "evidence": "e0494f459e237b2d9ad1bdfa7fc6d76482156869/ps5/tools/bootstrap.sh#L71",
       "kind": "Build reference",
       "releases": 3,
-      "downloads": 483
+      "downloads": 486
     },
     {
-      "repo": "Swordpdf/ProsperoEden",
+      "repo": "s0liton/RipperPS",
       "stars": 9,
-      "language": "C++",
-      "evidence": "a26ba788222465ec7fb94dc813958fc749734e07/README.md#L34",
+      "language": "C",
+      "evidence": "a1cd4b2a62889d785f3f4f293e4c0dbdb3f3a16e/README.md#L160",
       "kind": "Project reference",
-      "releases": 17,
-      "downloads": 174100
+      "releases": 1,
+      "downloads": 2431
+    },
+    {
+      "repo": "sysophelper-droid/ps5pcgl",
+      "stars": 9,
+      "language": "C",
+      "evidence": "aa257e7cc78707ffe9ca132ee47ee28b4b416327/docker/radv/build-radv.sh#L57",
+      "kind": "Project reference",
+      "releases": 26,
+      "downloads": 15782
     },
     {
       "repo": "ayanemran/dread-ps5",
@@ -1182,7 +1218,16 @@
       "evidence": "513fac6f081e294fa6b0bb52393d36291d05ef2f/CREDITS.md#L12",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 462
+      "downloads": 500
+    },
+    {
+      "repo": "CallMeBrado/PokemonZA-PS5-Recomp",
+      "stars": 8,
+      "language": "C",
+      "evidence": "f20d3cff31346f9267f783ab7004d64df1c491a5/README.md#L257",
+      "kind": "Project reference",
+      "releases": 6,
+      "downloads": 411
     },
     {
       "repo": "gatnooro/Ship-of-harkinian-Vulkan-ps4",
@@ -1191,16 +1236,7 @@
       "evidence": "8c88b7b38c00665c07b76eccfd1c346ca6079d34/CREDITS.md#L11",
       "kind": "Attribution",
       "releases": 1,
-      "downloads": 287
-    },
-    {
-      "repo": "gmorb/source-port-ps5",
-      "stars": 8,
-      "language": "C",
-      "evidence": "230095c9e2ccfc53cdae31f9aa9c40e42783703a/README.md#L230",
-      "kind": "Project reference",
-      "releases": 5,
-      "downloads": 1582
+      "downloads": 293
     },
     {
       "repo": "GordonProsperoMan/xash3d-ps5",
@@ -1209,7 +1245,7 @@
       "evidence": "013ba88576f75cc0528e916ce2b8cb31677b011f/README.md#L6",
       "kind": "Project reference",
       "releases": 4,
-      "downloads": 4524
+      "downloads": 4574
     },
     {
       "repo": "KongaTime/Dantes-Inferno-PS5-Port",
@@ -1218,7 +1254,7 @@
       "evidence": "bc62852874f75be48d07d362c7e30ce83a0961a3/README.md#L47",
       "kind": "Project reference",
       "releases": 5,
-      "downloads": 2828
+      "downloads": 2888
     },
     {
       "repo": "lavavex/nfs-blackbox-ps5",
@@ -1227,7 +1263,7 @@
       "evidence": "44286f949b71ea1dc0a88db1f38c9df6217c45d2/.gitmodules#L13",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 11517
+      "downloads": 11778
     },
     {
       "repo": "MochiKernel/Wild2Recomp",
@@ -1236,7 +1272,7 @@
       "evidence": "7215ab4a67b422de94eb1a39b584e0697ecc6574/README.md#L147",
       "kind": "Project reference",
       "releases": 5,
-      "downloads": 1606
+      "downloads": 1732
     },
     {
       "repo": "punktfunk/client-ps5",
@@ -1245,25 +1281,7 @@
       "evidence": "96686429fd202aba46956b6d6b10b64b3bc41f68/README.md#L146",
       "kind": "Named dependency",
       "releases": 9,
-      "downloads": 1646
-    },
-    {
-      "repo": "s0liton/RipperPS",
-      "stars": 8,
-      "language": "C",
-      "evidence": "a1cd4b2a62889d785f3f4f293e4c0dbdb3f3a16e/README.md#L160",
-      "kind": "Project reference",
-      "releases": 1,
-      "downloads": 2357
-    },
-    {
-      "repo": "sysophelper-droid/ps5pcgl",
-      "stars": 8,
-      "language": "C",
-      "evidence": "aa257e7cc78707ffe9ca132ee47ee28b4b416327/docker/radv/build-radv.sh#L57",
-      "kind": "Project reference",
-      "releases": 26,
-      "downloads": 15155
+      "downloads": 1740
     },
     {
       "repo": "Vampinity/GreenHatBoy",
@@ -1281,16 +1299,25 @@
       "evidence": "99ad69fe05a606d565c43b2644b94cf34431429e/README.md#L69",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 152
+      "downloads": 154
+    },
+    {
+      "repo": "canersin/prospero-horizon",
+      "stars": 7,
+      "language": "Rust",
+      "evidence": "864e5e9377458c10844354a6ec5fdb4dd8d0f416/README.md#L116",
+      "kind": "Project reference",
+      "releases": 4,
+      "downloads": 810
     },
     {
       "repo": "donoigabriel6-a11y/ProsperoBlox",
       "stars": 7,
       "language": "C",
-      "evidence": "24bc2706fb92aa58fcb43bf29286cfe41d6851d2/README.md#L304",
+      "evidence": "93e8433922fdb934c7640baae0cd981302d28e88/README.md#L304",
       "kind": "Project reference",
-      "releases": 10,
-      "downloads": 4888
+      "releases": 11,
+      "downloads": 5292
     },
     {
       "repo": "griches/PS5_Quake3e",
@@ -1299,7 +1326,16 @@
       "evidence": "45dea6a44049c53a28fbbff09c81b2aae9d3968d/README.md#L9",
       "kind": "Project reference",
       "releases": 5,
-      "downloads": 2878
+      "downloads": 2901
+    },
+    {
+      "repo": "MooBooMaboo/super-odyssey-ps5",
+      "stars": 7,
+      "language": "C",
+      "evidence": "ec1cba93b0ec85c707b9bce607949532eca3891c/README.md#L132",
+      "kind": "Project reference",
+      "releases": 3,
+      "downloads": 4770
     },
     {
       "repo": "mshivam019/naruto-ps5",
@@ -1308,7 +1344,7 @@
       "evidence": "0c0de207a9471162a8275ff464390bce1afbe8ef/README.md#L79",
       "kind": "Attribution",
       "releases": 2,
-      "downloads": 1874
+      "downloads": 1928
     },
     {
       "repo": "niakw/NiakPS5",
@@ -1329,22 +1365,31 @@
       "downloads": 40
     },
     {
+      "repo": "Press5elect/Cemu-PS5",
+      "stars": 7,
+      "language": "C++",
+      "evidence": "169a7c83fa170fe091438fe270f091d9d5b803fa/README.md#L266",
+      "kind": "Project reference",
+      "releases": 1,
+      "downloads": 1024
+    },
+    {
+      "repo": "heydoru/ps5-forever",
+      "stars": 6,
+      "language": "C",
+      "evidence": "b2322650f597e070e97f1115716bb10bc0289176/README.md#L155",
+      "kind": "Attribution",
+      "releases": 9,
+      "downloads": 91
+    },
+    {
       "repo": "KongaTime/GTAIV-PS5",
       "stars": 6,
       "language": "C++",
       "evidence": "be19907d6c2593e17a74cdd7a6527d8d711aa902/prospero-win/tools/package_release.sh#L197",
       "kind": "Project reference",
       "releases": 3,
-      "downloads": 358
-    },
-    {
-      "repo": "MooBooMaboo/super-odyssey-ps5",
-      "stars": 6,
-      "language": "C",
-      "evidence": "ec1cba93b0ec85c707b9bce607949532eca3891c/README.md#L132",
-      "kind": "Project reference",
-      "releases": 3,
-      "downloads": 4359
+      "downloads": 365
     },
     {
       "repo": "ramalhoboss/XPS5",
@@ -1353,7 +1398,7 @@
       "evidence": "02f05160ae8ac4a5c2d347c1dbbcb4fde62841b8/title/build-title.sh#L3",
       "kind": "Project reference",
       "releases": 3,
-      "downloads": 390
+      "downloads": 410
     },
     {
       "repo": "Rufidj/MKW-RECOMP-PS5",
@@ -1365,31 +1410,22 @@
       "downloads": 0
     },
     {
+      "repo": "Shadow1363/MCVR",
+      "stars": 6,
+      "language": "Java",
+      "evidence": "5ef0d841daefb345fdd34889de44f7d3feef9024/CREDITS.md#L36",
+      "kind": "Project reference",
+      "releases": 34,
+      "downloads": 3091
+    },
+    {
       "repo": "Yahballon/PS5GBAX",
       "stars": 6,
       "language": "C++",
       "evidence": "197c62e08cd709299785fa07c8c0addbb844c51d/README.md#L322",
       "kind": "Project reference",
       "releases": 5,
-      "downloads": 1153
-    },
-    {
-      "repo": "Blue-Xan/gears-of-war-3-ps5",
-      "stars": 5,
-      "language": "C++",
-      "evidence": "6c336f2184806d71424e4efd196f6d071e189a9c/README.md#L121",
-      "kind": "Attribution",
-      "releases": 1,
-      "downloads": 411
-    },
-    {
-      "repo": "canersin/prospero-horizon",
-      "stars": 5,
-      "language": "Rust",
-      "evidence": "864e5e9377458c10844354a6ec5fdb4dd8d0f416/README.md#L116",
-      "kind": "Project reference",
-      "releases": 4,
-      "downloads": 735
+      "downloads": 1220
     },
     {
       "repo": "cosmicflow2512/hookshot-ps5-builder",
@@ -1407,7 +1443,7 @@
       "evidence": "ef3d74dc71b59e185571a099ebbe447dbd7c8105/README.md#L38",
       "kind": "Attribution",
       "releases": 1,
-      "downloads": 4251
+      "downloads": 4362
     },
     {
       "repo": "fthdgn-gh/Engstrom",
@@ -1416,7 +1452,7 @@
       "evidence": "9660f3c4689a638de2d8d28c12de34756d441878/tools/ps5/pins.sh#L4",
       "kind": "Project reference",
       "releases": 8,
-      "downloads": 1260
+      "downloads": 1304
     },
     {
       "repo": "gangouskhan/GHWoR-PS5",
@@ -1425,7 +1461,16 @@
       "evidence": "8a6be39032a44befd6674369674a1a0167423b15/NOTICES.md#L11",
       "kind": "Project reference",
       "releases": 7,
-      "downloads": 352
+      "downloads": 371
+    },
+    {
+      "repo": "kiMb4LL/mcla-macos",
+      "stars": 5,
+      "language": "C",
+      "evidence": "d66a49ebafc79d29fb753d2557af2b3ce135b901/CREDITS.md#L36",
+      "kind": "Project reference",
+      "releases": 1,
+      "downloads": 171
     },
     {
       "repo": "MisterTemaki/fceummPS5",
@@ -1434,7 +1479,7 @@
       "evidence": "6d80fa400b8519ee4fe4ccb253b2b56582fa4703/README.md#L740",
       "kind": "Attribution",
       "releases": 4,
-      "downloads": 1045
+      "downloads": 1096
     },
     {
       "repo": "ModdedLonewolf/GTA-Vice-City-Stories-Reloaded-PS5",
@@ -1443,7 +1488,7 @@
       "evidence": "23b72547c266049c09b2968686aeb871625ea803/README.md#L211",
       "kind": "Attribution",
       "releases": 1,
-      "downloads": 1709
+      "downloads": 1756
     },
     {
       "repo": "mortaljinx/mortalfin",
@@ -1452,7 +1497,7 @@
       "evidence": "50a21e14336ee7ca76c77e193b2bc9a22bb43a22/README.md#L278",
       "kind": "Project reference",
       "releases": 8,
-      "downloads": 3481
+      "downloads": 3565
     },
     {
       "repo": "mortaljinx/Seedee5",
@@ -1461,7 +1506,7 @@
       "evidence": "8a59d4807e58aa6ed36929ac660be12afb8a6a1b/README.md#L110",
       "kind": "Project reference",
       "releases": 5,
-      "downloads": 2230
+      "downloads": 2250
     },
     {
       "repo": "rimidalv333/oberon-webofshadows-native",
@@ -1470,7 +1515,7 @@
       "evidence": "097bb91c40cd3b551a51a72d1156d45b08e3240b/README.md#L103",
       "kind": "Attribution",
       "releases": 1,
-      "downloads": 199
+      "downloads": 202
     },
     {
       "repo": "tmghd272/ProsperoCraft",
@@ -1479,7 +1524,7 @@
       "evidence": "bc7ce9cdb8f3a0a520eae76603cc0ee8897a23fc/README.md#L129",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 53
+      "downloads": 54
     },
     {
       "repo": "Yahballon/PS5GBCX",
@@ -1488,7 +1533,7 @@
       "evidence": "66188f43df8c5f59f023557011e6fac5028b9b90/gbc/tools/bootstrap_native.sh#L7",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 1464
+      "downloads": 1501
     },
     {
       "repo": "BeegSchmooze/Fable2PS5",
@@ -1506,7 +1551,7 @@
       "evidence": "941cc44cb0b3f55781edfb0f40d1d9f5c764489e/README.md#L160",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 86
+      "downloads": 87
     },
     {
       "repo": "Cloudiny/hwai-ps5-recomp",
@@ -1515,7 +1560,7 @@
       "evidence": "00ae0c92ef573a6a8c369a9f47622441cdb0f073/README.md#L58",
       "kind": "Project reference",
       "releases": 8,
-      "downloads": 1665
+      "downloads": 1726
     },
     {
       "repo": "CrownWiZ/TTT2-Recomp-PS5",
@@ -1533,7 +1578,7 @@
       "evidence": "fe52be46b0f635d06fbfc8df33463c8e5b9e83bb/README.md#L147",
       "kind": "Attribution",
       "releases": 1,
-      "downloads": 2978
+      "downloads": 3038
     },
     {
       "repo": "elripalda/skate3-ps5",
@@ -1542,7 +1587,7 @@
       "evidence": "b1ff23a25541e729070ac2e3d2e795d559c0e258/ps5/tools/ps5_package.sh#L8",
       "kind": "Attribution",
       "releases": 1,
-      "downloads": 6345
+      "downloads": 6509
     },
     {
       "repo": "Fiqiri-Arifi/MHGURecomp-PS5",
@@ -1551,7 +1596,7 @@
       "evidence": "ab9a0e930befcdf60b98686ebceefc1cf12b68ae/README.md#L7",
       "kind": "Named dependency",
       "releases": 7,
-      "downloads": 939
+      "downloads": 959
     },
     {
       "repo": "geeohgeesus/BRPS64",
@@ -1560,16 +1605,16 @@
       "evidence": "d600198f2299e8cd5d4b5e194f7ee487ae23a84a/README.md#L187",
       "kind": "Project reference",
       "releases": 3,
-      "downloads": 1605
+      "downloads": 1739
     },
     {
       "repo": "geeohgeesus/SmashStation-Ultimate",
       "stars": 4,
       "language": "C",
-      "evidence": "c5a27b6b6594e94285183d151f5b76783ead3832/NOTICE.md#L43",
+      "evidence": "f80ee019304c8269da44c5a8b59887eed022e2d9/NOTICE.md#L43",
       "kind": "Project reference",
       "releases": 11,
-      "downloads": 4338
+      "downloads": 4842
     },
     {
       "repo": "griches/PS5_DevilutionX",
@@ -1578,7 +1623,7 @@
       "evidence": "4dc807484de4bd1c1020da3d7d67a886c9dd6c3a/README.md#L11",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 1237
+      "downloads": 1260
     },
     {
       "repo": "hexreaper711/splinter-cell-blacklist-ps5",
@@ -1587,16 +1632,25 @@
       "evidence": "31bc234c9dab30f20663cc238da26de67d86e887/README.md#L162",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 1118
+      "downloads": 1135
     },
     {
-      "repo": "kiMb4LL/mcla-macos",
+      "repo": "JohnsGoated/motorstorm-pacific-rift-ps5-recomp",
       "stars": 4,
       "language": "C",
-      "evidence": "d66a49ebafc79d29fb753d2557af2b3ce135b901/CREDITS.md#L36",
+      "evidence": "1fe94456e2c308e396c517a0633519040fc9aa44/README.md#L82",
+      "kind": "Project reference",
+      "releases": 3,
+      "downloads": 210
+    },
+    {
+      "repo": "JohnsGoated/motorstorm-ps5-recomp",
+      "stars": 4,
+      "language": "Python",
+      "evidence": "c0efbc0d26c061c16e701ecd17bb877fede3f805/README.md#L69",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 167
+      "downloads": 238
     },
     {
       "repo": "KongaTime/Kong3",
@@ -1605,7 +1659,7 @@
       "evidence": "286efb763e3e951fd8d3d44ebf9402aed82361db/README.md#L63",
       "kind": "Project reference",
       "releases": 7,
-      "downloads": 500
+      "downloads": 546
     },
     {
       "repo": "KongaTime/Spider-Man-Edge-Of-Time-PS5",
@@ -1614,7 +1668,7 @@
       "evidence": "34482e7c49d26ec14a800a05e3ec4144d63a4aa5/README.md#L15",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 5828
+      "downloads": 5967
     },
     {
       "repo": "mateusgiordani/ps5-helixfx",
@@ -1623,7 +1677,7 @@
       "evidence": "1f6ed82bf7d1643df9259d1f5dcadfdd42de2176/README.md#L242",
       "kind": "Project reference",
       "releases": 18,
-      "downloads": 115
+      "downloads": 118
     },
     {
       "repo": "MrRobotto512/GameLib",
@@ -1632,7 +1686,7 @@
       "evidence": "2c0e326e4fa41575669ae38e639c1e827d5b8adb/README.md#L164",
       "kind": "Named dependency",
       "releases": 19,
-      "downloads": 5106
+      "downloads": 5296
     },
     {
       "repo": "nexium-emu/nexium",
@@ -1653,22 +1707,13 @@
       "downloads": 0
     },
     {
-      "repo": "Press5elect/Cemu-PS5",
-      "stars": 4,
-      "language": "C++",
-      "evidence": "8c2dcbbe605f96fe61ab20ffbd806a643c0b215d/README.md#L266",
-      "kind": "Project reference",
-      "releases": 1,
-      "downloads": 564
-    },
-    {
       "repo": "Press5elect/PSGopher",
       "stars": 4,
       "language": "C++",
       "evidence": "17a47076d13bb049bf8a29fa2980c86f93cb2c5a/README.md#L85",
       "kind": "Attribution",
       "releases": 4,
-      "downloads": 1381
+      "downloads": 1430
     },
     {
       "repo": "Rufidj/redriver2-ps5",
@@ -1686,16 +1731,7 @@
       "evidence": "212f3469f7f709efe7f9a0989accff3e975e7f1e/THIRD_PARTY_NOTICES.md#L64",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 769
-    },
-    {
-      "repo": "Shadow1363/MCVR",
-      "stars": 4,
-      "language": "Java",
-      "evidence": "29948e75d6843a6e199617810a2f07c0268bdf3a/CREDITS.md#L36",
-      "kind": "Project reference",
-      "releases": 33,
-      "downloads": 2726
+      "downloads": 780
     },
     {
       "repo": "SirAbdllah/JavaCraft",
@@ -1713,7 +1749,7 @@
       "evidence": "d491910cdc785c1ed37c25416dc5109baa275f6f/README.md#L38",
       "kind": "Named dependency",
       "releases": 1,
-      "downloads": 279
+      "downloads": 311
     },
     {
       "repo": "Blue-Xan/asuras-wrath-ps5",
@@ -1722,7 +1758,7 @@
       "evidence": "bedd47d3d1c9def908e93b0f42b90a48e2dd2e7d/README.md#L96",
       "kind": "Project reference",
       "releases": 3,
-      "downloads": 263
+      "downloads": 293
     },
     {
       "repo": "ChaosTheory1075/infamous-ps5",
@@ -1731,7 +1767,7 @@
       "evidence": "c79e106756adbdbe8dd50ff42fd76b6a3fd4127d/README.md#L8",
       "kind": "Project reference",
       "releases": 5,
-      "downloads": 3896
+      "downloads": 4045
     },
     {
       "repo": "cptlamarca/grfs-ps5",
@@ -1740,7 +1776,7 @@
       "evidence": "7bb532617a7ba4fa678504ad943cff0576a819d6/README.md#L122",
       "kind": "Project reference",
       "releases": 3,
-      "downloads": 966
+      "downloads": 993
     },
     {
       "repo": "elaporta/mhp3rd-ps5",
@@ -1758,7 +1794,16 @@
       "evidence": "97ebdf582d5432cd3ad7b7d8cbea336b92bd0805/README.md#L132",
       "kind": "Attribution",
       "releases": 1,
-      "downloads": 990
+      "downloads": 1019
+    },
+    {
+      "repo": "elripalda/wweallstars-ps5",
+      "stars": 3,
+      "language": "C++",
+      "evidence": "6b22b6ef8faddd02d7fd56cf4f480835adeb6fba/README.md#L139",
+      "kind": "Attribution",
+      "releases": 1,
+      "downloads": 1092
     },
     {
       "repo": "griches/PS5_GeometryWars2",
@@ -1767,7 +1812,7 @@
       "evidence": "02a3fe873e79ce5f70ff841f5e3b0b3e4814f6ca/README.md#L107",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 1300
+      "downloads": 1321
     },
     {
       "repo": "Jamasio/Eglantine-PS5-Build",
@@ -1788,22 +1833,22 @@
       "downloads": 94
     },
     {
-      "repo": "JohnsGoated/motorstorm-pacific-rift-ps5-recomp",
+      "repo": "JohnsGoated/motorstorm-apocalypse-ps5-recomp",
       "stars": 3,
       "language": "C",
-      "evidence": "1fe94456e2c308e396c517a0633519040fc9aa44/README.md#L82",
+      "evidence": "0b13262f142fabadec35340fb8326f1ffe6f1c02/README.md#L83",
       "kind": "Project reference",
-      "releases": 3,
-      "downloads": 160
+      "releases": 5,
+      "downloads": 226
     },
     {
-      "repo": "JohnsGoated/motorstorm-ps5-recomp",
+      "repo": "khalifa007/CapyMobile",
       "stars": 3,
-      "language": "Python",
-      "evidence": "c0efbc0d26c061c16e701ecd17bb877fede3f805/README.md#L69",
+      "language": "C",
+      "evidence": "d5cc740f74defcc552c00dadc83b4a42bc6805ca/README.md#L134",
       "kind": "Project reference",
-      "releases": 1,
-      "downloads": 209
+      "releases": 2,
+      "downloads": 3586
     },
     {
       "repo": "lswqwsl/PS5LM-zh-cn",
@@ -1812,7 +1857,7 @@
       "evidence": "02e37b8e57e37d5b2882441565f69d1d6d7b9e1d/README.md#L185",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 55
+      "downloads": 104
     },
     {
       "repo": "mgoodings/ProsperoWake",
@@ -1821,7 +1866,7 @@
       "evidence": "ed93321b6f564a1c13bbc0654de98a63f2feb97f/README.md#L200",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 1453
+      "downloads": 1494
     },
     {
       "repo": "MisterTemaki/beetlepcePS5",
@@ -1830,7 +1875,7 @@
       "evidence": "df83e9d1fc7983f79920c550f26264409dfcd9da/README.md#L692",
       "kind": "Attribution",
       "releases": 3,
-      "downloads": 3252
+      "downloads": 3307
     },
     {
       "repo": "pepasjc/GameSync",
@@ -1839,7 +1884,16 @@
       "evidence": "6de5ce9f4c742b599dd419cfcebd961ae68ff41e/README.md#L150",
       "kind": "Project reference",
       "releases": 26,
-      "downloads": 281
+      "downloads": 283
+    },
+    {
+      "repo": "ProjectUra/PS5_ProjectUra",
+      "stars": 3,
+      "language": "C++",
+      "evidence": "d1ab2144a5388de3aec75fa1b94813e1bc718262/README.md#L91",
+      "kind": "Project reference",
+      "releases": 1,
+      "downloads": 211
     },
     {
       "repo": "Yahballon/tmp_lap",
@@ -1848,7 +1902,7 @@
       "evidence": "7b1c3db916871f1ef48dd57ea4124848734a4be4/homebrew/ps5-dreamcastx/scripts/bootstrap-ps5.sh#L11",
       "kind": "Project reference",
       "releases": 360,
-      "downloads": 1029
+      "downloads": 1032
     },
     {
       "repo": "Ykls53/PS5MM",
@@ -1902,7 +1956,7 @@
       "evidence": "e195162e5231187f6b8e6b7cf9fb97cfa8160f3f/README.md#L123",
       "kind": "Named dependency",
       "releases": 1,
-      "downloads": 3049
+      "downloads": 3100
     },
     {
       "repo": "cherryduck/PS5_EccoDefender",
@@ -1911,7 +1965,7 @@
       "evidence": "73ca3fb7f72ae3e7166e3ed3742ee2e951a306f1/README.md#L94",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 428
+      "downloads": 433
     },
     {
       "repo": "chonzytron/Gears-of-War-2-PS5",
@@ -1920,7 +1974,7 @@
       "evidence": "ba28d222c305975a2799a0a459b4faf321b52a32/README.md#L133",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 634
+      "downloads": 666
     },
     {
       "repo": "chw602608/PS5_RetroArch",
@@ -1938,16 +1992,16 @@
       "evidence": "ef3882eaa3ddbf277b66f99741ce5afe9fa1080c/README.md#L7",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 245
+      "downloads": 258
     },
     {
       "repo": "coru182/reSplit2",
       "stars": 2,
       "language": "C++",
-      "evidence": "64ca7919b3140daa046e3a646f034e307d1215cd/README.md#L267",
+      "evidence": "514c3a70ff09ccc4f536c287fe03b97aa0c15df3/README.md#L270",
       "kind": "Project reference",
-      "releases": 4,
-      "downloads": 66
+      "releases": 5,
+      "downloads": 85
     },
     {
       "repo": "cptlamarca/AOT-TDC-PS5",
@@ -1956,7 +2010,7 @@
       "evidence": "4f5700c021f81d26e377b5293ce54da7d74edf6c/README.md#L114",
       "kind": "Project reference",
       "releases": 4,
-      "downloads": 1488
+      "downloads": 1512
     },
     {
       "repo": "cptlamarca/RecompTrophy",
@@ -1965,7 +2019,16 @@
       "evidence": "f78630c92e4e9e798c9e48544066dcecc15712a0/README.md#L79",
       "kind": "Attribution",
       "releases": 1,
-      "downloads": 882
+      "downloads": 903
+    },
+    {
+      "repo": "Croskie/deadpool-ps5",
+      "stars": 2,
+      "language": "C++",
+      "evidence": "34694a240ed432ad34062f1ef71a501784e17a02/README.md#L94",
+      "kind": "Project reference",
+      "releases": 2,
+      "downloads": 6
     },
     {
       "repo": "damiantw/sfiii-ps5",
@@ -1974,7 +2037,7 @@
       "evidence": "fd155163463a181a9fa66fa17d023f7ea0c403f5/README.md#L18",
       "kind": "Attribution",
       "releases": 1,
-      "downloads": 1078
+      "downloads": 1097
     },
     {
       "repo": "DevVeda/pokesurvivor-classic-native",
@@ -1992,7 +2055,7 @@
       "evidence": "295e8105a82e3cef31606c0044430a6c950e59c7/README.md#L172",
       "kind": "Attribution",
       "releases": 3,
-      "downloads": 29
+      "downloads": 31
     },
     {
       "repo": "elripalda/2K28-PS5",
@@ -2001,7 +2064,7 @@
       "evidence": "67102e842360b0e8ea300c2cec446ad0feb3e043/README.md#L148",
       "kind": "Project reference",
       "releases": 3,
-      "downloads": 405
+      "downloads": 524
     },
     {
       "repo": "elripalda/svr2007-ps5",
@@ -2010,16 +2073,7 @@
       "evidence": "557dfc55f7571a898333395489c2e6e799545dca/README.md#L129",
       "kind": "Attribution",
       "releases": 1,
-      "downloads": 1140
-    },
-    {
-      "repo": "elripalda/wweallstars-ps5",
-      "stars": 2,
-      "language": "C++",
-      "evidence": "6b22b6ef8faddd02d7fd56cf4f480835adeb6fba/README.md#L139",
-      "kind": "Attribution",
-      "releases": 1,
-      "downloads": 1074
+      "downloads": 1159
     },
     {
       "repo": "FSKiller/Prospero-Chain",
@@ -2028,7 +2082,7 @@
       "evidence": "0eb72f69f1467bad6e6d738b6611230f886ea022/THIRD_PARTY_NOTICES.md#L9",
       "kind": "Attribution",
       "releases": 1,
-      "downloads": 303
+      "downloads": 316
     },
     {
       "repo": "griches/PS5_Doom3",
@@ -2037,7 +2091,7 @@
       "evidence": "87530b0b537e263cc39dcc3d030817ffc7a942d9/README.md#L176",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 1921
+      "downloads": 1941
     },
     {
       "repo": "JJBurtenshaw/MegaStation-PS5",
@@ -2046,25 +2100,25 @@
       "evidence": "a0d6df28f0af11a1f908982a5085ea282d8c059e/tooling/radv/radv-link.sh#L3",
       "kind": "Attribution",
       "releases": 2,
-      "downloads": 1144
+      "downloads": 1195
     },
     {
       "repo": "JJBurtenshaw/Supermodel-PS5",
       "stars": 2,
       "language": "C++",
-      "evidence": "0dcac16032afd5e5c312f7feaebe7995338b5c58/README.md#L40",
+      "evidence": "505a6ff3a69953fecbdeb3d0209513615e0980e9/README.md#L40",
       "kind": "Attribution",
       "releases": 3,
-      "downloads": 1825
+      "downloads": 1895
     },
     {
-      "repo": "JohnsGoated/motorstorm-apocalypse-ps5-recomp",
+      "repo": "JohninNL1/Project-Hyrule-Time-Edition",
       "stars": 2,
-      "language": "C",
-      "evidence": "0b13262f142fabadec35340fb8326f1ffe6f1c02/README.md#L83",
+      "language": "C++",
+      "evidence": "3e3abf07369105367d0b854a78fdc61738f44efe/docs/credits.md#L13",
       "kind": "Project reference",
-      "releases": 5,
-      "downloads": 179
+      "releases": 3,
+      "downloads": 23
     },
     {
       "repo": "kamb205/TNA-iMPACT-Reloaded-PS5",
@@ -2073,7 +2127,7 @@
       "evidence": "b9768705eaef4459b6e213adc928e5be2b5b669c/README.md#L143",
       "kind": "Attribution",
       "releases": 1,
-      "downloads": 435
+      "downloads": 438
     },
     {
       "repo": "kemalsanli/blep",
@@ -2082,16 +2136,16 @@
       "evidence": "0d5ddf45d367b335757ded45ac8b911eea1b15a5/README.md#L294",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 126
+      "downloads": 127
     },
     {
-      "repo": "khalifa007/CapyMobile",
+      "repo": "KongaTime/SM64CoopDX-PS5-Edition",
       "stars": 2,
       "language": "C",
-      "evidence": "d5cc740f74defcc552c00dadc83b4a42bc6805ca/README.md#L134",
+      "evidence": "117d64aeb46ae7fcad624b6587b23ae3a106a683/README.md#L84",
       "kind": "Project reference",
-      "releases": 2,
-      "downloads": 3548
+      "releases": 3,
+      "downloads": 2840
     },
     {
       "repo": "KongaTime/The-Nightmare-Before-Christmas-PS5-Port",
@@ -2100,7 +2154,7 @@
       "evidence": "ea6be392492926b55c698b97c5b04dd4698a395d/README.md#L37",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 99
+      "downloads": 108
     },
     {
       "repo": "LenonART/ps5-mvfg-next",
@@ -2109,16 +2163,16 @@
       "evidence": "c23484b4bc04fcf841ba45a7c5431d7e086e0cc2/README.md#L123",
       "kind": "Attribution",
       "releases": 1,
-      "downloads": 416
+      "downloads": 429
     },
     {
       "repo": "m7md301/PRISM",
       "stars": 2,
       "language": "C++",
-      "evidence": "108d93021df93dfc48b0297cb39c04a3206df794/README.md#L7",
+      "evidence": "8c240dab4ca0392501c747d7a0348845d070e608/README.md#L7",
       "kind": "Project reference",
-      "releases": 13,
-      "downloads": 880
+      "releases": 15,
+      "downloads": 1032
     },
     {
       "repo": "mani-shankar-musani/ProsperoEden",
@@ -2136,7 +2190,7 @@
       "evidence": "4ffcaa53ac8060e361461fb1999e6b3aac196dd2/README.md#L618",
       "kind": "Attribution",
       "releases": 3,
-      "downloads": 2474
+      "downloads": 2524
     },
     {
       "repo": "mpereiraesaa/PS5_Mesa",
@@ -2154,7 +2208,7 @@
       "evidence": "eb377e7aa049589d9a7b49df200ebbb48f2074cf/README.md#L287",
       "kind": "Project reference",
       "releases": 7,
-      "downloads": 1620
+      "downloads": 1649
     },
     {
       "repo": "Pasqcu/Pokopia-Native-PS5",
@@ -2166,13 +2220,22 @@
       "downloads": 41
     },
     {
+      "repo": "pibblesdev/BlockHeater",
+      "stars": 2,
+      "language": "C++",
+      "evidence": "4745c81c1685c3e10e96727471c49f23ea34660f/README.md#L235",
+      "kind": "Project reference",
+      "releases": 3,
+      "downloads": 20
+    },
+    {
       "repo": "RastaFairy/Prospero_Radio_Vulkan",
       "stars": 2,
       "language": "C++",
       "evidence": "7656dcaf089617d03bd0b8f683e0d3fa93dd4dd8/README.md#L101",
       "kind": "Project reference",
       "releases": 5,
-      "downloads": 1017
+      "downloads": 1023
     },
     {
       "repo": "RastaFairy/Visual-PS5",
@@ -2184,13 +2247,22 @@
       "downloads": 26
     },
     {
+      "repo": "saltentrepreneur8534/PS5_EggOfTime",
+      "stars": 2,
+      "language": "C",
+      "evidence": "382623b5aa9585f89f951f05e6b7250f6957d91b/README.md#L31",
+      "kind": "Project reference",
+      "releases": 1,
+      "downloads": 41
+    },
+    {
       "repo": "Samclay8/CBFD-Recompiled-PS5",
       "stars": 2,
       "language": "Shell",
       "evidence": "c016179f7b2f59f9b3e3e78a5184022fc819d218/README.md#L7",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 2585
+      "downloads": 2653
     },
     {
       "repo": "Sebaneg/EglantineBLK",
@@ -2208,16 +2280,16 @@
       "evidence": "cd8ebc0b584b2cbf7b18f192d6a7ffe8076dbf6b/README.md#L455",
       "kind": "Project reference",
       "releases": 5,
-      "downloads": 151
+      "downloads": 166
     },
     {
       "repo": "Stormy-Dev/openmcm2-ps5",
       "stars": 2,
       "language": "WGSL",
-      "evidence": "f206ea5cf338406d79602005eebc864cad26899e/README.md#L64",
+      "evidence": "f74dab86b8ed32079ca0184d587498d5f2290450/README.md#L66",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 58
+      "downloads": 69
     },
     {
       "repo": "tibelchior/DiRT2-PS5",
@@ -2226,7 +2298,7 @@
       "evidence": "6544779054fd42e5fb499568e9352d66ced55bb4/NOTICE.md#L11",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 270
+      "downloads": 288
     },
     {
       "repo": "tibelchior/I26-PS5",
@@ -2244,7 +2316,7 @@
       "evidence": "0d3fd7a2e26acd6f74e53a505a0fcb79ab439398/README.md#L6",
       "kind": "Project reference",
       "releases": 4,
-      "downloads": 211
+      "downloads": 217
     },
     {
       "repo": "Valevixi/chiaki4ps5",
@@ -2253,7 +2325,7 @@
       "evidence": "29a1de2910fcaa5dad7200d89a406dd380ae62be/README.md#L55",
       "kind": "Attribution",
       "releases": 2,
-      "downloads": 106
+      "downloads": 114
     },
     {
       "repo": "Yahballon/DreamXcast",
@@ -2262,7 +2334,7 @@
       "evidence": "d4d89b485e11788247d1381eb1e94946d031577c/README.md#L24",
       "kind": "Named dependency",
       "releases": 1,
-      "downloads": 109
+      "downloads": 111
     },
     {
       "repo": "7tg/futbol13",
@@ -2271,7 +2343,7 @@
       "evidence": "ba3b7e98f92fcbaf6dcac16e786cabdd207d7474/.gitmodules#L9",
       "kind": "Project reference",
       "releases": 4,
-      "downloads": 2006
+      "downloads": 2055
     },
     {
       "repo": "actuallyssstaris/ProjectCadence",
@@ -2280,7 +2352,7 @@
       "evidence": "56af107c2ff37ac0805c99a7e69fb79e868117f9/README.md#L153",
       "kind": "Project reference",
       "releases": 16,
-      "downloads": 1652
+      "downloads": 1694
     },
     {
       "repo": "akiba-tokyo-jp/PS5-AI-WAI",
@@ -2310,22 +2382,40 @@
       "downloads": 11
     },
     {
+      "repo": "Aykoth/majoras-mask-3d-recompiled-ps5",
+      "stars": 1,
+      "language": "C++",
+      "evidence": "b818d3c6205fb710697d6bf541071a7fd4039e4d/README.md#L86",
+      "kind": "Named dependency",
+      "releases": 2,
+      "downloads": 875
+    },
+    {
+      "repo": "Aykoth/ocarina-of-time-3d-recompiled-ps5",
+      "stars": 1,
+      "language": "C++",
+      "evidence": "985c5789bf49dc0fd0d44fd729dd6d52d5aeb0a6/README.md#L83",
+      "kind": "Named dependency",
+      "releases": 1,
+      "downloads": 549
+    },
+    {
       "repo": "bornaradusin/BasePS5-FrameGen",
       "stars": 1,
       "language": "C",
       "evidence": "6472bd4042e22623b10876148068a587f8da0104/README.md#L141",
       "kind": "Attribution",
       "releases": 8,
-      "downloads": 207
+      "downloads": 209
     },
     {
       "repo": "CallMeBrado/Mario-Kart-Double-Dash-PS5-Recomp",
       "stars": 1,
       "language": "C",
-      "evidence": "e1fdd70e9da90f608634d18cda5b925556e8fe19/README.md#L405",
+      "evidence": "0362000237be96b3ec738e3cfb8565446e13f166/README.md#L414",
       "kind": "Project reference",
-      "releases": 7,
-      "downloads": 1116
+      "releases": 8,
+      "downloads": 1313
     },
     {
       "repo": "chonzytron/Dead-Space-2-PS5",
@@ -2334,7 +2424,7 @@
       "evidence": "cceedc35f01a42ecd7a03d24de62a3fa53210169/README.md#L71",
       "kind": "Attribution",
       "releases": 1,
-      "downloads": 558
+      "downloads": 575
     },
     {
       "repo": "cicalooo/gtasa-ps5-recomp",
@@ -2343,16 +2433,16 @@
       "evidence": "4f2f5c91fa754b04d5ffbfc32dea2a893dc74c0f/README.md#L155",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 401
+      "downloads": 436
     },
     {
       "repo": "coru182/reEye",
       "stars": 1,
       "language": "C++",
-      "evidence": "e9dcda1bef686948503348cfe50ee1c71c50c1fb/README.md#L362",
+      "evidence": "b86519943c216c3d26d4f24210f6239a2e085a05/README.md#L363",
       "kind": "Project reference",
-      "releases": 1,
-      "downloads": 10
+      "releases": 2,
+      "downloads": 15
     },
     {
       "repo": "cptlamarca/mk9-ps5",
@@ -2361,7 +2451,7 @@
       "evidence": "6da6765ab254aa6185790ae1aa4efaefcc7e7e28/README.md#L120",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 3747
+      "downloads": 3864
     },
     {
       "repo": "darkgarras1/ProsperoEden-Lichii",
@@ -2370,7 +2460,7 @@
       "evidence": "834d1d33d051f14d388051ac2f8adbba0b4271e1/README.md#L34",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 69
+      "downloads": 73
     },
     {
       "repo": "darkxex/PS5_Celeste",
@@ -2379,7 +2469,7 @@
       "evidence": "9ebad1e5d012a7cf8dbcc3fab686e891a8207a2c/README.md#L9",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 2547
+      "downloads": 2576
     },
     {
       "repo": "Deeaye5700/defjam-ps5",
@@ -2388,7 +2478,7 @@
       "evidence": "5f0726f662dd24309a2c3bbd066f19ab3416128d/README.md#L92",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 32
+      "downloads": 35
     },
     {
       "repo": "DevOldSchool/conkers-bfd-recomp-ps",
@@ -2397,7 +2487,7 @@
       "evidence": "f269068e91767ac1e35cb4e14cb0680c47aee517/README.md#L84",
       "kind": "Project reference",
       "releases": 7,
-      "downloads": 3058
+      "downloads": 3206
     },
     {
       "repo": "DevVeda/gb5",
@@ -2406,7 +2496,7 @@
       "evidence": "b2ae72838bfbf422cdda128b7b99260b018d5984/README.md#L60",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 286
+      "downloads": 287
     },
     {
       "repo": "edisnord/outsider-ps5",
@@ -2415,7 +2505,16 @@
       "evidence": "c78e71e557ddd219a14e9cb17cfa95b1cc313103/README.md#L6",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 21
+      "downloads": 22
+    },
+    {
+      "repo": "feliperugai/lighthouse-ps5",
+      "stars": 1,
+      "language": "C",
+      "evidence": "00d62e38baee9c4503864f70f51aeeb744e3e007/README.md#L82",
+      "kind": "Attribution",
+      "releases": 3,
+      "downloads": 355
     },
     {
       "repo": "hexreaper711/HixFlix",
@@ -2424,7 +2523,7 @@
       "evidence": "04f62ffd9fa7b276c9c1c2b8685a73ea11a6ffb8/README.md#L140",
       "kind": "Named dependency",
       "releases": 6,
-      "downloads": 2679
+      "downloads": 2744
     },
     {
       "repo": "hoaxxn/GoldenEye-007-PS5",
@@ -2451,7 +2550,7 @@
       "evidence": "48311248dfc1523a21897764487875946b200975/README.md#L50",
       "kind": "Project reference",
       "releases": 3,
-      "downloads": 60
+      "downloads": 70
     },
     {
       "repo": "kimiboy1/Yermuki-ps5",
@@ -2487,16 +2586,7 @@
       "evidence": "cb82b043126bf8ac3d21232baac940a45e085c0e/README.md#L67",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 1418
-    },
-    {
-      "repo": "KongaTime/SM64CoopDX-PS5-Edition",
-      "stars": 1,
-      "language": "C",
-      "evidence": "117d64aeb46ae7fcad624b6587b23ae3a106a683/README.md#L84",
-      "kind": "Project reference",
-      "releases": 3,
-      "downloads": 2716
+      "downloads": 1481
     },
     {
       "repo": "KongaTime/Tron-Evolution-PS5-Port",
@@ -2532,7 +2622,7 @@
       "evidence": "ca4d4e9a61d0446d82de8b5160af00ec19ddbb8c/README.md#L226",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 3
+      "downloads": 4
     },
     {
       "repo": "Marice/jsrf-ps5",
@@ -2541,7 +2631,7 @@
       "evidence": "43de9accac26c977d887b9b3c04fc08cd5567baf/README.md#L12",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 2344
+      "downloads": 2392
     },
     {
       "repo": "meandmydawgcoco-collab/littlebigplanet-ps5",
@@ -2550,7 +2640,7 @@
       "evidence": "b7957054a5bdfe3e29321fa615dd6e21b57fb9c5/README.md#L92",
       "kind": "Project reference",
       "releases": 3,
-      "downloads": 119
+      "downloads": 131
     },
     {
       "repo": "meandmydawgcoco-collab/sticker-star-ps5",
@@ -2559,7 +2649,7 @@
       "evidence": "4d4eaec797e517202c2b8cb8b7dac1fcc87df468/README.md#L10",
       "kind": "Project reference",
       "releases": 5,
-      "downloads": 103
+      "downloads": 110
     },
     {
       "repo": "milh0usec/ac6-ps5recomp",
@@ -2577,7 +2667,7 @@
       "evidence": "15c4d8514dc7061abeef9c03f208986abe6a5484/README.md#L159",
       "kind": "Project reference",
       "releases": 3,
-      "downloads": 960
+      "downloads": 1016
     },
     {
       "repo": "moeiscool/halo3_cache_debug_recomp",
@@ -2613,7 +2703,7 @@
       "evidence": "9314d122e816b9340eec6e5db8a29e5bbbc5ce61/README.md#L142",
       "kind": "Attribution",
       "releases": 5,
-      "downloads": 694
+      "downloads": 702
     },
     {
       "repo": "omanobr/pue-victoryroad",
@@ -2622,7 +2712,7 @@
       "evidence": "bf88fac6ec32ef1f62aeec065670d87a3dc6eb55/README.md#L86",
       "kind": "Project reference",
       "releases": 15,
-      "downloads": 209
+      "downloads": 231
     },
     {
       "repo": "Papyszoo/photo-splat-vr",
@@ -2631,7 +2721,7 @@
       "evidence": "a606f1340a6d221d6e3a0dd59a272be4db342f85/THIRD_PARTY_NOTICES.md#L319",
       "kind": "Project reference",
       "releases": 8,
-      "downloads": 1163
+      "downloads": 1179
     },
     {
       "repo": "RedHotBallBag/furry5zx-ps5",
@@ -2640,7 +2730,7 @@
       "evidence": "1706e7a6d7aed6e7e05b081b62fa6625aa28de55/README.md#L203",
       "kind": "Attribution",
       "releases": 1,
-      "downloads": 529
+      "downloads": 546
     },
     {
       "repo": "Redmoneydash/initiald4-lindbergh-ps5-port",
@@ -2661,22 +2751,13 @@
       "downloads": 13
     },
     {
-      "repo": "saltentrepreneur8534/PS5_EggOfTime",
-      "stars": 1,
-      "language": "C",
-      "evidence": "382623b5aa9585f89f951f05e6b7250f6957d91b/README.md#L31",
-      "kind": "Project reference",
-      "releases": 1,
-      "downloads": 22
-    },
-    {
       "repo": "Samclay8/DK64-Rekongpiled-PS5",
       "stars": 1,
       "language": "Shell",
       "evidence": "10fda9b9d24d2fe47e4f37a8fbe34b5d7b3b0061/README.md#L8",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 4356
+      "downloads": 4485
     },
     {
       "repo": "Sc0rpion/PS5X360",
@@ -2703,7 +2784,7 @@
       "evidence": "2271f8f796309d4fe8ab1c029f9ba8f992b0e6c1/README.md#L295",
       "kind": "Project reference",
       "releases": 3,
-      "downloads": 160
+      "downloads": 177
     },
     {
       "repo": "Squiggy0007/openrac-ps5",
@@ -2712,13 +2793,13 @@
       "evidence": "b95d7b9c5d23172f5131349c03d1826515cbf204/README.md#L45",
       "kind": "Project reference",
       "releases": 8,
-      "downloads": 48
+      "downloads": 49
     },
     {
       "repo": "Starocean101/Afterlife-PS3-emulator-for-PS5-",
       "stars": 1,
       "language": "Shell",
-      "evidence": "877a5b5d33d672ac1001206eb947f97e8b7a6ff8/README.md#L248",
+      "evidence": "351384dc13e49bc11f310a18bd33a984adea5e8a/README.md#L276",
       "kind": "Project reference",
       "releases": 0,
       "downloads": 0
@@ -2748,7 +2829,7 @@
       "evidence": "8597914b2f1357e4a0b694ae04744e020906cb83/README.md#L28",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 8
+      "downloads": 11
     },
     {
       "repo": "tibelchior/Claw-PS5",
@@ -2757,7 +2838,7 @@
       "evidence": "904093bc60f351f04568ffe21ec7e171bd76bcf0/README.md#L40",
       "kind": "Attribution",
       "releases": 1,
-      "downloads": 80
+      "downloads": 83
     },
     {
       "repo": "tibelchior/NFS-PS5",
@@ -2766,7 +2847,7 @@
       "evidence": "8323acbcdbe896f3cc24cde39bc78cd5ac7c5b43/README.md#L8",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 123
+      "downloads": 125
     },
     {
       "repo": "tryjumping1993/recomp-launcher",
@@ -2793,7 +2874,7 @@
       "evidence": "58168b79fe0e2cce7d42b8b8109d74a4283a2b41/THIRD_PARTY_NOTICES.md#L9",
       "kind": "Project reference",
       "releases": 3,
-      "downloads": 319
+      "downloads": 331
     },
     {
       "repo": "yeistark/Longshot_ps5",
@@ -2808,10 +2889,10 @@
       "repo": "8BiTw0LF/VeyAmux-PS5",
       "stars": 0,
       "language": "C++",
-      "evidence": "16a728fac9a389a70ddc73aaf1a390b37f3fff11/README.md#L64",
+      "evidence": "a84bcfb70e55315deceae1a8d2d6188f1c737614/README.md#L64",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 72
+      "downloads": 75
     },
     {
       "repo": "actuallyssstaris/scda-ps5",
@@ -2826,19 +2907,19 @@
       "repo": "Aykoth/Exiled-Kingdoms-Recompiled",
       "stars": 0,
       "language": "C",
-      "evidence": "05d25dd8730c299f20c688b73ca21e07b453de11/README.md#L97",
+      "evidence": "443b6a0b49e148b1aca997e71a6d8fdd5344bd05/README.md#L131",
       "kind": "Attribution",
-      "releases": 1,
-      "downloads": 77
+      "releases": 4,
+      "downloads": 226
     },
     {
-      "repo": "Aykoth/majoras-mask-3d-recompiled-ps5",
+      "repo": "bizkut/mcd2-launcher",
       "stars": 0,
       "language": "C++",
-      "evidence": "0fd20ee397c0e99b5f336790038513d5da4128c1/README.md#L68",
-      "kind": "Named dependency",
-      "releases": 1,
-      "downloads": 323
+      "evidence": "40c1fc5d3bfdfa2af88a0837b4563f854a8c5eda/README.md#L48",
+      "kind": "Project reference",
+      "releases": 2,
+      "downloads": 101
     },
     {
       "repo": "bizkut/ps5-forever-mesa",
@@ -2883,7 +2964,7 @@
       "evidence": "c1ae4cd0e952cd6fcc75316cf68e048ad1843156/README.md#L215",
       "kind": "Attribution",
       "releases": 1,
-      "downloads": 398
+      "downloads": 401
     },
     {
       "repo": "blacklabndt/mega-mash-sisters",
@@ -2904,22 +2985,22 @@
       "downloads": 0
     },
     {
-      "repo": "CallMeBrado/PokemonZA-PS5-Recomp",
-      "stars": 0,
-      "language": "C",
-      "evidence": "0c1d5a4afe704cd99fa6e88c13e20464d4411ee7/README.md#L235",
-      "kind": "Project reference",
-      "releases": 1,
-      "downloads": 19
-    },
-    {
       "repo": "CallMeBrado/Super-Smash-Bros-Melee-PS5-Recomp",
       "stars": 0,
       "language": "C",
       "evidence": "d5e66973a2dc161e4d5d971b30e741210a7cf3e3/README.md#L324",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 287
+      "downloads": 330
+    },
+    {
+      "repo": "cescbz/pc5-wheel-build",
+      "stars": 0,
+      "language": "C",
+      "evidence": "77fa00b51cedd30af9d1e2dde4457751532ca05b/README.md#L132",
+      "kind": "Attribution",
+      "releases": 0,
+      "downloads": 0
     },
     {
       "repo": "CHI-GETSU/GETSU-RAIDER-PS5-Homebrew",
@@ -2928,7 +3009,7 @@
       "evidence": "af3a0931863346f5a999fc359e3ba6fdd0c7a54e/README.md#L133",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 1036
+      "downloads": 1054
     },
     {
       "repo": "CHI-GETSU/GETSU-SOTF-PS5-Homebrew",
@@ -2937,7 +3018,7 @@
       "evidence": "6b2b4b7c873544616d381adad91e907598ce20a6/README.md#L128",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 1185
+      "downloads": 1219
     },
     {
       "repo": "cicalooo/FloridaPerf",
@@ -2946,7 +3027,7 @@
       "evidence": "dec04e8bfa452574ad7acc01ba8fb8726e7d7f6b/README.md#L128",
       "kind": "Attribution",
       "releases": 5,
-      "downloads": 64
+      "downloads": 71
     },
     {
       "repo": "codemasterv/The_Legend_of_Dragoon_PS5_Recomp",
@@ -2955,7 +3036,7 @@
       "evidence": "c86a6d2b428c957d27d082e023416426a0a05472/README.md#L16",
       "kind": "Attribution",
       "releases": 1,
-      "downloads": 456
+      "downloads": 463
     },
     {
       "repo": "comatron/GridClash-PS5",
@@ -2964,16 +3045,16 @@
       "evidence": "b75ea2e199e5e91666d5932b7ab896216e6cc55b/README.md#L41",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 634
+      "downloads": 667
     },
     {
       "repo": "coru182/reKing",
       "stars": 0,
       "language": "C++",
-      "evidence": "e1a38135b539f1ff66db5cd7f86d44cdacf8ad6b/README.md#L249",
+      "evidence": "d94703b7b516a6263b09ca3387b56332640782cd/README.md#L266",
       "kind": "Project reference",
-      "releases": 2,
-      "downloads": 148
+      "releases": 3,
+      "downloads": 196
     },
     {
       "repo": "coru182/reSplitFP",
@@ -3009,7 +3090,7 @@
       "evidence": "5e26601fc68cc1b513822422fdbbc0ecc0b535b3/README.md#L13",
       "kind": "Attribution",
       "releases": 4,
-      "downloads": 314
+      "downloads": 320
     },
     {
       "repo": "daruukgames/ps5ray",
@@ -3027,16 +3108,16 @@
       "evidence": "b5b787fd8181d8e782aac590975ff82affe53602/README.md#L75",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 84
+      "downloads": 95
     },
     {
       "repo": "drix93/ps5-strata-lm",
       "stars": 0,
       "language": "C++",
-      "evidence": "b2eb4b239be01f19b33d3aff8d397d09f057709a/README.md#L10",
+      "evidence": "2ebf57ac19784a2157e63817646521176fb6a247/README.md#L10",
       "kind": "Project reference",
-      "releases": 4,
-      "downloads": 27
+      "releases": 17,
+      "downloads": 526
     },
     {
       "repo": "dutz-ro/hercules-recompiled-ps5",
@@ -3054,16 +3135,7 @@
       "evidence": "3be19bf4cdf37ec93fdca6b876601d615bcd1ee9/README.md#L134",
       "kind": "Attribution",
       "releases": 2,
-      "downloads": 3213
-    },
-    {
-      "repo": "feliperugai/lighthouse-ps5",
-      "stars": 0,
-      "language": "C",
-      "evidence": "00d62e38baee9c4503864f70f51aeeb744e3e007/README.md#L82",
-      "kind": "Attribution",
-      "releases": 3,
-      "downloads": 330
+      "downloads": 3289
     },
     {
       "repo": "Feowlo/Tengu",
@@ -3072,7 +3144,7 @@
       "evidence": "63951614780fd8ac51aad11b02fd88fcbdf22cd4/README.md#L137",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 14
+      "downloads": 20
     },
     {
       "repo": "FermataRest/PS5_RetroArch",
@@ -3108,7 +3180,7 @@
       "evidence": "7c0f1405d266e2987e4b6059ba8a5df44ac40ad2/tooling/radv/radv-link.sh#L3",
       "kind": "Attribution",
       "releases": 2,
-      "downloads": 28
+      "downloads": 30
     },
     {
       "repo": "FPS-FREPPA/DirkuLator-dev",
@@ -3135,7 +3207,7 @@
       "evidence": "7228e5f97c3686f547150a1cd4e3e127896ce75d/README.md#L64",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 149
+      "downloads": 174
     },
     {
       "repo": "galaxymfps5/ps5sx2-buzz",
@@ -3192,13 +3264,40 @@
       "downloads": 0
     },
     {
+      "repo": "heydoru/ps5-forever-mesa",
+      "stars": 0,
+      "language": "C",
+      "evidence": "f10c4bac9b71c45a4c794ecc3c227eb6f6a56361/README.md#L8",
+      "kind": "Attribution",
+      "releases": 0,
+      "downloads": 0
+    },
+    {
+      "repo": "heydoru/ps5-forever-sdk",
+      "stars": 0,
+      "language": "C",
+      "evidence": "3de49c0e53b86544e9020bff5e407e19c8188bc9/README.md#L8",
+      "kind": "Attribution",
+      "releases": 0,
+      "downloads": 0
+    },
+    {
+      "repo": "heydoru/ps5-forever-vulkan",
+      "stars": 0,
+      "language": "C",
+      "evidence": "1ac3525031e1a7baf4d8f9ddae272e82678b27dd/README.md#L8",
+      "kind": "Attribution",
+      "releases": 0,
+      "downloads": 0
+    },
+    {
       "repo": "hitagila/EternalSonataReprise-PS5",
       "stars": 0,
       "language": "C++",
       "evidence": "086fd63cb25b6cbdf38c0e3c59d91a0e0e4b71ff/README.md#L115",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 86
+      "downloads": 91
     },
     {
       "repo": "hitagila/MarathonRecomp-PS5",
@@ -3207,7 +3306,7 @@
       "evidence": "724ef859d7774612c710dcda483cb577265e5d32/tools/setup-deps.sh#L4",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 14
+      "downloads": 17
     },
     {
       "repo": "hitagila/Sonic-Dream-Team-PS5",
@@ -3216,7 +3315,7 @@
       "evidence": "857bc64086b1c636da83fe08f258e79270aac091/README.md#L166",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 544
+      "downloads": 559
     },
     {
       "repo": "hrishikant/PS5LM-Ultra",
@@ -3243,7 +3342,7 @@
       "evidence": "d288b3d2fc50a1c2eb1fe49b3f9a17f1cf5ada01/README.md#L41",
       "kind": "Attribution",
       "releases": 2,
-      "downloads": 611
+      "downloads": 639
     },
     {
       "repo": "jjc6676/CloneHeroEncore",
@@ -3268,15 +3367,6 @@
       "stars": 0,
       "language": "C++",
       "evidence": "2ab1b28954a8be170b48eef0ea3108e3dab16349/README.md#L44",
-      "kind": "Project reference",
-      "releases": 0,
-      "downloads": 0
-    },
-    {
-      "repo": "JohninNL1/Project-Hyrule-Time-Edition",
-      "stars": 0,
-      "language": "C++",
-      "evidence": "a680bd1fdc650364e426bfa473d5a583c66636bd/docs/credits.md#L13",
       "kind": "Project reference",
       "releases": 0,
       "downloads": 0
@@ -3366,7 +3456,7 @@
       "repo": "manoboi888/fallout2-ce-ps5",
       "stars": 0,
       "language": "Shell",
-      "evidence": "a1547ab094d167d7de1c519f309bae112b60d20c/NOTICE.md#L125",
+      "evidence": "74014122ed259696625d02d7f67c9d753a557d28/NOTICE.md#L125",
       "kind": "Project reference",
       "releases": 0,
       "downloads": 0
@@ -3378,7 +3468,7 @@
       "evidence": "9c5b30c1b993b5bc113bcb1bd325841146fc6b3d/README.md#L9",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 24
+      "downloads": 27
     },
     {
       "repo": "Marice/rush2-ps5",
@@ -3387,7 +3477,7 @@
       "evidence": "7cc1c4a9aa07c406dd2c714d339391f6e1a430fd/README.md#L9",
       "kind": "Project reference",
       "releases": 3,
-      "downloads": 1923
+      "downloads": 1944
     },
     {
       "repo": "Marice/wave-race-64-ps5",
@@ -3396,7 +3486,7 @@
       "evidence": "016ce39d8026a114700771dae406e895b970799b/README.md#L9",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 2875
+      "downloads": 2900
     },
     {
       "repo": "MasterPlayspots/O.A.-EcoSystem",
@@ -3423,7 +3513,7 @@
       "evidence": "0f726c4b4ce47514d6224922ea8b9d7d72fb02d7/README.md#L14",
       "kind": "Project reference",
       "releases": 3,
-      "downloads": 147
+      "downloads": 161
     },
     {
       "repo": "meandmydawgcoco-collab/super-mario-3d-land-ps5",
@@ -3432,7 +3522,7 @@
       "evidence": "896d0cbe913a81ef8a6dcc6d1d5c34b67936f5de/README.md#L10",
       "kind": "Project reference",
       "releases": 13,
-      "downloads": 819
+      "downloads": 931
     },
     {
       "repo": "MelkyLima/PS5Scale",
@@ -3477,7 +3567,7 @@
       "evidence": "17758fab07ef584840eefe7e13acd01ccfb47d0e/README.md#L220",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 306
+      "downloads": 335
     },
     {
       "repo": "noan511errt-cmd/Xbox-could-ps4",
@@ -3495,7 +3585,7 @@
       "evidence": "a127e5f334aa68a01040dc7c2c63b9bbe3396e5b/README.md#L451",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 23
+      "downloads": 27
     },
     {
       "repo": "nzrbits/zakuro-alola-ps5",
@@ -3522,7 +3612,7 @@
       "evidence": "0e1f580c1570c924b6e53ba740645e6e33ca9500/README.md#L165",
       "kind": "Attribution",
       "releases": 21,
-      "downloads": 564
+      "downloads": 569
     },
     {
       "repo": "perchiban/fat-princess-recomp-ps5",
@@ -3541,15 +3631,6 @@
       "kind": "Attribution",
       "releases": 0,
       "downloads": 0
-    },
-    {
-      "repo": "pibblesdev/BlockHeater",
-      "stars": 0,
-      "language": "C",
-      "evidence": "fa5e6e3a17d7d13eac63c3afe408d8d10a064118/README.md#L223",
-      "kind": "Project reference",
-      "releases": 2,
-      "downloads": 13
     },
     {
       "repo": "plutobox/late-sh-ps5-client",
@@ -3576,7 +3657,7 @@
       "evidence": "f2743ad1b2f5cc73cb849faaafb093b55e987016/README.md#L256",
       "kind": "Named dependency",
       "releases": 1,
-      "downloads": 201
+      "downloads": 218
     },
     {
       "repo": "ProsperoNull/PS5Mesh",
@@ -3597,13 +3678,22 @@
       "downloads": 0
     },
     {
+      "repo": "quietof/gow-ascension-ps5",
+      "stars": 0,
+      "language": "C",
+      "evidence": "29471fe733d6e708982d0260f0a60cdfbb53b2c1/README.md#L105",
+      "kind": "Project reference",
+      "releases": 0,
+      "downloads": 0
+    },
+    {
       "repo": "QuiTsKrills/RKFG",
       "stars": 0,
       "language": "C",
-      "evidence": "42bda0113f05ad1a9e482b94fe2729708170fc80/README.md#L119",
+      "evidence": "5de013edd0f78081b7c73b8fefd7340fdb39b9c4/README.md#L113",
       "kind": "Project reference",
-      "releases": 2,
-      "downloads": 5
+      "releases": 3,
+      "downloads": 14
     },
     {
       "repo": "RedHotBallBag/lantern-miner-ps5",
@@ -3612,7 +3702,7 @@
       "evidence": "ff903368fc3ad39b73b6e432431364cfa739e60a/README.md#L125",
       "kind": "Attribution",
       "releases": 6,
-      "downloads": 853
+      "downloads": 879
     },
     {
       "repo": "renan-marcel/ps5-vulkan-suite",
@@ -3657,7 +3747,7 @@
       "evidence": "0092b7f5d692e64dbd1411b87d5131938c9e22b0/README.md#L340",
       "kind": "Attribution",
       "releases": 6,
-      "downloads": 182
+      "downloads": 193
     },
     {
       "repo": "roieeedouek/coverline-ps5",
@@ -3666,7 +3756,7 @@
       "evidence": "a680af43fc4d81e2f62db2490774fda2a040e8b9/README.md#L64",
       "kind": "Project reference",
       "releases": 3,
-      "downloads": 72
+      "downloads": 74
     },
     {
       "repo": "roieeedouek/rind-rush",
@@ -3675,7 +3765,7 @@
       "evidence": "80e45d6488b8837751acb617866453dda10d486e/README.md#L207",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 69
+      "downloads": 77
     },
     {
       "repo": "sennnen/mkw-ps5-port",
@@ -3690,7 +3780,7 @@
       "repo": "sg-carlyon/PS5_Jailbreak",
       "stars": 0,
       "language": "JavaScript",
-      "evidence": "e2382f214549b56da3fdf68ea44d8a1d976060dd/README.md#L833",
+      "evidence": "67b1ffd363e34a9aafe977f2d3dffcf34babc7e5/README.md#L833",
       "kind": "Named dependency",
       "releases": 0,
       "downloads": 0
@@ -3711,7 +3801,7 @@
       "evidence": "afca157c795d0064c6a5696d705ebb0ae30d6f6a/README.md#L4",
       "kind": "Project reference",
       "releases": 2,
-      "downloads": 36
+      "downloads": 50
     },
     {
       "repo": "Squiggy0007/rac-rs-ps5",
@@ -3726,10 +3816,10 @@
       "repo": "SuitedTom/pc5-oc",
       "stars": 0,
       "language": "C",
-      "evidence": "971382e7c5937b73e3fbec70a0aaa51d3d58e120/README.md#L66",
+      "evidence": "3598db8b32ee38c20582896a187f2ef1b0637419/README.md#L97",
       "kind": "Attribution",
-      "releases": 6,
-      "downloads": 12
+      "releases": 9,
+      "downloads": 26
     },
     {
       "repo": "SuppaHackaD/Port_Station",
@@ -3765,16 +3855,7 @@
       "evidence": "96944effa8892db80d810897e8c2eea36faa8719/README.md#L377",
       "kind": "Named dependency",
       "releases": 13,
-      "downloads": 494
-    },
-    {
-      "repo": "TheUnwelcomed/RUFFLE5",
-      "stars": 0,
-      "language": "Rust",
-      "evidence": "23eb5c0e5472a565d5897f91507282cf187a1889/ruffle-ps5-title/build-radv-server.sh#L156",
-      "kind": "Build reference",
-      "releases": 3,
-      "downloads": 0
+      "downloads": 519
     },
     {
       "repo": "tibelchior/DiRT3-PS5",
@@ -3819,7 +3900,7 @@
       "evidence": "859845d3633eb82709c6e0d822d51d6764bba883/README.md#L5",
       "kind": "Attribution",
       "releases": 1,
-      "downloads": 20
+      "downloads": 22
     },
     {
       "repo": "tibelchior/MDK-PS5",
@@ -3828,7 +3909,7 @@
       "evidence": "77f545d489da16689c34c49df959fd6c7c580406/README.md#L16",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 74
+      "downloads": 77
     },
     {
       "repo": "tibelchior/MotoRacer-PS5",
@@ -3837,7 +3918,7 @@
       "evidence": "7242623c64eb042e5bef3c7b4bf437dbe0c41795/README.md#L5",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 94
+      "downloads": 100
     },
     {
       "repo": "tibelchior/Motorhead-PS5",
@@ -3864,7 +3945,7 @@
       "evidence": "9e1502cbb2febc7573cc2ede3408c4a9dcdb1a2f/README.md#L5",
       "kind": "Attribution",
       "releases": 1,
-      "downloads": 38
+      "downloads": 39
     },
     {
       "repo": "tibelchior/ProPinball-PS5",
@@ -3873,7 +3954,7 @@
       "evidence": "7db442c1eeac2c9b23d59a24505828d6c15253ba/README.md#L16",
       "kind": "Named dependency",
       "releases": 1,
-      "downloads": 34
+      "downloads": 43
     },
     {
       "repo": "tibelchior/UnrealGold-PS5",
@@ -3882,7 +3963,7 @@
       "evidence": "0d598a6551b1a47bb6ceed8fc242446ec19c9dcd/README.md#L167",
       "kind": "Attribution",
       "releases": 1,
-      "downloads": 130
+      "downloads": 132
     },
     {
       "repo": "tibelchior/UT3-PS5",
@@ -3891,16 +3972,25 @@
       "evidence": "b8c64b38e08cb9d58a0d9da0eb48f86c6dcd0ff9/README.md#L5",
       "kind": "Project reference",
       "releases": 1,
-      "downloads": 86
+      "downloads": 87
     },
     {
       "repo": "toroidx/ORBIT-PS5",
       "stars": 0,
       "language": "C++",
-      "evidence": "205b930c31e2dbad810ed0ae61e9c212d1cd4d51/README.md#L158",
+      "evidence": "e398faf4320c5f7253529176c77618c5cb47daec/README.md#L158",
       "kind": "Project reference",
       "releases": 0,
       "downloads": 0
+    },
+    {
+      "repo": "TotodileZzZ/GH2-Online",
+      "stars": 0,
+      "language": "C++",
+      "evidence": "6d8448354479600775ec6d76b435ba1a77501216/README.md#L148",
+      "kind": "Project reference",
+      "releases": 2,
+      "downloads": 10
     },
     {
       "repo": "utmostmick0/ProsperoEden-Encore",
@@ -3972,7 +4062,7 @@
       "evidence": "acc95e79ab9dba5cf5dd990352c9bb709334ec49/tooling/radv/radv-link.sh#L3",
       "kind": "Attribution",
       "releases": 1,
-      "downloads": 3
+      "downloads": 5
     },
     {
       "repo": "zefie/khdays-ps5",
@@ -3999,7 +4089,7 @@
       "evidence": "18d9c3b924bbd5197b30cb3cab9c8c9e785c88ca/CREDITS.md#L18",
       "kind": "Attribution",
       "releases": 31,
-      "downloads": 182
+      "downloads": 184
     },
     {
       "repo": "zkennedy137/XPSemu",
